@@ -23,6 +23,13 @@ September 2013 - Aug 2015
 * Create a digital publication of Fragmentary Texts
 * ...
 
+## Pilots
+* Tufts Fall 2013 Mythology Class
+* UNL Latin Treebanking Students
+* Tufts Fall 2013 Sallust Treebanking Students
+* [ULEI Fall 2013 Fragmentary Texts](Fragmentary-Texts)
+
+
 ## Technical Deliverables
 ### SoSOL Enhancements
 
