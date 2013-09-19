@@ -1,7 +1,6 @@
-
 ## Requirements
 
-[ULEI Fall 2013][http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/]
+http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/
 
 ## TODO 
 * Load Gulick English Athenaneus on Perseus
