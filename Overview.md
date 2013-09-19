@@ -29,8 +29,8 @@
 *Deliverable* |*Status*
 --- | ---
 CTS URN versioning | 
-CITE URN support |
-[Shibboleth Support][shibboleth-support] |
+CITE URN support | implementation in progress (in perseus_shibboleth branch)
+[Shibboleth Support](Shibboleth-Support) | Authentication/AttributeQuery requests implemented (in perseus_shibboleth branch)
 External Services Module |
 Data Management Module |
 Performance/scalability |
