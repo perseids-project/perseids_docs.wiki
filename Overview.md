@@ -1,4 +1,6 @@
-## Project Deliverables At A Glance (Sept 2013 - Aug 2015)
+## Project Deliverables At A Glance
+ (Sept 2013 - Aug 2015)
+
 ### SoSOL Enhancements
 
 *Deliverable* |*Status*
