@@ -1,6 +1,29 @@
-## Project Deliverables At A Glance
- (Sept 2013 - Aug 2015)
+# Phase 1: September 2013 - Aug 2015
 
+## High Level Use Cases 
+* Classroom collaboration on digital edition
+* Scholarly curation of text from ocr through publication
+* Developing Dynamic Syllabi using Managed Resources
+
+## Capabilities
+* Academic Environment Integration
+* Resource Discovery and Navigation
+* Annotation Workflow
+* Dissemination
+* Expanded Coverage & Interoperability
+
+## User Stories 
+* Login with institutional credentials
+* Discover an existing TEI text in the Perseus and submit an emendation
+* Discover an text without TEI in the Perseus Catalog and submit a transcription or translation
+* Request morpho-syntactic parse of text and curate
+* Create a simple commentary annotation 
+* Create a named entity annotation
+* Create a digital publication of an Inscription
+* Create a digital publication of Fragmentary Texts
+* ...
+
+## Technical Deliverables
 ### SoSOL Enhancements
 
 *Deliverable* |*Status*
@@ -18,12 +41,14 @@ CoPhiProofreader integration |
 Data import/external annotation targets |
 GERTRUDE/eTraces integration |
 ePortfolio Module |
-SAM limited implementation |
 Text analysis service integration | 
+Prototype: SAM |
+Prototype: role based access |
 
 ### Annotation Service Enhancements
 --- | ---
-Configuration Options |
+Tokenization Configuration |
+
 
 ### Morphology Service Enhancements
 *Deliverable* | *Status*
@@ -31,10 +56,9 @@ Configuration Options |
 
 ### Perseus Catalog Enhancements
 *Deliverable* | *Status*
+--- | ---
 Integration with SoSOL | 
 
-## Target Workflows
-Automatic morpho-syntactic annotation
-Dynamic Syllabus creation
+
 
 
