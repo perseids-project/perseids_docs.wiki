@@ -30,7 +30,7 @@
 --- | ---
 CTS URN versioning | 
 CITE URN support |
-Shibboleth Authentication |
+[Shibboleth Support][shibboleth-support] |
 External Services Module |
 Data Management Module |
 Performance/scalability |
