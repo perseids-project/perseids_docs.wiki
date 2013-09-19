@@ -42,7 +42,7 @@ Data import/external annotation targets |
 GERTRUDE/eTraces integration |
 ePortfolio Module |
 Text analysis service integration | 
-Prototype: SAM |
+[Prototype: SAM](SAM-Prototype) |
 Prototype: role based access |
 
 ### Annotation Service Enhancements
