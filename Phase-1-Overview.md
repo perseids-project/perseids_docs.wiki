@@ -1,4 +1,4 @@
-# Phase 1 : September 2013 - Aug 2015
+September 2013 - Aug 2015
 
 ## High Level Use Cases 
 * Classroom collaboration on digital edition
