@@ -1,4 +1,4 @@
-# Phase 1: September 2013 - Aug 2015
+# Phase 1 : September 2013 - Aug 2015
 
 ## High Level Use Cases 
 * Classroom collaboration on digital edition
@@ -46,6 +46,7 @@ Prototype: SAM |
 Prototype: role based access |
 
 ### Annotation Service Enhancements
+*Deliverable* | *Status*
 --- | ---
 Tokenization Configuration |
 
