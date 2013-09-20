@@ -1,3 +1,4 @@
+See [README_FOR_SHIBBOLETH.md](https://github.com/sosol/sosol/blob/perseus_shibboleth/doc/README_FOR_SHIBBOLETH.md)
 ## TODO 
 
 * document supported authentication and attribute query profiles
