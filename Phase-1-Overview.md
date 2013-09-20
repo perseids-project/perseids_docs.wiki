@@ -50,7 +50,7 @@ GERTRUDE/eTraces integration |
 ePortfolio Module |
 Text analysis service integration | 
 [Prototype: SAM](SAM-Prototype) |
-Prototype: role based access |
+[Prototype: role based access](IAM-Prototype) |
 
 ### Annotation Service Enhancements
 *Deliverable* | *Status*
