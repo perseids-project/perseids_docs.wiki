@@ -1,0 +1,5 @@
+## Overview of Proposed Functionality
+The Data Management Module will provide the ability to import resources from external sources for annotation. This module will support use of the CTS and CITE APIs for retrieval of annotation targets as well as simple HTTP GET requests. In addition, the module will expose an import API that external applications can use to POST data back to SoSOL, and an export API that responds to GET requests for resources managed by SoSOL
+
+Note that in addition to providing the ability to import new annotation targets, this module will also enable the import/upload of existing OAC-compliant annotations for refinement and correction. The Pelagios dataset is one example of a dataset that SoSOL can be used to curate in this way. In theory, annotations made under Shared Canvas implementations would also be compatible, although this will depend upon how the annotation targets and the underlying graph are preserved. 
+
