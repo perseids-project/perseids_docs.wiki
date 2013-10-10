@@ -38,7 +38,7 @@ September 2013 - Aug 2015
 CTS URN versioning | 
 [CITE URN support](Cite-Urn-Support) | implementation in progress (in perseus_shibboleth branch)
 [Shibboleth Support](Shibboleth-Support) | Authentication/AttributeQuery requests implemented (in perseus_shibboleth branch)
-[External Services Module](External-Services-Module) |
+[External Services Module](External-Services-Module) | started
 [Data Management Module](Data-Management-Module) |
 Performance/scalability |
 Alpheios Editor integration |
