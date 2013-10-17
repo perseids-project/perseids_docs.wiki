@@ -3,3 +3,7 @@ The Data Management Module will provide the ability to import resources from ext
 
 Note that in addition to providing the ability to import new annotation targets, this module will also enable the import/upload of existing OAC-compliant annotations for refinement and correction. The Pelagios dataset is one example of a dataset that SoSOL can be used to curate in this way. In theory, annotations made under Shared Canvas implementations would also be compatible, although this will depend upon how the annotation targets and the underlying graph are preserved. 
 
+## Implementation Notes
+
+have a controller (e.g. with url like dmm/identifier_type) which passes parameters to the 
+- dmm_update method (PUT), dmm_export (GET), or dmm_create (POST) methods of the appropriate identifier
