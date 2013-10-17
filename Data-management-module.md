@@ -5,5 +5,10 @@ Note that in addition to providing the ability to import new annotation targets,
 
 ## Implementation Notes
 
-have a controller (e.g. with url like dmm_api/identifier_type) which passes parameters to the 
-- dmm_update method (PUT), dmm_export (GET), or dmm_create (POST) methods of the appropriate identifier
+DMM API controller (e.g. with url like dmm_api/identifier_type) 
+- actions: -api_import method (POST), api_export (GET)
+- params: 
+-- identifier_type (from path)
+-- other params per identifier type
+     
+
