@@ -17,5 +17,6 @@ DMM API controller (e.g. with url like dmm_api/identifier_type)
     * OData
     * xml-patch http://tools.ietf.org/html/rfc5261  
     * json-patch http://tools.ietf.org/html/draft-ietf-appsawg-json-patch
-     
+* authentication/authorization
+    * should be implemented by making SoSOL an OAuth2 provider - s/b existing libraries available 
 
