@@ -15,7 +15,7 @@ DMM API controller (e.g. with url like dmm_api/identifier_type)
     * AtomPub 
     * HAL
     * OData
-* related:
-    * OAUTH
+    * xml-patch http://tools.ietf.org/html/rfc5261  
+    * json-patch http://tools.ietf.org/html/draft-ietf-appsawg-json-patch
      
 
