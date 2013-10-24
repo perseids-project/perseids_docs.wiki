@@ -6,9 +6,16 @@ Note that in addition to providing the ability to import new annotation targets,
 ## Implementation Notes
 
 DMM API controller (e.g. with url like dmm_api/identifier_type) 
-- actions: -api_import method (POST), api_export (GET)
-- params: 
--- identifier_type (from path)
--- other params per identifier type
+* actions: -api_import method (POST), api_export (GET), api_update (PATCH)
+* params: 
+    * identifier_type (from path)
+    * id (identifier id)
+    * other params per identifier type ?
+* standards to consider:
+    * AtomPub 
+    * HAL
+    * OData
+* related:
+    * OAUTH
      
 
