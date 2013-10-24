@@ -7,7 +7,7 @@ Note that in addition to providing the ability to import new annotation targets,
 
 DMM API controller (e.g. with url like dmm_api/identifier_type) 
 * actions: -api_import method (POST), api_export (GET), api_update (PATCH)
-* params: 
+* params(from path): 
     * identifier_type (from path)
     * id (identifier id)
     * other params per identifier type ?
@@ -19,4 +19,17 @@ DMM API controller (e.g. with url like dmm_api/identifier_type)
     * json-patch http://tools.ietf.org/html/draft-ietf-appsawg-json-patch
 * authentication/authorization
     * should be implemented by making SoSOL an OAuth2 provider - s/b existing libraries available 
+* sample requests
+    * /dmm_api/item
+        * returns list of available item identifier types
+    * /dmm_api/publication
+        * returns list of available publications??
+    * /dmm_api/item/<item_type>
+        * returns list of available items
+    * /dmm_api/item/<item_type>/<id>
+        * returns requested item
+    * /dmm_api/item/<item_type>/<id>/partial?q=
+        * returns partial item ( as specified by the query in the q parameter)
+    * /dmm_api/item/<item_type>/<id>/info
+         * returns informational metadata about an item but not the item itself
 
