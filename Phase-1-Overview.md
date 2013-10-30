@@ -24,10 +24,11 @@ September 2013 - Aug 2015
 * ...
 
 ## Pilots
-* Tufts Fall 2013 Mythology Class
+* [Tufts Fall 2013 Mythology Class](http://sites.tufts.edu/perseids/projects/epifacs/greek-and-roman-mythology-class-fall-2013/)
 * UNL Latin Treebanking Students
 * Tufts Fall 2013 Sallust Treebanking Students
-* [ULEI Fall 2013 Fragmentary Texts](Fragmentary-Texts)
+* [ULEI Fall 2013 Fragmentary Texts](http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/)
+* [ULEI Fall 2013 Treebanking](http://sites.tufts.edu/perseids/workflows/treebanking-workflows/)
 
 
 ## Technical Deliverables
