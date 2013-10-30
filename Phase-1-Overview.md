@@ -12,6 +12,8 @@ September 2013 - Aug 2015
 * Dissemination
 * Expanded Coverage & Interoperability
 
+[Use Case/Capabilities Diagram](http://www.gliffy.com/go/publish/4261252)
+
 ## User Stories 
 * Login with institutional credentials
 * Discover an existing TEI text in the Perseus and submit an emendation
