@@ -1,4 +1,4 @@
-## Overview of Proposed Functionality
+## Proposed Functionality
 
 The External Services Module will provide the ability to call external analytical services from the SoSOL interface.
 
