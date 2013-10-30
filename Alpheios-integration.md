@@ -20,3 +20,5 @@ By the end of the grant period it will be possible for a user to specify one or 
         * See diff http://sourceforge.net/p/alpheios/code/4252/tree//utilities/trunk/alph-edit-utils.js?diff=517e939534309d2f050e2faf:4251
     *  RESTful URL: using placeholders for the parameter values rather than assuming they are supplied in fixed parameter names in the query string.
         * See diff http://sourceforge.net/p/alpheios/code/4251/tree//utilities/treebank-editor/trunk/treebank-editsentence.xhtml?diff=517e939534309d2f050e2faf:4250
+
+See also [ULEI Fall 2013 Treebanking](http://sites.tufts.edu/perseids/workflows/treebanking-workflows/)
