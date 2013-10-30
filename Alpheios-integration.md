@@ -15,8 +15,8 @@ By the end of the grant period it will be possible for a user to specify one or 
 * Enable support for more RESTful urls for get/put/info requests to the server. 
   
 ## Status
-    * basic Treebank Editor integration complete (limited to deployment on same domain as SoSOL). Includes the following changes to the treebank editor code:
-        * Session sharing: allow the name of the cookie and header to be set in metadata and to retrieve the cookie/set the header for POST requests
-            * See diff http://sourceforge.net/p/alpheios/code/4252/tree//utilities/trunk/alph-edit-utils.js?diff=517e939534309d2f050e2faf:4251
-        *  RESTful URL: using placeholders for the parameter values rather than assuming they are supplied in fixed parameter names in the query string.
-            * See diff http://sourceforge.net/p/alpheios/code/4251/tree//utilities/treebank-editor/trunk/treebank-editsentence.xhtml?diff=517e939534309d2f050e2faf:4250
+* basic Treebank Editor integration complete (limited to deployment on same domain as SoSOL). Includes the following changes to the treebank editor code:
+    * Session sharing: allow the name of the cookie and header to be set in metadata and to retrieve the cookie/set the header for POST requests
+        * See diff http://sourceforge.net/p/alpheios/code/4252/tree//utilities/trunk/alph-edit-utils.js?diff=517e939534309d2f050e2faf:4251
+    *  RESTful URL: using placeholders for the parameter values rather than assuming they are supplied in fixed parameter names in the query string.
+        * See diff http://sourceforge.net/p/alpheios/code/4251/tree//utilities/treebank-editor/trunk/treebank-editsentence.xhtml?diff=517e939534309d2f050e2faf:4250
