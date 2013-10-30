@@ -7,13 +7,16 @@ By the end of the grant period it will be possible for a user to specify one or 
 
 ## Design Overview
 
-* The Alpheios Editors will use the SoSOL [Data Management Module API](Data-management-module) to get and retrieve data from the SoSOL platform.
-* Session sharing/cross-origin resource sharing support dictated by what the DMM API supports.
+### Alpheios Editors
+* use the SoSOL [Data Management Module API](Data-management-module) to get and retrieve data from the SoSOL platform.
+* Enable Session/cross-origin resource sharing per the DMM API design
     * initially SoSOL will share only on the same origin using by setting a csrf session token in a cookie and receiving it in posts in X-CSRF-Token HTTP header.
-        * This requires a change to the Alpheios Editor tools to allow the name of the cookie and header to be set in metadata and to retrieve the cookie/set the header for POST requests
-            * See diff http://sourceforge.net/p/alpheios/code/4252/tree//utilities/trunk/alph-edit-utils.js?diff=517e939534309d2f050e2faf:4251
     * goal is to support cross-origin requests using OAUTH2 
-* Changes required to the Alpheios Editors to support more RESTful urls for get/put/info requests to the server. 
-    * implemented using placeholders for the parameter values rather than assuming they are supplied in fixed parameter names in the query string.
-    * See diff http://sourceforge.net/p/alpheios/code/4251/tree//utilities/treebank-editor/trunk/treebank-editsentence.xhtml?diff=517e939534309d2f050e2faf:4250
-
+* Enable support for more RESTful urls for get/put/info requests to the server. 
+  
+## Status
+    * basic Treebank Editor integration complete (limited to deployment on same domain as SoSOL). Includes the following changes to the treebank editor code:
+        * Session sharing: allow the name of the cookie and header to be set in metadata and to retrieve the cookie/set the header for POST requests
+            * See diff http://sourceforge.net/p/alpheios/code/4252/tree//utilities/trunk/alph-edit-utils.js?diff=517e939534309d2f050e2faf:4251
+        *  RESTful URL: using placeholders for the parameter values rather than assuming they are supplied in fixed parameter names in the query string.
+            * See diff http://sourceforge.net/p/alpheios/code/4251/tree//utilities/treebank-editor/trunk/treebank-editsentence.xhtml?diff=517e939534309d2f050e2faf:4250
