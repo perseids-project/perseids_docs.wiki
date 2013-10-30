@@ -9,9 +9,9 @@ data objects identified via CITE URNs.
     * Treebank collection items as Treebank XML documents
 * Create a cite library for common CITE urn operations and interaction with CITE collection inventories, supported by the Java cite.jar from the HMT project 
 * Add controller support for 
-** creating a new collection item by linking into SoSOL with a CITE urn identifying the collection (i.e. no object component)
-** creating a new version of a collection item by linking into SoSOL with a CITE urn identifying the object
-*** should support with or without version - if no version supplied, then use the latest version
+    * creating a new collection item by linking into SoSOL with a CITE urn identifying the collection (i.e. no object component)
+    * creating a new version of a collection item by linking into SoSOL with a CITE urn identifying the object
+        * should support with or without version - if no version supplied, then use the latest version
 
 #### Open Questions
 * should the SoSOL application itself provide a CITE Collection Service API to disseminate collection items from the master repo, or should we provide a dissemination of collection items to a receiving collection service?
