@@ -41,7 +41,7 @@ CTS URN versioning |
 [External Services Module](External-Services-Module) | started
 [Data Management Module](Data-Management-Module) | started
 Performance/scalability |
-[Alpheios Editor integration] | started
+[Alpheios Editor integration](Alpheios-Integration) | started
 Catalog interface integration | 
 hOCR support |
 CoPhiProofreader integration |
