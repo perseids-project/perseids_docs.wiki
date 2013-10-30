@@ -2,7 +2,7 @@
 We will add support for CITE URNs as identifiers, and CITE Collection Services for working with
 data objects identified via CITE URNs.
 
-### Design Overview
+## Design Overview
 * Create base cite_identifier model class.
 * Extend this class with different functionality per document type
     * Commentary collection items as OAC annotations with a single inline body element containing ContentAsText
@@ -13,7 +13,7 @@ data objects identified via CITE URNs.
     * creating a new version of a collection item by linking into SoSOL with a CITE urn identifying the object
         * should support with or without version - if no version supplied, then use the latest version
 
-#### Open Questions
+### Open Questions
 * should the SoSOL application itself provide a CITE Collection Service API to disseminate collection items from the master repo, or should we provide a dissemination of collection items to a receiving collection service?
 * should the SoSOL application itself supply an interface for browsing available collections?
 * should the create functionality be implemented through the data management api?
