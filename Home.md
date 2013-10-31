@@ -6,4 +6,4 @@ This wiki contains Developer Documentation for the Perseids Project.
 
 [Phase 1 Overview](wiki/Phase-1-Overview)
 
-[Infrastructure/Deployment Docs](https://docs.google.com/document/d/1WNYwpE52lON6UD06eaUdZAjJrdUbuICiQKKQCtFqaz0/edit?usp=sharing) - Access Restricted
+[IT Inventory](https://docs.google.com/document/d/1WNYwpE52lON6UD06eaUdZAjJrdUbuICiQKKQCtFqaz0/edit?usp=sharing) - Access Restricted
