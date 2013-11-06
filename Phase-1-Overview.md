@@ -43,6 +43,7 @@ CTS URN versioning |
 [Shibboleth Support](Shibboleth-Support) | Authentication/AttributeQuery requests implemented (in perseus_shibboleth branch)
 [External Services Module](External-Services-Module) | started
 [Data Management Module](Data-Management-Module) | started
+[Text To Image Mapping](Text-to-Image-Mapping) | prototype
 Performance/scalability |
 [Alpheios Editor integration](Alpheios-Integration) | started
 Catalog interface integration | 
