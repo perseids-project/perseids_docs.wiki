@@ -21,10 +21,12 @@ Use of the Image Citation Tool for mapping texts to coordinates on an image assu
 
 This allows us to offer a controlled editing environment for those texts and images which are fully managed in the deployment environment.
 
-However, since there are a plethora of resources that could be of use when working on a text and which are not under our control, there is utility in being able to generalize this functionality to allow end-users to query external end points for those resources.
+However, since there are a plethora of resources that could be of use when working on a text and which are not under our control, there is utility in being able to generalize this functionality to allow end-users to query external end points for various types of resources related to the object they are editing.
 
 Ultimately, I was thinking that I'd like to offer the user the ability to:
+
 a) query the default resources
+
 b) override the default query to specify an end point, query and display tool of their choice (although tool options may have some restrictions)
 
 # Prototype Implementation
