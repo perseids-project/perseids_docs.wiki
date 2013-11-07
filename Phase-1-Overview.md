@@ -60,6 +60,7 @@ Text analysis service integration |
 *Deliverable* | *Status*
 --- | ---
 Tokenization Configuration |
+auto-identify language for template |
 
 
 ### Morphology Service Enhancements
