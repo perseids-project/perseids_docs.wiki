@@ -72,6 +72,8 @@ auto-identify language and mimetype for template |
 --- | ---
 Integration with SoSOL | 
 
-
+### Integrations
+*Deliverable*|*Status*
+Latin Language Toolkit(Latin-Language-Toolkit)|Started
 
 
