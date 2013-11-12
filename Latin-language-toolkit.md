@@ -28,7 +28,7 @@ Possible outputs:
 
 ### Perseids
 * Annotation Service (LLT as remote "repository"?)
-** or BSP cache and notification service (service to LLT) ?
+    * or BSP cache and notification service (service to LLT) ?
 * SoSOL Service Manager (client to LLT)
 * Alpheios Editors (client to LLT)
 * Alpheios plugins (client to LLT)
