@@ -75,6 +75,6 @@ Integration with SoSOL |
 ### Integrations
 *Deliverable*|*Status*
 --- | ---
-Latin Language Toolkit(Latin-Language-Toolkit) | Started
+[Latin Language Toolkit](Latin-Language-Toolkit) | Started
 
 
