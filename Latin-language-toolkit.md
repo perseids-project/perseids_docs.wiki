@@ -21,7 +21,7 @@ Possible outputs:
 * Alpheios Editors (client to LLT)
 * Alpheios plugins (client to LLT)
 
-## Questions:
+## Questions and Discussion Points
 * ability for X509 certificate exchange with bsp? (for direct deposit of results to cache service)
 *  options for parsing?
     * pre-tokenized?
@@ -30,3 +30,4 @@ Possible outputs:
 * latin lexical entity inventory 
 * visualization of parser decision tree?
 * what if anything is currently viable as a runtime call?
+* Annotation Service API 
