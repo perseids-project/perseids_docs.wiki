@@ -33,3 +33,4 @@ Possible outputs:
 * visualization of parser decision tree?
 * what if anything is currently viable as a runtime call?
 * Annotation Service API 
+* Morphology Service API
