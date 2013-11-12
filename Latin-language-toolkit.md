@@ -12,6 +12,7 @@ Possible inputs:
 * document (supported formats?)
     * specified by URI
     * text supplied 
+* Options..?
 
 Possible outputs:
 
