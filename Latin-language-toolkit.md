@@ -6,6 +6,7 @@
 * user check of in-progress annotation
 * feedback of manual curation data to related service 
 * maintance/update of lexical entity inventory
+* dynamic syllabus - search/filter of sentences by selected criteria
 
 ## Integration points
 ### LLT
