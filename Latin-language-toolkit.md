@@ -27,7 +27,7 @@ Possible inputs:
 Possible outputs:
 
 ### Perseids
-* Annotation Service (LLT as remote "repository"?)
+* Annotation and/or Morphology Service (LLT as remote "repository" or engine?)
     * or BSP cache and notification service (service to LLT) ?
 * SoSOL Service Manager (client to LLT)
 * Alpheios Editors (client to LLT)
