@@ -1,4 +1,6 @@
-Possible integration points:
+## Integration points
+
+### LLT
 * segmentation
 * tokenization 
 * full syntactic parse
@@ -13,7 +15,13 @@ Possible inputs:
 
 Possible outputs:
 
-Questions:
+### Perseids
+* SoSOL Service Manager (client to LLT)
+* BSP cache and notification service (service to LLT)
+* Alpheios Editors (client to LLT)
+* Alpheios plugins (client to LLT)
+
+## Questions:
 * ability for X509 certificate exchange with bsp? (for direct deposit of results to cache service)
 *  options for parsing?
     * pre-tokenized?
@@ -21,3 +29,4 @@ Questions:
 * lexical entity uris?
 * latin lexical entity inventory 
 * visualization of parser decision tree?
+* what if anything is currently viable as a runtime call?
