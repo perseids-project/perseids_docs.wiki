@@ -17,6 +17,7 @@ Possible inputs:
 Possible outputs:
 
 ### Perseids
+* Annotation Service (proxy to LLT)
 * SoSOL Service Manager (client to LLT)
 * BSP cache and notification service (service to LLT)
 * Alpheios Editors (client to LLT)
