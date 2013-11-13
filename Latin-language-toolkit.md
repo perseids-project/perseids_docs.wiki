@@ -47,6 +47,7 @@ The following additional workflows, which aren't currently supported by either L
     * support service calls upon finalization
 * SoSOL community review board fixes required
 * Alpheios editor changes required to support categorization of corrections (LLT team to provide categorization vocabulary for their parser)
+* Latin Lexical Entity inventory will be started from combination of Perseus and LLT data and used to enable lexical entity URIs in morphology service output for Latin
 
 ## Workflow Details
 
@@ -67,7 +68,10 @@ The following additional workflows, which aren't currently supported by either L
 1. Reviewer accepts as final annotation
 1. SoSOL Finalization process submits corrections to LLT corrections service
 
-
+## Related Workflow Depencencies
+* Better support for pedagogical tag sets for treebanking and ability to edit using multiple tag sets at once, saving multiple annotations
+* Use of lexical entity and lexical token uris in treebank data
+* ...
 
 
  
