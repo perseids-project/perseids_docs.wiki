@@ -46,6 +46,7 @@ CTS URN versioning |
 [Text To Image Mapping](Text-to-Image-Mapping) | prototype
 Performance/scalability |
 [Alpheios Editor integration](Alpheios-Integration) | started
+[Latin Language Toolkit](Latin-Language-Toolkit) | Started
 Catalog interface integration | 
 hOCR support |
 CoPhiProofreader integration |
@@ -71,10 +72,4 @@ auto-identify language and mimetype for template |
 *Deliverable* | *Status*
 --- | ---
 Integration with SoSOL | 
-
-### Integrations
-*Deliverable*|*Status*
---- | ---
-[Latin Language Toolkit](Latin-Language-Toolkit) | Started
-
 
