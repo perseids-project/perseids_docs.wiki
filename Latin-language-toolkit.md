@@ -1,47 +1,73 @@
-## Perseids Workflows
-* preparation of text for morpho-syntactic annotation 
-    * template creation
-    * pre-parse
-* board review of submitted morpho-syntactic annotation
-* user check of in-progress annotation
-* feedback of manual curation data to related service 
-* maintance/update of lexical entity inventory
-* dynamic syllabus - search/filter of sentences by selected criteria
+## Overview of Proposed Functionality and Supported Workflows
 
-## Integration points
-### LLT
-* segmentation
-* tokenization 
-* full syntactic parse
-* clause identification
-* corrections from parser (both alpheios editor and perseids/sosol as clients)
-* corrections to parser
+Integration with the [Latin Language Toolkit](http://christof.github.io/llt/) will directly enable us to support the following workflows identified in the original proposal:
 
-Possible inputs:
-* single phrase or sentence
-* document (supported formats?)
-    * specified by URI
-    * text supplied 
-* corrected parse
-* Options..?
+* Automatic creation of annotation templates and population of annotation data for
+supported annotation types using analytical services.
+    * Related LLT APIs:
+        * Segmentation  
+        * Tokenization
+        * Parse
+* Support for more configurable options for tokenization and segmentation of input TEI texts 
+    * Related LLT APIs:
+        * Segmentation  
+        * Tokenization
+* Feedback of manual curation data to related service 
+    * Related LLT APIs:
+        * Correction/Categorization?
+* Dynamic Syllabus: ability to search a corpus for passages meeting user-supplied thresholds for matching/non-matching vocabulary and grammar
+    * Use of full texts (Latin) parsed by LLT
+* Dynamic Syllabus: identification of common grammatical constructions from morpho-syntactic annotations
+    * Use full texts (Latin) parsed by LLT
 
-Possible outputs:
+The following additional workflows, which aren't currently supported by either LLT or Perseids, but which are in long-term plans for each and could be considered for future work, given additional support, include:
 
-### Perseids
-* Annotation and/or Morphology Service (LLT as remote "repository" or engine?)
-    * or BSP cache and notification service (service to LLT) ?
-* SoSOL Service Manager (client to LLT)
-* Alpheios Editors (client to LLT)
-* Alpheios plugins (client to LLT)
+* Use of analytical services to expedite review process for morpho-syntactic annotation
+* Real-time responsive automated user feedback during annotation (e.g. user chooses something the rule-based parser logic knows is impossible)
+* Visualizations of parser logic/decision trees for pedagogical purposes
+* Creation of machine-actionable curation/provenance data tracking complex interactions between annotators, editors and parsers in the annotate/review/correct/submit workflows
+* Expanded use cases for dynamic syllabus related to:
+    * search/filter/selection based on grammatical construction
+    * pre-identification of clauses for annotation
+    * submission of complete trees for automated parser correction (i.e. where no gold-standard exists)
+* Layered Annotations of Anaphora, Ellipses, Cross-Sentence Linkages, etc.
 
-## Questions and Discussion Points
-* ability for X509 certificate exchange with bsp? (for direct deposit of results to cache service)
-*  options for parsing?
-    * pre-tokenized?
-    * tokenized by llt
-* lexical entity uris?
-* latin lexical entity inventory 
-* visualization of parser decision tree? (can we model this in the alpheios editor??)
-* what if anything is currently viable as a runtime call?
-* Annotation Service API 
-* Morphology Service API
+## Implementation Plan
+* We will deploy the LLT services on the Perseids server designated for supporting services (i.e. services.perseids.org)
+    * Tokenization, Segmentation Services will be provided by LLT as WAR files which can be deployed under Tomcat and use a Postgresql database (negligible disk space required)
+    * Parse, correction service deployment requirements still TBD
+* All LLT Services will accept URIs which can be resolved to plain text 
+* Perseids/SoSOL workflow will use BSP Cache Service to manage workflows which involve calls to multiple LLT services 
+* Perseus Linked Data Services will support text format URIs for all text to be parsed by the LLT
+* Annotation Service API will be extended to produce text based templates parsed from various types of TEI markup (e.g. including support for customized handling of app crit elements, etc.)
+* Annotation Service change required to enable pre-tokenized and segmented text as input
+* Morphology Service change required enable pre-tokenized text as input
+* SoSOL review workflow changes required to 
+    * support service calls upon review and option to "accept" but return for additional processing
+    * support service calls upon finalization
+* SoSOL community review board fixes required
+* Alpheios editor changes required to support categorization of corrections (LLT team to provide categorization vocabulary for their parser)
+
+## Workflow Details
+
+### Curation of Pre-parsed texts
+1. We will use the LLT to pre-parse a handle of Latin texts (exact texts TBD, will be mostly Caesar but should try at least one other author) and put the results in to the Perseids git repository of treebanks available for curation
+
+### Classroom Annotation Workflow
+1. Professor creates syllabus including any of the following morpho-syntactic annotation targets
+    * passages from Perseus 
+    * professor-supplied sentences
+    * student-supplied sentences
+1. Student starts one of the above-listed syllabus assignments
+1. Perseids SoSOL initiations workflow that calls LLT Segmentation and Tokenization services and Tufts Annotation and Morphology Services to produce a template for Annotation and present the Alpheios editor interface to the user
+1. Student corrects automatic morphological analyses in template and submits to Perseids Review Board/Community
+1. Reviewer initiates SoSOL workflow engine to request pre-parse of morphologically annotated sentences from LLT parse service and return to student for curation of syntax.
+1. Student corrects and adds to syntactic parse, categorizing corrections
+1. Student submits corrections to Perseids Review Board/Community
+1. Reviewer accepts as final annotation
+1. SoSOL Finalization process submits corrections to LLT corrections service
+
+
+
+
+ 
