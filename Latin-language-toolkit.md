@@ -1,6 +1,7 @@
 ## Overview of Proposed Functionality and Supported Workflows
 
-Integration with the [Latin Language Toolkit](http://christof.github.io/llt/) will directly enable us to support the following workflows identified in the original proposal:
+### In Scope
+Integration with the [Latin Language Toolkit](http://christof.github.io/llt/) will directly enable us to support the following in-scope workflows identified in the original proposal:
 
 * Automatic creation of annotation templates and population of annotation data for
 supported annotation types using analytical services.
@@ -19,6 +20,8 @@ supported annotation types using analytical services.
     * Use of full texts (Latin) parsed by LLT
 * Dynamic Syllabus: identification of common grammatical constructions from morpho-syntactic annotations
     * Use full texts (Latin) parsed by LLT
+
+### Out of Scope
 
 The following additional workflows, which aren't currently supported by either LLT or Perseids, but which are in long-term plans for each and could be considered for future work, given additional support, include:
 
