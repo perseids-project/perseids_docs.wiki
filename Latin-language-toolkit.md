@@ -25,10 +25,10 @@ supported annotation types using analytical services.
 
 The following additional workflows, which aren't currently supported by either LLT or Perseids, but which are in long-term plans for each and could be considered for future work, given additional support, include:
 
-* Use of analytical services to expedite review process for morpho-syntactic annotation
-* Real-time responsive automated user feedback during annotation (e.g. user chooses something the rule-based parser logic knows is impossible)
-* Visualizations of parser logic/decision trees for pedagogical purposes
-* Creation of machine-actionable curation/provenance data tracking complex interactions between annotators, editors and parsers in the annotate/review/correct/submit workflows
+1. Use of analytical services to expedite review process for morpho-syntactic annotation
+1. Real-time responsive automated user feedback during annotation (e.g. user chooses something the rule-based parser logic knows is impossible)
+1. Visualizations of parser logic/decision trees for pedagogical purposes
+1. Creation of machine-actionable curation/provenance data tracking complex interactions between annotators, editors and parsers in the annotate/review/correct/submit workflows
 * Expanded use cases for dynamic syllabus related to:
     * search/filter/selection based on grammatical construction
     * pre-identification of clauses for annotation
