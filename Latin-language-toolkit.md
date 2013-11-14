@@ -76,5 +76,6 @@ The following additional workflows, which aren't currently supported by either L
 * Use of lexical entity and lexical token uris in treebank data
 * ...
 
-
+## Outstanding Questions
+1. What is the best way to deal with multi-lingual text in input to the tokenization/segmentation APIs?. It's an edge case, but if the text is from  properly marked-up XML, we should know before we strip the markup for segmentation and tokenization what language it is. We could indicate that in some way. The current default perseus approach to this has been to use tags like <L></L> (e.g. for latin) around the foreign text in stripped output, but that doesn't adhere to any standard and  it wouldn't strictly speaking be plain text anymore. Identification of language should be a pretty straightforward thing using Unicode classes so maybe it isn't a big issue for this to be handled redundantly in the tokenizer. But I also have questions about what it means to have a foreign string in a sentence being annotated for morphology and syntax - I don't see anything in our guidelines about how annotators are supposed to handle that.
  
