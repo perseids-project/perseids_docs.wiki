@@ -64,11 +64,13 @@ Text analysis service integration |
 --- | ---
 Tokenization Configuration |
 auto-identify language and mimetype for template |
+template for production of plain text for annotation (without segmentation/tokenization logic applied | 
 
 
 ### Morphology Service Enhancements
 *Deliverable* | *Status*
 --- | ---
+application of frequency data to order of analyses |
 
 ### Perseus Catalog Enhancements
 *Deliverable* | *Status*
