@@ -32,6 +32,8 @@ September 2013 - Aug 2015
 * [ULEI Fall 2013 Fragmentary Texts](http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/)
 * [ULEI Fall 2013 Treebanking](http://sites.tufts.edu/perseids/workflows/treebanking-workflows/)
 
+## User Feedback
+[Perseids User Feedback](Perseids-User-Feedback)
 
 ## Technical Deliverables
 ### SoSOL Enhancements
