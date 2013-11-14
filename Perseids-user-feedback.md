@@ -15,3 +15,4 @@
 * Improvements to tokenization procedures (e.g. for Latin, automatic split of enclytics)
 * Support for nested tag sets
 * Support for automated linking to various grammars while annotating
+* Use of frequency data or other means to improve automatic morphological analysis during template creation.
