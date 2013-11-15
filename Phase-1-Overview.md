@@ -72,6 +72,7 @@ sentence segmentation and tokenization fixes (e.g. see https://github.com/Perseu
 *Deliverable* | *Status*
 --- | ---
 application of frequency data to order of analyses |
+use lexical entity uris for Latin |
 
 ### Perseus Catalog Enhancements
 *Deliverable* | *Status*
