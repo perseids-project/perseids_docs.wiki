@@ -64,7 +64,8 @@ Text analysis service integration |
 --- | ---
 Tokenization Configuration |
 auto-identify language and mimetype for template |
-template for production of plain text for annotation (without segmentation/tokenization logic applied | 
+template for production of plain text for annotation (without segmentation/tokenization logic applied |
+sentence segmentation and tokenization fixes (e.g. see https://github.com/PerseusDL/perseids_treebanking/issues/1) |  
 
 
 ### Morphology Service Enhancements
