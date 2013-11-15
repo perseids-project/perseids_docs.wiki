@@ -5,9 +5,11 @@
 * During review have ability to automatically compare against one or more selected gold standards 
 * Ability to use a parser to automatically correct a complete or partial annotation
 * Ability to annotate and correct anaphora
-* Better handling of ellipses and cross-sentence linking
+* Better handling of ellipses
     * ability to supply the elided form while annotating
     * ability to use a uri to point at the implied reference
+* Support for cross-sentence linking
+    * The ability to tag so as to link sentences back and forth with one another will allow for analyses of rhetorical figures (ellipsis and anaphora being the first), and eventually to stylistic and literary analysis. 
 * Pedagogical/research focused annotation tags
 * Ability to support multiple layers and types of annotation (e.g. while doing morpho-syntactic annotation, ability to annotate named entities, semantic meaning, etc.)
 * Ability to display short definition, translation, morphemes in annotation interface
