@@ -1,6 +1,6 @@
 Steps to populate a base inventory:
 
-1. Extract all distinct lemmas from 
+1. Extract all distinct lemmas (and any available short defs) from 
     1. Lewis & Short Lexicon (via Alpheios index)
     1. Perseus hib_lemmas table
     1. Philologic DB 
