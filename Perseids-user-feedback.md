@@ -20,5 +20,6 @@
 * Use of frequency data or other means to improve automatic morphological analysis during template creation.
 * Ability automatically renumber elements in the tb.xml file (e.g. after splitting/joining words and sentences)
 * Intelligent versioning/review process whereby the changes can be filtered by the type of change
-    * e.g. the process would identify places where we changed tokens (and / or word ids) while ignoring changes to things like pos and head, and vice-versa. This will help not only in reviewing but also in ultimate re-syncing of the annotations with the underlying source text.
+    * e.g. the process would identify places where we changed tokens (and / or word ids) while ignoring changes to things like pos and head, and vice-versa. This will help not only in reviewing but also in ultimate re-syncing of the annotations with the underlying source text
+* display urn/url identifier for sentence in edit and list displays 
 
