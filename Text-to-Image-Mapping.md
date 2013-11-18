@@ -66,11 +66,16 @@ The query uri end point is optional -if not specified the default defined for th
 
 The make_ICT_link function uses the results of a sparql query to populate a select box for the image urns in the results, and an iframe to contain the Image Citation Tool focused on the selected image urn.
 
+The do_facs_link function is a click handler on html elements with data-facs attributes (used in the epi cts preview display, which transforms TEI elements with @facs attributes to spans with data-facs attribute containing the contents of the TEI @facs element).  Changes the src attribute of an iframe with the id of ict_frame to one of
+    * if value of the data-facs (i.e. @facs) attribute is a full URL  (i.e. starts with http) it is used as is 
+    * if the value of the data-facs attribute is a cite urn, it is added to the url of the cite image service context_url path
+        * cite_image_service context_url path is defined in tools.yml and put into the view by the controller
+
 # Next steps for the prototype
 
 * Move the locations of the default sparql endpoint and the image citation tool into config files and out of the perseus layout metadata. I have since created a tools.yaml config file and a Tools manager module (in the lib directory) to serve as the interface to it. I think we want to configure the location of the ICT tool here (i.e. in the same manner as I've done there for the treebank editor).  I have been planning setting up a parallel structure for services (i.e. services.yaml and Services manager module)  and I think that's where we might configure the access to the sparql end point.
 
-* Leverage the image annotations in the preview display to provide a dynamic interaction between text and image.
+* Improve the the preview display (i.e. navigating between text and annotations)
 
 * Improve the display, particularly when a user can navigate between multiple images
 
@@ -78,3 +83,5 @@ The make_ICT_link function uses the results of a sparql query to populate a sele
     * I think ideally we manage these annotations as separate objects in a CITE collection
 
 * Expose the hidden query defaults in a form that allows the user to specify other endpoints and queries
+
+
