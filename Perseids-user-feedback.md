@@ -23,3 +23,11 @@
     * e.g. the process would identify places where we changed tokens (and / or word ids) while ignoring changes to things like pos and head, and vice-versa. This will help not only in reviewing but also in ultimate re-syncing of the annotations with the underlying source text
 * display urn/url identifier for sentence in edit and list displays 
 
+## Alignment Editor Desiderata (2013-11-19 Discussion with Stella, Maryam, Frederik - ULEI)
+* Support rtl text for languages other than arabic
+* Ability to see related annotations (e.g. treebanking) and alignments (e.g. see french while working on English) while aligning
+* Ability to search texts by criteria (e.g. which use lemma X) and select for alignment
+* support for character-based alignment (e.g. align only endings)
+* increased (or no) limits on number of words which can be aligned at one time
+* ability to customize segmentation approach for alignment (e.g. sentences are not always the right chunk)
+* Ability to compare against different gold-standards (e.g. maximally vs minimally aligned, etc.)
