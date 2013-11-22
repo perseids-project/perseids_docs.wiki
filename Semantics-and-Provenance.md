@@ -64,10 +64,11 @@ We can say:
 
 And we can use these identifiers in the treebank annotations rather than referring to strings from the source text, e.g.
 
-`<sentence id=”1” doc_id=”urn:cts:greekLit:tlgxxxx.tlgyyyy.perseus-grc1” subdoc=”1.1-1.3”>
-    <word id=”1” form=”urn:cite:perseus:grclextok.lex56789.1” lemma=”urn:cite:perseus:grclexent.lex24302.1”>
-    ...
-</sentence>`
+`<sentence id=”1” doc_id=”urn:cts:greekLit:tlgxxxx.tlgyyyy.perseus-grc1” subdoc=”1.1-1.3”>`
+`    <word id=”1” form=”urn:cite:perseus:grclextok.lex56789.1” 
+        lemma=”urn:cite:perseus:grclexent.lex24302.1”/>`
+`    ...`
+`</sentence>`
 
 And later on, if someone decides that ‘εἴ περ’ in the source text really was a typo and not an alternate spelling, and we try to apply our annotation of ‘εἴ περ’ but don’t find that specific set of characters in the version of text we are applying it to, the system can make educated guesses about what to do by traversing a graph of the alternate normalized forms of the lemma urn:cite:perseus:grclexent.lex24302.1 to look for matches in the text (or even easier, if the two alternatives are also linked via an owl:sameAs statement).
 
