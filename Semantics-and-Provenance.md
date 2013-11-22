@@ -74,8 +74,6 @@ And later on, if someone decides that ‘εἴ περ’ in the source text real
 
 And because the annotations themselves are anchored at the level of the citation to urn:cts:greekLit:tlgxxxx.tlgyyyy.perseus-grc1:1.1-1.3, we can make similar educated guesses when it comes to applying the annotations to alternate editions of the same work, and so forth.
 
-(Gernot points out that a better example here might have been to use one that is less obvious, such as Latin templo/templi -- my limited knowledge of Greek and Latin has me picking the simplest case).
-
 Although this is an extremely simple example, and I’m sure there will be some cases we just cannot resolve automatically after-the-fact this way, for Perseids at least, I’d like to take a leap of faith and say that this approach, in combination with other approaches to track provenance (and in some cases preserve intermediate data sets in the annotation workflow) is worth pursuing for Perseids because I don’t think it’s realistic to expect that in all cases we can keep every annotation made on every text completely in sync at all times with all variations past present and future on that text. 
 
 On the topic of provenance and intermediate data sets - an example of just one workflow I envision supporting in Perseids (this is the case where we have the source text in our system to start with) goes something like this:
