@@ -54,9 +54,11 @@ If we have inventories of distinct Greek lexical tokens, with each token having 
 `urn:cite:perseus:grclextok.lex56789.1 hasNormalizedLabel ‘εἴ περ’`
 
 And the lexical entity 
+
 `urn:cite:perseus:grclexent.lex24302.1 hasNormalizedForm ‘εἴπερ’`
 
 We can say:
+
 `urn:cite:perseus:grclextok.lex12345.1 isFormOf urn:cite:perseus:grclexent.lex24302.1`
 `urn:cite:perseus:grclextok.lex56789.1 isFormOf urn:cite:perseus:grclexent.lex24302.1`
 
