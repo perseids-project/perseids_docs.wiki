@@ -76,6 +76,8 @@ And because the annotations themselves are anchored at the level of the citation
 
 Although this is an extremely simple example, and I’m sure there will be some cases we just cannot resolve automatically after-the-fact this way, for Perseids at least, I’d like to take a leap of faith and say that this approach, in combination with other approaches to track provenance (and in some cases preserve intermediate data sets in the annotation workflow) is worth pursuing for Perseids because I don’t think it’s realistic to expect that in all cases we can keep every annotation made on every text completely in sync at all times with all variations past present and future on that text. 
 
+A step we really need to take soon is to come up with a reasonably representative sample of some scenarios that are likely to occur (and maybe a set of sample edge cases) and carry them through to see what data points we will need to link, by what ontologies, and where we will run into problems.
+
 On the topic of provenance and intermediate data sets - an example of just one workflow I envision supporting in Perseids (this is the case where we have the source text in our system to start with) goes something like this:
 
 1. User selects a passage, identified by CTS URN, for annotation and indicates their preferences for tokenization and segmentation etc.
