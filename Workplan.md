@@ -10,9 +10,11 @@ Annotation Services | Plain text template | Jan 14
 Annotation Services | Tokenization/Segmentation Options | Jan 14
 SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan 14 (US Spring Semester)
 SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan 14 (US Spring Semester)
-SoSOL (Treebank Data) | Improvements to review interface | Jan 14 (US Spring Semester)
+SoSOL (Treebank/Alignment Data) | Various improvements to review interface | Jan 14 (US Spring Semester)
 Alpheios Treebank Editor | display urn/url identifier for sentence in edit display | Jan 14 (US Spring Semester
 Alpheios Alignment Editor | changes to enable SoSOL integration | Jan 14 (US Spring Semester)
+Alpheios Alignment Editor | fix support for RTL  | Jan 14 
+Alpheios Alignment Editor | increase/eliminate word count limits | Jan 14
 SoSOL (Tools and Services) | Prepare for Named Entity Hackathon | Feb 14
 SoSOL (Shibboleth) | Encryption Support | Mar 14 (ULEI Spring Semester)
 SoSOL (Shibboleth ) | Add Shib to OpenID enabled account | Mar 14 (ULEI Spring Semester)
