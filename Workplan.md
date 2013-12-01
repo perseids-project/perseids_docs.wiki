@@ -6,6 +6,7 @@ SoSOL (Edit/Dissemination) | Support for Manuscript glyph mapping and display | 
 SoSOL (Disseminations) | Prototype dissemination of HTML edition for Inscriptions (based on epifacs demo code)| end of Dec 13
 Perseus 4 | search triple store and display commentary annotations | end of Dec 13
 Morphology Service | Updates to URI mapping feature (SPARQL Query Support) | Dec 13
+Morphology Service  | Stem/Lemma Update API | Dec 13 ??
 Annotation Services | Plain text template | Jan 14
 Annotation Services | Tokenization/Segmentation Options | Jan 14
 SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan 14 (US Spring Semester)
