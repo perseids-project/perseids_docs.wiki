@@ -1,5 +1,6 @@
 *Component* | *Deliverable* | *Target Date*
 --- | --- | ---
+CITE Collections | Corrections to Myth Commentary Collection (fix user urls) | early Dec 13
 CITE Collections | Manuscript Image Collection Setup | early Dec 13
 CITE Collections | Latin Lexical Entity Inventory - base | early Dec 13
 SoSOL (Edit/Dissemination) | Support for Manuscript glyph mapping and display | early Dec 13 
