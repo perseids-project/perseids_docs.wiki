@@ -12,7 +12,7 @@ Annotation Services | Tokenization/Segmentation Options | Jan 14
 Documentation | TEI Guidelines for Manuscripts class | Jan 14 (US Spring Semester)
 SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan 14 (US Spring Semester)
 SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan 14 (US Spring Semester)
-SoSOL (Treebank/Alignment Data) | Various improvements to review interface | Jan 14 (US Spring Semester)
+SoSOL | Various improvements to review interface (diffs for treebank/alignment data, "gold standard" support, better capturing of events and board approval| Jan 14 (US Spring Semester)
 Alpheios Treebank Editor | display urn/url identifier for sentence in edit display | Jan 14 (US Spring Semester
 Alpheios Alignment Editor | changes to enable SoSOL integration | Jan 14 (US Spring Semester)
 Alpheios Alignment Editor | fix support for RTL  | Jan 14 
