@@ -9,6 +9,7 @@ Morphology Service | Updates to URI mapping feature (SPARQL Query Support) | Dec
 Morphology Service  | Stem/Lemma Update API | Dec 13 ??
 Annotation Services | Plain text template | Jan 14
 Annotation Services | Tokenization/Segmentation Options | Jan 14
+Documentation | TEI Guidelines for Manuscripts class | Jan 14 (US Spring Semester)
 SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan 14 (US Spring Semester)
 SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan 14 (US Spring Semester)
 SoSOL (Treebank/Alignment Data) | Various improvements to review interface | Jan 14 (US Spring Semester)
