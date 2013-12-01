@@ -1,0 +1,23 @@
+*Component* | *Deliverable* | *Target Date*
+--- | --- | ---
+CITE Collections | Manuscript Image Collection Setup | early Dec 13
+CITE Collections | Latin Lexical Entity Inventory - base | early Dec 13
+SoSOL (Edit/Dissemination) | Support for Manuscript glyph mapping and display | early Dec 13 
+SoSOL (Disseminations) | Prototype dissemination of HTML edition for Inscriptions (based on epifacs demo code)| end of Dec 13
+Perseus 4 | search triple store and display commentary annotations | end of Dec 13
+Morphology Service | Updates to URI mapping feature (SPARQL Query Support) | Dec 13
+Annotation Services | Plain text template | Jan 14
+Annotation Services | Tokenization/Segmentation Options | Jan 14
+SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan 14 (US Spring Semester)
+SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan 14 (US Spring Semester)
+SoSOL (Treebank Data) | Improvements to review interface | Jan 14 (US Spring Semester)
+Alpheios Treebank Editor | display urn/url identifier for sentence in edit display | Jan 14 (US Spring Semester
+Alpheios Alignment Editor | changes to enable SoSOL integration | Jan 14 (US Spring Semester)
+SoSOL (Tools and Services) | Prepare for Named Entity Hackathon | Feb 14
+SoSOL (Shibboleth) | Encryption Support | Mar 14 (ULEI Spring Semester)
+SoSOL (Shibboleth ) | Add Shib to OpenID enabled account | Mar 14 (ULEI Spring Semester)
+SoSOL (CITE) |  ability to edit an existing CITE collection item | Mar 14 (ULEI Spring Semester)
+SoSOL (CITE) | additional collection types (e.g. Lost Content Item collection) | Mar 14 (ULEI Spring Semester)
+SoSOL (Dissemination) | Digital Edition for Fragmentary Texts (Berti Demo) | Mar 14 (ULEI Spring Semester)
+SoSOL (OAC UI) | all of the relevant text should be available to work with as either the target or the body of the annotation | Mar 14 (ULEI Spring Semester)
+SoSOL (OAC UI) | ability to query and identify external sources as the body/target of an annotation | Mar 14 (ULEI Spring Semester)
