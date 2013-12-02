@@ -32,10 +32,10 @@ Alpheios Alignment Editor | increase/eliminate word count limits | Jan '14
 Morphology Service  | Stem/Lemma Update API | Feb '14
 IAM Services (Bamboo Prototype) | Deployed and available for testing | Feb '14
 SoSOL (Tools and Services) | TBD Preparations for Named Entity Hackathon | Feb '14
-SoSOL (Shibboleth) | Encryption Support | Mar '14 (ULEI Spring Semester)
+SoSOL (Shibboleth) | Encryption Assertion Support | Mar '14 
 SoSOL (Shibboleth ) | Add Shib to OpenID enabled account | Mar '14 
 SoSOL (CITE) |  ability to edit an existing CITE collection item | Mar '14 
 SoSOL (CITE) | additional collection types (e.g. Lost Content Item collection) | Mar '14 
 SoSOL (Dissemination) | Digital Edition for Fragmentary Texts (Berti Demo) | Mar '14 
-SoSOL (OAC UI) | all of the relevant text should be available to work with as either the target or the body of the annotation | Mar '14 
+SoSOL (OAC UI) | annotation target/body functional parity | Mar '14 
 SoSOL (OAC UI) | ability to query and identify external sources as the body/target of an annotation | Mar '14 
