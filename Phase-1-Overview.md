@@ -15,17 +15,7 @@ September 2013 - Aug 2015
 ## Use Case and Design Docs
 * [Use Case/Capabilities Diagram](http://www.gliffy.com/go/publish/4261252)
 * [Semantics and Provenance](Semantics-and-Provenance)
-
-## User Stories 
-* Login with institutional credentials
-* Discover an existing TEI text in the Perseus and submit an emendation
-* Discover an text without TEI in the Perseus Catalog and submit a transcription or translation
-* Request morpho-syntactic parse of text and curate
-* Create a simple commentary annotation 
-* Create a named entity annotation
-* Create a digital publication of an Inscription
-* Create a digital publication of Fragmentary Texts
-* ...
+* [User Stories](User-Stories)
 
 ## Pilots
 * [Tufts Fall 2013 Mythology Class](http://sites.tufts.edu/perseids/projects/epifacs/greek-and-roman-mythology-class-fall-2013/)
