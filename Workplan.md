@@ -31,7 +31,7 @@ Alpheios Alignment Editor | changes to enable SoSOL integration | Jan '14
 Alpheios Alignment Editor | fix support for RTL  | Jan '14 
 Alpheios Alignment Editor | increase/eliminate word count limits | Jan '14
 Morphology Service  | Stem/Lemma Update API | Feb '14
-IAM Services (Bamboo Prototype) | "Perseus Person" services deployed and available for testing | Feb '14
+IAM Services (Bamboo Prototype) | Finish service, certificate, policy deployments | Feb '14
 SoSOL (Tools and Services) | TBD Preparations for Named Entity Hackathon | Feb '14
 SoSOL (Shibboleth) | Encryption Assertion Support | Mar '14 
 SoSOL (Shibboleth ) | Add Shib to OpenID enabled account | Mar '14 
