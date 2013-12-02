@@ -31,7 +31,7 @@ Alpheios Alignment Editor | fix support for RTL  | Jan '14
 Alpheios Alignment Editor | increase/eliminate word count limits | Jan '14
 Morphology Service  | Stem/Lemma Update API | Feb '14
 IAM Services (Bamboo Prototype) | Deployed and available for testing | Feb '14
-SoSOL (Tools and Services) | Prepare for Named Entity Hackathon | Feb '14
+SoSOL (Tools and Services) | TBD Preparations for Named Entity Hackathon | Feb '14
 SoSOL (Shibboleth) | Encryption Support | Mar '14 (ULEI Spring Semester)
 SoSOL (Shibboleth ) | Add Shib to OpenID enabled account | Mar '14 
 SoSOL (CITE) |  ability to edit an existing CITE collection item | Mar '14 
