@@ -7,11 +7,11 @@ SoSOL (Edit/Dissemination) | Support for Manuscript glyph mapping and display | 
 CITE Collections | Finalize all Tufts Myth class student contributions to Myth Commentary Collection | Dec '13
 SoSOL (Disseminations) | Prototype dissemination of HTML edition for Inscriptions (based on epifacs demo code)|  Dec '13
 Perseus 4 | search triple store and display commentary annotations | Dec '13
-Annotation Services | Plain text template | Jan '14
-Annotation Services | Tokenization/Segmentation Options | 'Jan 14
+SoSOL | Service Integration (Annotation, LLT Tokenization & Segmentation, Cache & Notification) | Jan '14 (US Spring Semester)
+Tufts Annotation Service | Plain text template | Jan '14
+Tufts Annotation Services | Tokenization/Segmentation Options (Greek) | 'Jan 14
 SoSOL (CTS Identifiers) | CTS Versioning, translation support, schema customization | Jan '14
-Documentation | TEI Guidelines for Manuscripts class | Jan '14 (US Spring Semester)
-SoSOL | Service Integration (Annotation, Tokenization, Segmentation, Cache & Notification) | Jan '14 (US Spring Semester)
+Documentation | Instructions for Manuscripts class | Jan '14 (US Spring Semester)
 SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan '14 (US Spring Semester)
 SoSOL | Various improvements to review interface (diffs for treebank/alignment data, "gold standard" support, better capturing of events and board approval| Jan '14 (US Spring Semester)
 Alpheios Treebank Editor | display urn/url identifier for sentence in edit display | Jan '14 (US Spring Semester
