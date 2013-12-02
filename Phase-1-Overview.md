@@ -24,7 +24,7 @@ September 2013 - Aug 2015
 * [ULEI Fall 2013 Fragmentary Texts](http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/)
 * [ULEI Fall 2013 Treebanking](http://sites.tufts.edu/perseids/workflows/treebanking-workflows/)
 * ULEI Spring 2014 Fragmentary Texts 
-* [UNL/LLT Treebanking Virtuous Circle Pilot](Latin-language-toolkit#classroom-annotation-workflow)
+* [Fall 2014 UNL/LLT Treebanking Virtuous Circle Pilot](Latin-language-toolkit#classroom-annotation-workflow)
 
 ## User Feedback
 [Perseids User Feedback](Perseids-User-Feedback)
