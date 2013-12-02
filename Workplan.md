@@ -2,7 +2,7 @@
 *Date* | *Milestone*
 --- | ---
 Jan '14	| Tufts 2014 Latin Medieval Manuscripts class: use Perseids SoSOL to transcribe Law Compendium and map text to images
-Jan '14 | UNL Treebanking Pilot: begin migration to integrated Perseids SoSOL/Alpheios environment ?
+Jan '14 | UNL Treebanking Pilot: begin migration to integrated Perseids SoSOL/Alpheios environment
 Feb '14 | IAM Services Bamboo Prototype: "Perseus Person" services deployed and available for testing with P5
 Mar '14 | Pelagios Integration: Tufts Manuscripts annotating medieval places in Perseids SoSOL and Pelagios
 Apr '14 | ULEI Fragmentary Texts Class: use Perseids SoSOL to annotate text reuse (identify, translate, align, treebank)
