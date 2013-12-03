@@ -25,6 +25,7 @@ SoSOL (CTS Identifiers) | CTS Versioning, translation support, schema customizat
 Documentation | Instructions for Manuscripts class | Jan '14 
 SoSOL (Treebank Data) | additional validation and automatic correction of treebank markup (renumbering, etc.) | Jan '14 
 SoSOL (Treebank Data) | support for custom tag formats | Jan '14 
+SoSOL (Treebank Data) | use lexical entity URIs from Morph Service output | Jan '14
 SoSOL | Various improvements to review interface (diffs for treebank/alignment data, "gold standard" support, better capturing of events and board approval| Jan '14 
 Alpheios Treebank Editor | display urn/url identifier for sentence in edit display | Jan '14 
 Alpheios Alignment Editor | changes to enable SoSOL integration | Jan '14 
