@@ -12,7 +12,7 @@ Apr '14 | ULEI Fragmentary Texts Class: use Perseids SoSOL to annotate text reus
 *Component* | *Deliverable* | *Target Date*
 --- | --- | ---
 CITE Collections | Latin Lexical Entity Inventory - base inventory linked to Morph service | Dec '13
-Morphology Service | Updates to URI mapping feature (SPARQL Query Support) | Dec '13
+Morphology Service | [Updates to URI mapping feature (SPARQL Query Support)](https://projectbamboo.atlassian.net/browse/BSPSVC-150) | Dec '13
 CITE Collections | Manuscript Image Collection Setup | Dec '13 
 SoSOL (Edit/Dissemination) | Support for Manuscript glyph mapping and display | Dec '13 
 CITE Collections | Finalize all Tufts Myth class student contributions to Myth Commentary Collection | Dec '13
