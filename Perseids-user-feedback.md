@@ -31,3 +31,29 @@
 * increased (or no) limits on number of words which can be aligned at one time
 * ability to customize segmentation approach for alignment (e.g. sentences are not always the right chunk)
 * Ability to compare against different gold-standards (e.g. maximally vs minimally aligned, etc.)
+
+## Feedback from Tufts Fall Myth Class - Commentary Annotation Feature
+* Improvements to word count limits: display current word count on editing screen and in error message. Verify that word count is correct (seems to be different from ms word, eg.)
+* Submission screen not user friendly: difficult to figure out how to submit
+* Review enhancement: would to be able to be able to add comments directly in essays 
+* Edit interface: insufficient formatting options - e.g. would like to be able to have paragraph distinctions 
+* Review Comments: most students read review comments in the email rather than in the SoSOL interface and email formatting was not very good.  
+* Successful use on use tablets, phones, ipods
+* Notifications: should be configured to send a notification to owner upon submission 
+* Review workflow: need a way to identify in the system when a board member is current voting on an identifier so that comments aren't duplicated (e.g in a board where 1 vote = accept or reject)
+* Review workflow: once a  review cycle is initiated subsequent submissions should be directed to the original reviewer (with ability to override or pass to other reviewer if necessary)
+* Account setup: Use of nicknames on accounts difficult for reviewers
+* Review workflow: would be nice to have the ability to limit # of times to submit for revision
+* Statistics/Events: need interface to query statistics and additional event recording (e.g. record event for rejection)
+* Should support separate bibliography feature for commentaries (so doesn't get included in word count)
+* Links to commentary targets in editing interface need to work
+* Notifications: should have ability to send reminders to users with work in progress that hasn't been submitted
+
+## Feedback from Tufts Fall Myth Class - Dynamic Syllabus Prototype 
+* Mixed SSL/Non-SSL Content not handled well by all browsers (display of non-SSL perseus content - i.e. the AA data - in iframe of an SSL site needs a different solution (or SSL-enabled Perseus)
+* Difficult to read longer passages within the interactive syllabus, preferred to read them in Perseus 
+* Artifact display needs improvement - might be better to just bring them to Perseus or show the thumbnails for all images for the artifact ( sometimes it is unclear how many images are connected, sometimes hard to see the object in its entirety, sometimes didn't write the essay because they couldn't see the image at all - SSL problem)
+* Successful use on use tablets, phones, ipods
+* Pre-publication interface wasn't sufficient - wasn't clear what it was, how to access, etc. (Generally concept of 'publication' wasn't well understood - would have been better if demonstrated in advance)
+
+
