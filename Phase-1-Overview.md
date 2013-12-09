@@ -73,3 +73,7 @@ use lexical entity uris for Latin |
 --- | ---
 Integration with SoSOL | 
 
+### Perseus 4 Enhancements
+*Deliverable* | *Status*
+--- | ---
+[Display linked Annotations](P4-Linked-Annotations) | started
