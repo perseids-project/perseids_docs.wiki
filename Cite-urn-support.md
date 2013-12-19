@@ -33,5 +33,5 @@ Basic support for creating new collection object implemented. Still to do:
 Plus search SoSOL code for #TODO markers
 
 ## Design Notes
-* Change uri for inline content to use # instead of / - then have citekit interpret e.g. http://data.perseus.org/urn:cite:perseus:xxx.xx.x#commentary as a request for the commentary property of a cite object ?
+* Change uri for inline content to use # instead of / 
 
