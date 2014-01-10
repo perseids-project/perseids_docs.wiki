@@ -6,6 +6,7 @@
 * Ability to use a parser to automatically correct a complete or partial annotation
 * Ability to annotate and correct anaphora
 * Better handling of ellipses
+    * Alpheios Editor bug? https://elist.tufts.edu/wws/arc/perseids-dev/2014-01/msg00007.html
     * ability to supply the elided form while annotating
     * ability to use a uri to point at the implied reference
 * Support for cross-sentence linking
