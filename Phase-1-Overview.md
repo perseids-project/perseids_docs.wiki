@@ -23,6 +23,8 @@ September 2013 - Aug 2015
 * Tufts Fall 2013 Sallust Treebanking Students
 * [ULEI Fall 2013 Fragmentary Texts](http://sites.tufts.edu/perseids/projects/epifacs/courses/fragmentary-texts-fall-2013/)
 * [ULEI Fall 2013 Treebanking](http://sites.tufts.edu/perseids/workflows/treebanking-workflows/)
+* [Tufts Spring 2014 Medieval Latin Class](http://sites.tufts.edu/perseids/projects/epifacs/medieval-latin-january-2013/)
+* [Bodin - Citizen Scholars Project](http://sites.tufts.edu/perseids/projects/bodin/bodin-project-workplan-spring-2014/)
 * ULEI Spring 2014 Fragmentary Texts 
 * [Fall 2014 UNL/LLT Treebanking Virtuous Circle Pilot](Latin-language-toolkit#classroom-annotation-workflow)
 
