@@ -52,7 +52,7 @@ hOCR support |
 CoPhiProofreader integration |
 Data import/external annotation targets |
 GERTRUDE/eTraces integration |
-ePortfolio/[Dynamic Syllabus](Dynamic-Syllabus) Module | prototyping
+[ePortfolio](ePortfolio-Requirements)/[Dynamic Syllabus](Dynamic-Syllabus) Module | prototyping
 Text analysis service integration | 
 [Prototype: SAM](SAM-Prototype) |
 [Prototype: role based access](IAM-Prototype) |
