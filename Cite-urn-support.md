@@ -20,8 +20,10 @@ data objects identified via CITE URNs.
 
 ### Limitations/Extensions to CITE support
 * CITE collection items managed by SoSOL are for now limited to items containing only 2 properties: a citeurn property and a string property for the contents of the object.
-* I've added an extension to the CITE schema: the addition of an x-perseidsmax attribute on CITE object property defines max length of a text field 
-    * as currently implemented this is a bit of a hack - SoSOL code assumes only one restricted field per collection so that it can not need to worry about which object property to look at in the CITE inventory
+* Extensions to the CITE schema: 
+    * the addition of an x-perseidsmax attribute on CITE object property defines max length of a text field 
+        * as currently implemented this is a bit of a hack - SoSOL code assumes only one restricted field per collection so that it can not need to worry about which object property to look at in the CITE inventory
+    * the addition of an x-perseidsdefault attribute on a CITE collection to identify a default collection 
 
 ## Status
 Basic support for creating new collection object implemented. Still to do:
