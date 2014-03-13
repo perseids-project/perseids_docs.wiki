@@ -31,7 +31,7 @@
 
 ## Questions
 1. is a comparison service the same as a grading service?
-    * GH: I think no. They might often be used in conjunction, but grading is a layer on top, that works with output of a comparison. Also adds flexibility to use different grading services (from simple scoring to more NLP-guided tools, that try to make some sense out of differences)
+    * GH: I think no. They might more often than not be used in conjunction, but grading is a layer on top, that works with output of a comparison. Also adds flexibility to use different grading services (from simple scoring to more NLP-guided tools, that try to make some sense out of differences [highly language specific])
 1. should service accept both text and uris in input or just uris?
     * GH: Both, to compare unsaved changes on the fly during an annotation sequence.
 1. What input/output formats supported? JSON and XML?
