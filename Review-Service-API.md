@@ -33,5 +33,6 @@
 1. should service accept both text and uris in input or just uris?
 1. What input/output formats supported? JSON and XML?
 1. what role do tag customizations (i.e. for treebanking play)? For example, if comparing against a set of annotations, do we need to be able to restrict comparison to annotations that used the same tag set?
+    * GH: As noted in Use Cases 2) we can always review selected things only, in such a case head and POS only. One could argue that heads are more important anyway. - Labels could still be compared if the customizations are mapped back to some sort of standard (the Prague label set e.g.) - Hint for the future: Giuseppe's suggestions about about creating multi-layered label sets comes also into play here. Very short explanation: He suggests e.g. a genetive proper label, that contains another layer for more fine-grained genetive analysis (e.g. a _possessivus__ or __qualitatis__). If the gold standard has __gen.qual.__ and the annotation under review has only __gen.proper__ we have another kind of error as when the annotation had SBJ or something like that.
 1. Should we look at some standards for enabling integration with LMS ?
     * [IMS Global/QTI](http://www.imsglobal.org/specifications.html)
