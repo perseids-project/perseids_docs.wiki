@@ -32,6 +32,7 @@
 1. is a comparison service the same as a grading service?
     * GH: I think no. They might often be used in conjunction, but grading is a layer on top, that works with output of a comparison. Also adds flexibility to use different grading services (from simple scoring to more NLP-guided tools, that try to make some sense out of differences)
 1. should service accept both text and uris in input or just uris?
+    * GH: Both, to compare unsaved changes on the fly during an annotation sequence.
 1. What input/output formats supported? JSON and XML?
 1. what role do tag customizations (i.e. for treebanking play)? For example, if comparing against a set of annotations, do we need to be able to restrict comparison to annotations that used the same tag set?
     * GH: As noted in Use Cases 2) we can always review selected things only, in such a case head and POS only. One could argue that heads are more important anyway. - Labels could still be compared if the customizations are mapped back to some sort of standard (the Prague label set e.g.) - Hint for the future: Giuseppe's suggestions about about creating multi-layered label sets comes also into play here. Very short explanation: He suggests e.g. a genetive proper label, that contains another layer for more fine-grained genetive analysis (e.g. a _possessivus_ or _qualitatis_). If the gold standard has _gen.qual._ and the annotation under review has only _gen.proper_ we have another kind of error as when the annotation had SBJ or something like that.
