@@ -17,6 +17,7 @@
 * annotation+ for grading
 * gold standard+ for comparison
 * algorithm identification/customizations
+    * GH: What do you mean with algorithm identification/customizations? The scoring/grading mechanisms? Confer the Questions section, it might be better to separate comparison and grading altogether.
 
 ## Outputs
 * itemization of differences/errors
