@@ -33,4 +33,4 @@
 1. What input/output formats supported? JSON and XML?
 1. what role do tag customizations (i.e. for treebanking play)? For example, if comparing against a set of annotations, do we need to be able to restrict comparison to annotations that used the same tag set?
 1. Should we look at some standards for enabling integration with LMS ?
-    * IMS Global/QTI
+    * [IMS Global/QTI](http://www.imsglobal.org/specifications.html)
