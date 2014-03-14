@@ -21,7 +21,7 @@ Note that in addition to providing the ability to import new annotation targets,
         * returns list of available item identifier 
     * `/dmm_api/item/<item_type>`
         * returns list of available items
-    * `/dmm_api/item/create
+    * `/dmm_api/item/create`
         * returns newly created item id
     * `/dmm_api/item/<item_type>/<id>`
         * returns requested item
