@@ -32,9 +32,9 @@ Need to explore exact format of these outputs. One option is to add annotations 
 
 Would be worth looking at some of the existing standards for this and what the different learning management systems support. Blackboard is closed so we shouldn't worry about that -- Moodle, Sakai, edX could be considered. Good resource to start with for LMS standards is [IMS Global/QTI](http://www.imsglobal.org/specifications.html).
 
-Note that that output data should take into consideration the type of information required for assessment down the line. This could include things like categorization of types of errors, identification of unique errors vs. repeated errors, level of granularity of the error (e.g. in the case of hierarchical tags), etc.
+Note that that output data should take into consideration the type of information required for assessment down the line. This could include things like categorization of types of errors, identification of unique errors vs. repeated errors, level of granularity of the error (e.g. in the case of hierarchical tags), etc.  See for examples [Assessment Service Requirements](Assessment-Service-Requirements).
 
-Also worth looking at some scoring algorithms to see what might be required. 
+Also worth looking at some existing scoring algorithms:
 
 ### Perseus Hopper Scoring Code
 1. IA:  percentage of sentences with all relationships and head identifications made correction (with morphology excluded) 
