@@ -27,7 +27,7 @@ Note that in addition to providing the ability to import new annotation targets,
         * returns requested item
     * `/dmm_api/item/<item_type>/<id>/partial?q=`
         * returns partial item ( as specified by the query in the q parameter)
-    * `/dmm_api/item/<item_type>/<id>/append
+    * `/dmm_api/item/<item_type>/<id>/append`
         * append a partial item
     * `/dmm_api/item/<item_type>/<id>/info`
         * returns informational metadata about an item but not the item itself
