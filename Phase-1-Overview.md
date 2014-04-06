@@ -13,6 +13,7 @@ September 2013 - Aug 2015
 * Expanded Coverage & Interoperability
 
 ## Use Case and Design Docs
+* [Deployment Diagram](http://www.gliffy.com/go/publish/5577870)
 * [Use Case/Capabilities Diagram](http://www.gliffy.com/go/publish/4261252)
 * [Semantics and Provenance](Semantics-and-Provenance)
 * [User Stories](User-Stories)
