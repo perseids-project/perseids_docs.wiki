@@ -30,7 +30,7 @@ CTS Upgrade/Compliance|BMA|??
 *Functional Area* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
 Treebanking and Alignment|GH|SRD
-Morphology|GM|BMA
+Morphology|GH|BMA
 Named Entity Annotation|SRD|GH
 eLearning Workflows|SRD|AT
 Image Tools and Workflow|AT|BMA
