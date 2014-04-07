@@ -5,6 +5,7 @@ Myth Commentaries in Perseus|deployed by end of April|BMA & AT|
 Bodin Display|prototype by April 15, final May 1? |BMA & AT|sample data from Yannis
 Fall Inscriptions published|end of April|BMA & AT|MCB corrections finalized
 DFG Proposal|?|BMA & GH|
+Croatian Poems & Data | BMA & SRD | 
 
 ## Near Term Assignments (April & May)
 *Task* | *Primary Developer* | *Secondary Developer*
