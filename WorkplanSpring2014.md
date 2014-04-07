@@ -10,7 +10,7 @@ Croatian Poems & Data | ? | BMA & SRD
 ## Near Term Assignments (April & May)
 *Task* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
-Athenaeus texts, sources and ontology into Perseids|BMA|SRD
+Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5) |BMA|SRD
 Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer School)|GH|BMA
 Rails 3 upgrade|AT|BMA
 Image workflows|AT|BMA
