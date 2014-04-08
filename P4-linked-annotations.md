@@ -30,3 +30,20 @@ Artifacts:
 4. the annotations widget will display some sort of abbreviated preview of the annotations available for the selected passage, edition, text (or artifact). 
 5. there will be controls to sort the results randomly or by date, author, etc. and to link to a full display of all the available annotations in a new page (i.e. so as not to have to do everything in the widget)
 6. for annotations targeting texts, if there are multiple annotations at different levels (e.g. one that targets the passage, another the work as a whole, etc). these will be presented in separate lists
+
+### P4 Changes required:
+* include annotations javascript library on text and artifact displays
+* add hopper.properties setting for location of sparql endpoint
+* add meta tag to text and artifact display headers with location of sparql endpoint
+* add #cts-passage-next-uri and #cts-passage-prev-uri to data identifiers widget
+
+### Linked Data Config (data.perseus.org) changes required
+* decide on uris for published student annotations and configure
+
+### Annotation data items
+* decide on uris for published annotations and update data in git
+* add student names and update data in git
+
+### Fuseki deployment
+* make sure startup script is in init.d 
+* add to Perseus IT Inventory
