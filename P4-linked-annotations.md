@@ -36,6 +36,7 @@ Artifacts:
 * add hopper.properties setting for location of sparql endpoint
 * add meta tag to text and artifact display headers with location of sparql endpoint
 * add #cts-passage-next-uri and #cts-passage-prev-uri to data identifiers widget
+* add object uri to Artifact display
 
 ### Linked Data Config (data.perseus.org) changes required
 * decide on uris for published student annotations and configure
