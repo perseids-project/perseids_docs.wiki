@@ -15,7 +15,7 @@ Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer 
 Rails 3 upgrade|AT|BMA
 Image workflows|AT|BMA
 Named Entity workflows|SRD|GH 
-CTS Upgrade/Compliance|BMA|FM
+CTS Upgrade/Compliance|BMA|FB
 
 ## Horizon
 * Repository and Collection management 
@@ -42,7 +42,7 @@ Dynamic Syllabus & ePortfolios|BMA|SRD
 APIs & Integration|BMA|GH
 IAM|BMA|AT
 Provenance & Curation Logs|BMA|GH
-OPP/P5 coordination|BMA|FM
+OPP/P5 coordination|BMA|FB
 
 ## Development Practices (for discussion)
 * Code reviews (pre or post commit)
