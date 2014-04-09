@@ -39,14 +39,10 @@ Artifacts:
 * add rdf-a to data-identifiers widget, using lawd ontology:
 
     `@prefix ns1: <http://lawd.info/ontology/> .
-
      @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
      <http://data.perseus.org/citations/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1:685-708> a ns1:Citation;
          ns1:represents <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> .
-
      <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006> a ns1:ConceptualWork .
-
      <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> a ns1:WrittenWork;
          ns1:embodies <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006>;
          rdfs:isDefinedBy <http://data.perseus.org/catalog/urn:cts:greekLit:tlg0013.tlg007.perseus-eng1> .`
