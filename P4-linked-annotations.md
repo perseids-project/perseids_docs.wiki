@@ -38,18 +38,14 @@ Artifacts:
 * modify #cts-passage-uri to represent the citation range displayed not just the start citation
 * add rdf-a to data-identifiers widget, using lawd ontology:
 
-    `@prefix ns1: <http://lawd.info/ontology/> .`
-
-    `@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`
-
-    `<http://data.perseus.org/citations/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1:685-708> a ns1:Citation;`
-        `ns1:represents <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> .`
-    
-    `<http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006> a ns1:ConceptualWork .`
-
-    `<http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> a ns1:WrittenWork;`
-        `ns1:embodies <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006>;`
-        `rdfs:isDefinedBy <http://data.perseus.org/catalog/urn:cts:greekLit:tlg0013.tlg007.perseus-eng1> .`
+    `@prefix ns1: <http://lawd.info/ontology/> .
+     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+     <http://data.perseus.org/citations/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1:685-708> a ns1:Citation;
+         ns1:represents <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> .
+     <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006> a ns1:ConceptualWork .
+     <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1> a ns1:WrittenWork;
+         ns1:embodies <http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006>;
+         rdfs:isDefinedBy <http://data.perseus.org/catalog/urn:cts:greekLit:tlg0013.tlg007.perseus-eng1> .`
 
     `<div id="data-contents" class="contents">`
         `<div id="cts-passage-uri"`
@@ -58,16 +54,16 @@ Artifacts:
             `<span class="data-label">Citation URI:</span>`
             `<a href="http://data.perseus.org/citations/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1:685-708"`
                 `>http://data.perseus.org/citations/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1:685-708</a>`
-            `<div id="cts-work-uri" typeof="http://lawd.info/ontology/WrittenWork"`
+            `<div id="cts-text-uri" typeof="http://lawd.info/ontology/WrittenWork"`
                 `resource="http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006.perseus-eng1"`
                 `property="http://lawd.info/ontology/represents">`
-                `<span class="data-label">Work URI:</span>`
+                `<span class="data-label">Text URI:</span>`
                 `<a href="http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006"`
                     `>http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006</a>`
-                `<div id="cts-text-uri" typeof="http://lawd.info/ontology/ConceptualWork"`
+                `<div id="cts-work-uri" typeof="http://lawd.info/ontology/ConceptualWork"`
                     `resource="http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006"`
                     `property="http://lawd.info/ontology/embodies">`
-                    `<span class="data-label">Text URI:</span>`
+                    `<span class="data-label">Work URI:</span>`
                     `<a href="http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006"`
                         `>http://data.perseus.org/texts/urn:cts:greekLit:tlg0019.tlg006</a>`
                 `</div>`
