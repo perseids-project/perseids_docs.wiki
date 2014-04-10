@@ -1,2 +1,3 @@
 * Ability to use automated methods to identify sentences for annotation based upon various criteria
 * Improvements to tokenization procedures (e.g. for Latin, automatic split of enclytics)
+* Use of frequency data or other means to improve automatic morphological analysis during template creation.
