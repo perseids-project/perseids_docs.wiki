@@ -3,3 +3,4 @@
 * Use of frequency data or other means to improve automatic morphological analysis during template creation.
 * Ability to search texts by criteria (e.g. which use lemma X) and select for alignment
 * Ability to customize segmentation approach for alignment (e.g. sentences are not always the right chunk)
+* Ability to select which passages to annotate from CTS valid reffs (when the target text is in the publication)
