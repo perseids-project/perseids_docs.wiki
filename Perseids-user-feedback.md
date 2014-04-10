@@ -1,19 +1,19 @@
 ## Feedback from 2013-11 Treebanking Workshop
-* Realtime Logic-based validation of user-input while annotating 
-* Realtime validation against a pre-selected goldstandard while annotating
-* Ability to edit using multiple tag sets at once, saving multiple annotations 
-* During review have ability to automatically compare against one or more selected gold standards 
-* Ability to use a parser to automatically correct a complete or partial annotation
-* Ability to annotate and correct anaphora
-* Better handling of ellipses
-    * Alpheios Editor bug? https://elist.tufts.edu/wws/arc/perseids-dev/2014-01/msg00007.html
+* [Realtime Logic-based validation of user-input while annotating](https://github.com/PerseusDL/perseids_docs/issues/36)
+* [Realtime validation against a pre-selected goldstandard while annotating](https://github.com/PerseusDL/perseids_docs/issues/37)
+* [Ability to edit using multiple tag sets at once, saving multiple annotations](https://github.com/PerseusDL/perseids_docs/issues/38) 
+* [During review have ability to automatically compare against one or more selected gold standards](https://github.com/PerseusDL/perseids_docs/issues/39)
+* [Ability to use a parser to automatically correct a complete or partial annotation](https://github.com/PerseusDL/perseids_docs/issues/36)
+* [Ability to annotate and correct anaphora](https://github.com/PerseusDL/perseids_docs/issues/40)
+* [Better handling of ellipses](https://github.com/PerseusDL/perseids_docs/issues/41)
+    * [Alpheios Editor bug](https://github.com/PerseusDL/perseids_docs/issues/53) https://elist.tufts.edu/wws/arc/perseids-dev/2014-01/msg00007.html
     * ability to supply the elided form while annotating
     * ability to use a uri to point at the implied reference
-* Support for cross-sentence linking
+* [Support for cross-sentence linking](https://github.com/PerseusDL/perseids_docs/issues/42)
     * The ability to tag so as to link sentences back and forth with one another will allow for analyses of rhetorical figures (ellipsis and anaphora being the first), and eventually to stylistic and literary analysis. 
 * Pedagogical/research focused annotation tags
-* Ability to support multiple layers and types of annotation (e.g. while doing morpho-syntactic annotation, ability to annotate named entities, semantic meaning, etc.)
-* Ability to display short definition, translation, morphemes in annotation interface
+* [Ability to support multiple layers and types of annotation](https://github.com/PerseusDL/perseids_docs/issues/43) (e.g. while doing morpho-syntactic annotation, ability to annotate named entities, semantic meaning, etc.)
+* [Ability to display short definition, translation, morphemes in annotation interface](https://github.com/PerseusDL/perseids_docs/issues/44)
 * Ability to use automated methods to identify sentences for annotation based upon various criteria
 * Improvements to tokenization procedures (e.g. for Latin, automatic split of enclytics)
 * Support for nested tag sets
