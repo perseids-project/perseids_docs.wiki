@@ -9,6 +9,7 @@ Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5)| 
 Thucydides data and community setup | ASAP | BMA | SRD
 U Toronto Dynamic Syllabus | May 12 | BMA | -
 Eagle interaction sequences | May 9 | BMA | need to move NCTS proposal forward (waiting on Tom Elliot)
+Topics for IMLS workshop | May 16 | GH, BMA | |
 
 ## Near Term Assignments (April & May)
 *Task* | *Primary Developer* | *Secondary Developer*
