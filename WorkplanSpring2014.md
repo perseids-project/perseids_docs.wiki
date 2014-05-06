@@ -1,17 +1,18 @@
 ## Tasks with Immediate Deadlines
 *Task* | *Due Date* | *Assigned To* | *Dependencies*
 --- | --- | --- | ---
-Myth Commentaries in Perseus|deployed by end of April|BMA & AT|
-Bodin Display|prototype by April 15, final May 1? |BMA & AT|sample data from Yannis
+Myth Commentaries additional CSS fix?| this week |BMA & AT|
+Bodin Display| May 12 |BMA & AT| need final data from Yannis!!!
 Fall Inscriptions published|end of April|BMA & AT|MCB corrections finalized
-DFG Proposal|?|BMA & GH|
-Croatian Poems & Data | ? | BMA & SRD
-Demo for Calico | May 9 | BMA & GH
+DFG Proposal| Draft May 9 |BMA & GH|
+Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5)| May 1|BMA|SRD
+Thucydides data and community setup | ASAP | BMA | SRD
+U Toronto Dynamic Syllabus | May 12 | BMA | -
+Eagle interaction sequences | May 9 | BMA | need to move NCTS proposal forward (waiting on Tom Elliot)
 
 ## Near Term Assignments (April & May)
 *Task* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
-Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5) |BMA|SRD
 Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer School)|GH|BMA
 Rails 3 upgrade|AT|BMA
 Image workflows|AT|BMA
