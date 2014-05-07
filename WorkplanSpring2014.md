@@ -1,7 +1,6 @@
 ## Tasks with Immediate Deadlines
 *Task* | *Due Date* | *Assigned To* | *Dependencies*
 --- | --- | --- | ---
-Myth Commentaries additional CSS fix?| this week |BMA & AT|
 Bodin Display| May 12 |BMA & AT| need final data from Yannis!!!
 Fall Inscriptions published|end of April|BMA & AT|MCB corrections finalized
 DFG Proposal| Draft May 9 |BMA & GH|
