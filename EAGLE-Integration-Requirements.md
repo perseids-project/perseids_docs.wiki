@@ -12,15 +12,46 @@
  
 ### E-P01 Add translation to Wikibase and Perseus via Perseids
 
-Technical Requirements:
-
 #### EAGLE
 1. To enable browsing of EAGLE inscriptions in Perseids  EAGLE must provide a list of TM identifiers and related information about each identifier (via OAI-PMH or a RESTful API) 
    1. minimum metadata required: identifier, inscription title, ...? 
    2. optional meatadata: links to inscription images, ...?
 
-### PERSEIDS
+### Perseids
 1. To enable browsing of EAGLE inscriptions in Perseids, Perseids must retrieve lists of inscriptions and metadata from EAGLE and make it available for selection in the Perseids UI 
 2. If links to inscription images are provided by EAGLE, Perseids should display these images in its the XML transcription interface
+3. Must offer option to work on a translation without an accompanying transcription 
 
+### E-P02 Add translation to Wikibase and Perseids via Wikibase
+
+#### EAGLE
+1. Use Perseids API to create a new empty translation item in Perseids, supplying the TM identifier, and metadata (same required/optional metadata as in list for browsing inscriptions)
+2. Provide API to MWA for notification of updates ?
+
+### Perseids
+1. To enable browsing of EAGLE inscriptions in Perseids, Perseids must retrieve lists of inscriptions and 
+2. Call TBD EAGLE API as EAGLE inscription moves through the review workflow
+
+## E-P03 Flag new contribution in Wikibase
+
+#### EAGLE
+
+
+#### Perseids
+
+## E-P04 Validate new contribution
+
+#### EAGLE
+
+
+#### Perseids
+
+## E-P05 Edit translation in Wikibase via Perseids
+
+#### EAGLE
+1. Use Perseids API to create a new translation item in Perseids, supplying the TM identifier, metadata (same required/optional metadata as in list for browsing inscriptions) AND existing translation XML.
+2. Provide API to MWA for notification of updates ?
+ 
+#### Perseids
+1. Support Create API with initial contents of Translation XML
 
