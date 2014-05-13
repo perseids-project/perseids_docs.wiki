@@ -2,6 +2,9 @@
 
 [Requirements Statements](https://docs.google.com/document/d/1Hqb7J6dSEo8Vfv4LRzzuRqStrYhXPihgoLSZNpTgZC4/edit?usp=sharing)
 
+### Questions
+1. what security controls do we support on out-of-band communication between EAGLE and Perseids APIs?
+
 ### Assumptions and General Requirements
 
 ### Identifiers
