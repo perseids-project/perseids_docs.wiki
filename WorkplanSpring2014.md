@@ -1,20 +1,18 @@
 ## Tasks with Immediate Deadlines
 *Task* | *Due Date* | *Assigned To* | *Dependencies*
 --- | --- | --- | ---
-Bodin Display| May 12 |BMA & AT| need final data from Yannis!!!
 Fall Inscriptions published|end of April|BMA & AT|MCB corrections finalized
 DFG Proposal| Draft May 9 |BMA & GH|
 Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5)| May 1|BMA|SRD
-Thucydides data and community setup | ASAP | BMA | SRD
 U Toronto Dynamic Syllabus | May 12 | BMA | -
-Eagle interaction sequences | May 9 | BMA | need to move NCTS proposal forward (waiting on Tom Elliot)
+[Eagle interaction](https://docs.google.com/document/d/1Hqb7J6dSEo8Vfv4LRzzuRqStrYhXPihgoLSZNpTgZC4/edit?usp=sharing) sequences | May 9 | BMA | In progress 
 Topics for IMLS workshop | May 16 | GH, BMA | |
+Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer School)|GH|BMA
+Rails 3 upgrade|AT|BMA
 
 ## Near Term Assignments (April & May)
 *Task* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
-Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer School)|GH|BMA
-Rails 3 upgrade|AT|BMA
 Image workflows|AT|BMA
 Named Entity workflows|SRD|GH 
 CTS Upgrade/Compliance|BMA|FB
