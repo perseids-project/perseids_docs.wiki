@@ -46,12 +46,13 @@
 
 #### Perseids
 
-## E-P05 Edit translation in Wikibase via Perseids
+## E-P05 Edit translation in Wikibase via Perseids (translation was created in Perseids?)
 
 #### EAGLE
-1. Use Perseids API to create a new translation item in Perseids, supplying the TM identifier, metadata (same required/optional metadata as in list for browsing inscriptions) AND existing translation XML.
+1. Use Perseids API to create a new translation item in Perseids, supplying the TM identifier, metadata (same required/optional metadata as in list for browsing inscriptions) 
 2. Provide API to MWA for notification of updates ?
  
 #### Perseids
 1. Support Create API with initial contents of Translation XML
 
+## E-P06 Edit translation in Wikibase via Wikibase (translation was created in Perseids?)
