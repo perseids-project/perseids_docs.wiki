@@ -13,6 +13,7 @@
 ## Design Ideas
 
 ![](http://www.gliffy.com/go/publish/image/5775790/M.png)
+http://www.gliffy.com/go/publish/5775790
 
 Notes:
 
