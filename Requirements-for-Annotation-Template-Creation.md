@@ -36,6 +36,10 @@ __Edit Workflow__
         * templates were prepared through some other means. 
         * user doesn't _always_ work on things simultaneously
 * need to work through this for each of the scenarios listed at [Requirements-For-Editing-While-Annotating](Requirements-For-Editing-While-Annotating)
+    * should look specifically at different categories of edits, e.g.
+        * those that affect annotation units and subreferences, but not content or markup underlying text (e.g. tokenization, segmentation)
+        * those that affect markup  and/or content of underlying text (e.g. insertion of gap tags, correction of typos, etc.) with fall-through impact on annotation units and subreferences
+        * those that affect the citation structure
 
 __Some Problems__
 * assumes that the selection of the passage is correct from the start -- if it turns out that the segments you want to annotate cross passages, requires restart of process? 
