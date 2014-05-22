@@ -1,3 +1,4 @@
+## Requirements
 * Ability to use automated methods to identify sentences for annotation based upon various criteria
 * Improvements to tokenization procedures (e.g. for Latin, automatic split of enclytics)
 * Customizations to tokenization procedures
@@ -7,3 +8,31 @@
 * Ability to select which passages to annotate from CTS valid reffs (when the target text is in the publication)
 * Ability to support multiple paths through a text to create alternate annotation templates (e.g. choice tags, etc)
 * Ability to support both extraction of data from TEI to create template as well as inline marking of annotation features (e.g. as in the segtok inline option)
+* Ability to edit while annotating
+
+## Design Ideas
+
+![](http://www.gliffy.com/go/publish/image/5775790/M.png)
+
+Notes:
+
+__Template Creation__
+
+* at Step 4, the idea is to mark the TEI elements which should be included or excluded (i.e. one or the other) in segmentation/tokenization (e.g. exclude headers, notes, take path X through choice tags, etc.)
+    * by keeping original TEI markup in the passage xml, we enable full editing of the TEI (within the context of the passage)
+    * merge back into full TEI XML is isolated to the passage
+* at Step 6, embed cts subreferences, anchored to the passage, into the marked tokens.
+    * e.g. 1.1:a[1] or 1.1-1.10:a[1]
+* between Steps 8 and 9, for alignments will require another X passes through for docs to be aligned
+    * note also that alignment template might be created separately and use different tokenization or segmentation algorithms
+* Step 11: output are type-specific templates for annotation
+    * templates should carry provenance information about marking, segmentation and tokenization
+__Edit Workflow__
+* Step 3 - assumption is that we can't assume segment (or even token?) identifiers are the same across annotation templates but we can use CTS subreferences to align automatically (and where we can't we can ask the user to help us?)
+    * Ideally we want a solution that is able to work even if templates were prepared through some other means. Aligning across subreferences is a generalizable solution because they use the text that is being aligned and it should be straightforward to identify when an alignment can't be made.
+* need to work through this for each of the scenarios listed at [Requirements-For-Editing-While-Annotating](Requirements-For-Editing-While-Annotating)
+
+__Some Problems__
+* assumes that the selection of the passage is correct from the start -- if it turns out that the segments you want to annotate cross passages, requires restart of process? 
+* in theory it could work at the document level for short documents -- large documents would be hard to get reasonable performance
+* although it seems like the step of creating the XML annotation templates is unnecessary, i.e. we could just go directly to JSON, I'm wary of being too dependent on the editing tools to work with the files. Some people might prefer to work with the XML, or the templates might be used in another system, etc.
