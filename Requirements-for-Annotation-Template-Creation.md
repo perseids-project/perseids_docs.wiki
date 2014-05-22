@@ -8,7 +8,7 @@
 * Ability to select which passages to annotate from CTS valid reffs (when the target text is in the publication)
 * Ability to support multiple paths through a text to create alternate annotation templates (e.g. choice tags, etc)
 * Ability to support both extraction of data from TEI to create template as well as inline marking of annotation features (e.g. as in the segtok inline option)
-* Ability to edit while annotating
+* See also related [Requirements-For-Editing-While-Annotating](Requirements-For-Editing-While-Annotating)
 
 ## Design Ideas
 
