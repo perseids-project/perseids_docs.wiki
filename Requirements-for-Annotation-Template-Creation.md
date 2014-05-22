@@ -31,8 +31,10 @@ __Template Creation__
 
 __Edit Workflow__
 
-* Step 3 - assumption is that we can't assume segment (or even token?) identifiers are the same across annotation templates but we can use CTS subreferences to align automatically (and where we can't we can ask the user to help us?)
-    * Ideally we want a solution that is able to work even if templates were prepared through some other means. Aligning across subreferences is a generalizable solution because they use the text that is being aligned and it should be straightforward to identify when an alignment can't be made.
+* Step 3 - assumption is that we can't assume segment (or even token?) identifiers are the same across annotation templates but we can use CTS subreferences to align automatically (and where we can't we can ask the user to help us?). Aligning across subreferences is a generalizable solution because they use the text that is being aligned and it should be straightforward to identify when an alignment can't be made.
+    * Ideally we want a solution that is able to work even if:
+        * templates were prepared through some other means. 
+        * user doesn't _always_ work on things simultaneously
 * need to work through this for each of the scenarios listed at [Requirements-For-Editing-While-Annotating](Requirements-For-Editing-While-Annotating)
 
 __Some Problems__
