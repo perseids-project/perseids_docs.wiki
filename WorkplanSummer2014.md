@@ -22,7 +22,7 @@ Review Workflows|BMA|GH
 --- | --- | ---
 Student assistance | SRD | Ongoing
 Athenaeus texts, sources and ontology into Perseids |BMA,SRD | Started
-Shared Canvas Analysis | AT | - 
+Shared Canvas Analysis | AT | Started 
 Design for cross-document alignment | All | Started
 
 ## Horizon
