@@ -1,25 +1,29 @@
 ## Tasks with Immediate Deadlines
 *Task* | *Due Date* | *Assigned To* | *Dependencies* | * Status *
 --- | --- | --- | --- | ---
-Fall Inscriptions published|end of April|BMA & AT|MCB corrections finalized| Overdue
-DFG Proposal| Draft May 9 |BMA & GH| - | Overdue
-Athenaeus texts, sources and ontology into Perseids (& plan for rest of P4-P5)| May 1|BMA,SRD | - | Overdue 
-U Toronto Dynamic Syllabus | May 12 | BMA | - | In progress
-[Eagle interaction](https://docs.google.com/document/d/1Hqb7J6dSEo8Vfv4LRzzuRqStrYhXPihgoLSZNpTgZC4/edit?usp=sharing) sequences | May 9 | BMA | - | In progress (Overdue)
-Topics for IMLS workshop | May 16 | GH, BMA | - | In progress
-Treebanking, Alignment and correction workflows (June workshop & Leipzig Summer School)| June/July | GH,BMA | - | In progress
+DFG Proposal| ??? |BMA & GH| - | In progress
+Eagle Integration Prototype | June 19 | BMA | - | In progress 
 Rails 3 upgrade|ASAP | BMA | - | In progress
-Bodin UI Enhancements | July |  AT | - | -
-Shared Canvas Analysis | - | AT | - | -
+Bodin changes for Oxford Presentation  | June 23 |  AT, BMA | - | highlighting change, stable uris, links to external resources, deploy conclusion alignment
+Treebanking Workflows - Arethusa Beta | July 21 (Leipzig Summer School) | GH | - | - 
+Prioritization/assignment of tasks for fall | June 30 | BMA | - | -
 
-## Near Term Assignments (April & May)
+## Near Term Assignments 
 *Task* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
-Image workflows|AT|BMA
+Image workflows|AT|BMA/GH
 Named Entity workflows|SRD|GH 
 CTS Upgrade/Compliance|BMA|FB
+NTS spec/implementation|BMA|FB
+
+## Ongoing Tasks
+*Task* | *Assigned To* | * Status *
+--- | --- | ---
+Athenaeus texts, sources and ontology into Perseids |BMA,SRD | Started
+Shared Canvas Analysis | AT | - 
 
 ## Horizon
+* TEI Dissemination Prototype for Tisch (using Fall 2013 inscriptions) (Bridget & Alex)
 * Repository and Collection management 
     * canonical repo reorg, Perseus texts,inventory updates, cite collections & triple stores
 * ePortfolios 
