@@ -21,6 +21,7 @@ NTS spec/implementation|BMA|FB
 --- | --- | ---
 Athenaeus texts, sources and ontology into Perseids |BMA,SRD | Started
 Shared Canvas Analysis | AT | - 
+Design for cross-document alignment | All | Started
 
 ## Horizon
 * TEI Dissemination Prototype for Tisch (using Fall 2013 inscriptions) (Bridget & Alex)
