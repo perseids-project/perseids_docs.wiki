@@ -11,7 +11,7 @@ Prioritization/assignment of tasks for fall | June 30 | BMA | - | -
 ## Near Term Assignments 
 *Task* | *Primary Developer* | *Secondary Developer*
 --- | --- | ---
-Image workflows|AT|BMA/GH
+Image workflows (dependent on rails 3 upgrade)|AT|BMA/GH
 Named Entity workflows|SRD|GH 
 CTS Upgrade/Compliance|BMA|FB
 NTS spec/implementation|BMA|FB
