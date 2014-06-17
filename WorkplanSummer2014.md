@@ -20,6 +20,7 @@ Review Workflows|BMA|GH
 ## Ongoing Tasks
 *Task* | *Assigned To* | * Status *
 --- | --- | ---
+Student assistance | SRD | Ongoing
 Athenaeus texts, sources and ontology into Perseids |BMA,SRD | Started
 Shared Canvas Analysis | AT | - 
 Design for cross-document alignment | All | Started
