@@ -15,6 +15,7 @@ Image workflows|AT|BMA/GH
 Named Entity workflows|SRD|GH 
 CTS Upgrade/Compliance|BMA|FB
 NTS spec/implementation|BMA|FB
+Review Workflows|BMA|GH
 
 ## Ongoing Tasks
 *Task* | *Assigned To* | * Status *
