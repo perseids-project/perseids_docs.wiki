@@ -45,3 +45,18 @@ __Some Problems__
 * assumes that the selection of the passage is correct from the start -- if it turns out that the segments you want to annotate cross passages, requires restart of process? 
 * in theory it could work at the document level for short documents -- large documents would be hard to get reasonable performance
 * although it seems like the step of creating the XML annotation templates is unnecessary, i.e. we could just go directly to JSON, I'm wary of being too dependent on the editing tools to work with the files. Some people might prefer to work with the XML, or the templates might be used in another system, etc.
+
+## Notes from 2014-06-23 Discussion
+(with @fbaumgardt , @srdee , @LFDM , @balmas)
+
+* agreed to try to move forward with general approach outlined above
+* discussed pros and cons of carrying entire CTS urn on each token, vs using a trie approach to indicate urn fragments across a document hierarchy. Decided on a 3rd approach, based upon turtle/n3 prefixes - i.e. specify a prefix for base urn and reference that as necessary. E.g. pseudocode:
+    ctsurn: "urn:cts:greekLit:tlg0012.tlg001.perseus-grc1"
+    and at the document level @n="ctsurn:."
+    and at the sentence level @n="ctsurn:1.1-1.10"
+    and at the word level @n="ctsurn:1.1@a[1]
+* next steps:
+    * Bridget and Gernot to work together to update treebank and alignment schemas
+    * Bridget to provide sample documents
+    * Gernot to work on implementing in an editing-time solution in Arethusa
+    * Bridget to work on implement in a post-edit validation step in Perseids
