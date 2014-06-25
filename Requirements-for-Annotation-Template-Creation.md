@@ -60,3 +60,10 @@ __Some Problems__
     * Bridget to provide sample documents
     * Gernot to work on implementing in an editing-time solution in Arethusa
     * Bridget to work on implement in a post-edit validation step in Perseids
+
+## use cases for alignment of annotations
+
+from email from Marja Vierros:
+
+"layers of same text: when we first tried loading the texts to the annotation service, you gave two versions of the same text for me, one with <sic> and <orig> tags and the other "normalized" version with <corr> and <reg> tags. I then chose to use only the first, but now I'm thinking I would like to have both and work with them as layers of the same text (in a database). In fact, I would then like to add a third layer of annotation (or added in the "original" layer) for my own tag set of "errors". Is it possible to have these two versions produced so that the other copies the annotation from the one which is annotated first (most of the annotation will be the same and it will be a lot of work to annotate the same thing all over again) and then change only the really different parts? A related question to this is also how to handle the gaps and abbreviations <expan>. 
+My core idea is to have one version of the text which gives only what the original papyrus has (no expanded parts of the abbreviations, no regularized forms, no supplied forms [this differs from what we have now as regards the supplements and expansions]), the second version with expanded abbreviations, regularized spellings and supplied forms, and a third having certain scribal mistakes specifically tagged (especially those which do not become apparent comparing where the annotations of the first and second layer differ (which would detect for example dative for genitive or subjunctive for indicative, but not spelling errors that reflect phonology and education of the scribe)."
