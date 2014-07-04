@@ -61,6 +61,10 @@ __Some Problems__
     * Gernot to work on implementing in an editing-time solution in Arethusa
     * Bridget to work on implement in a post-edit validation step in Perseids
 
+## Alternatives to CTS Subreferences
+
+* [OA Selectors](http://www.openannotation.org/spec/core/specific.html#Selectors)
+
 ## use cases for alignment of annotations
 
 from email from Marja Vierros:
