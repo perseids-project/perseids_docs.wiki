@@ -19,6 +19,9 @@
 * ability for reviewer to edit and send back for further work
 * ability to reviewer to compare previous versions of a submission
 
+## Review Board API
+* EAGLE use cases
+
 ## Image Collections
 * ...
 
