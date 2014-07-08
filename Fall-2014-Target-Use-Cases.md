@@ -20,10 +20,13 @@
 * ability to reviewer to compare previous versions of a submission
 
 ## Review Board API
-* EAGLE use cases
+* ability for finalization to include a POST submission to external repository
+* support for a direct submission to a board (without requiring the user to fill out the submit form)
 
 ## Image Collections
-* ...
+* Support for custom image collections using remote/local resources
+* Improved UI for managing mapping of images to texts (i.e. at the text/passage level)
+    * consider leveraging fileheader metadata? (See [EAGLE requirements](https://github.com/PerseusDL/perseids_docs/wiki/EAGLE-Integration-Requirements) )
 
 ## Alignment Template Data Creation Workflows
 * ...
