@@ -31,9 +31,7 @@
 ## Alignment Template Data Creation Workflows
 * ...
 
-## Publication management
-* ...
-
 ## Dynamic Syllabus
-* ...
+* Ability to create a publication made up of annotations on arbitrary URI reference-able targets
+* For publications containing annotations, ability to create an HTML5 dissemination which includes a graph visualization of the linked data in the annotations
 
