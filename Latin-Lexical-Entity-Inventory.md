@@ -77,8 +77,6 @@ hasVote [yes|no]
     * backup
 
                                                                                
-                                                              43,1          Bot
-
 
 
 Steps to populate a base inventory:
