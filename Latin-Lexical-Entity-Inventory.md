@@ -1,3 +1,84 @@
+## Task List Summer 2014
+
+### Data Sets
+
+#### Stems
+
+stem urn identifier
+
+stem - string representation
+
+hasCategory [ controlled vocabulary ]
+
+hasLanguage
+
+hasStatus
+
+submittedBy perseids useruri
+
+acceptedBy perseids useruri
+
+createdAt datetime
+
+approvedAt datetime
+
+#### Form analyses
+
+form analysis urn identifier 
+
+hasAnalysis [only complete] - json per lexicon.xsd
+
+attestedAt* [cts urn]
+
+hasLanguage
+
+hasStem*
+
+isInstance of lexicalentity
+
+hasStatus
+
+submittedBy perseids useruri
+
+acceptedBy perseids useruri
+
+createdAt
+
+approvedAt
+
+#### Vote Annotations
+annotationIdentifier
+
+formIdentifier hasStem stemIdentifier
+
+voteType [ implicit (by selecting a form) vs explicit (voting yes or no) ]
+
+hasVote [yes|no]
+
+### Work Assignments
+
+#### Robert & Gernot
+
+* defining controlled vocabuary
+* controlled vocabulary service
+* json representation of lexicon.xsd
+* review ui in arethusa (reached through sosol)
+
+#### Bridget (or Adam)
+* urn identifier sequence creator
+* update Morphology service json output
+* sosol api to crud operations on triple store (bypassing sosol identifier/git)
+* board review of external identifier (bypassing sosol identifier/git)
+* deploy issues
+    * decide on triple store (fuseki, MarkLogic?, or..)
+    * deploy on services.perseids.org
+    * backup
+
+                                                                               
+                                                              43,1          Bot
+
+
+
 Steps to populate a base inventory:
 
 1. Extract all distinct lemmas (and any available short defs) from 
