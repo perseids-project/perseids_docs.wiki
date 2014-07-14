@@ -61,8 +61,10 @@ hasVote [yes|no]
 
 * defining controlled vocabuary
 * controlled vocabulary service
+* llt form builder service
 * json representation of lexicon.xsd
 * review ui in arethusa (reached through sosol)
+
 
 #### Bridget (or Adam)
 * urn identifier sequence creator
