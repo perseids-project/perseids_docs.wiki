@@ -1,4 +1,3 @@
-
 ## Supported Workflow: Compare one or more documents submitted for review against a gold standard
 1. Reviewer goes to community/board review screen and selects one or more treebank documents for review.
 2. Reviewer selects a "gold standard" version for comparison from his own workspace. 
