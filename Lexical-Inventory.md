@@ -78,6 +78,7 @@ hasVote [yes|no]
 
                                                                                
 
+## Old Notes
 
 Steps to populate a base inventory:
 
