@@ -4,56 +4,36 @@
 
 #### Stems
 
-stem urn identifier
-
-stem - string representation
-
-hasCategory [ controlled vocabulary ]
-
-hasLanguage
-
-hasStatus
-
-submittedBy perseids useruri
-
-acceptedBy perseids useruri
-
-createdAt datetime
-
-approvedAt datetime
+    stem [urn identifier]
+    stem  [string representation]
+    hasCategory [ controlled vocabulary ]
+    hasLanguage [iso language code]
+    hasStatus [controlled vocabulary (e.g. proposed, accepted, etc)
+    submittedBy userURI
+    acceptedBy userURI
+    createdAt datetime
+    approvedAt datetime
 
 #### Form analyses
 
-form analysis urn identifier 
-
-hasAnalysis [only complete] - json per lexicon.xsd
-
-attestedAt* [cts urn]
-
-hasLanguage
-
-hasStem*
-
-isInstance of lexicalentity
-
-hasStatus
-
-submittedBy perseids useruri
-
-acceptedBy perseids useruri
-
-createdAt
-
-approvedAt
+    form analysis [urn identifier]
+    hasAnalysis [json per lexicon.xsd - complete analysis]
+    attestedAt* [cts urn]
+    hasLanguage [iso language]
+    hasStem* [stem urn]
+    isInstanceOf [lexicalentity urn]
+    hasStatus [controlled vocab]
+    submittedBy userURI
+    acceptedBy userURI
+    createdAt [datetime]
+    approvedAt [datetime]
 
 #### Vote Annotations
-annotationIdentifier
-
-formIdentifier hasStem stemIdentifier
-
-voteType [ implicit (by selecting a form) vs explicit (voting yes or no) ]
-
-hasVote [yes|no]
+    annotationIdentifier [urn]
+    formIdentifier hasStem stemIdentifier
+    voteType [ implicit (by selecting a form) vs explicit (voting yes or no) ]
+    hasVote [yes|no]
+    submittedBy userURI
 
 ### Work Assignments
 
