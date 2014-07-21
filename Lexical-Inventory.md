@@ -47,6 +47,7 @@
 
 
 #### Bridget (or Adam)
+* update greek lexical entity collection to match latin format (with triples for links to morpheus lemmas and dictionaries, etc.)
 * urn identifier sequence creator
 * update Morphology service json output
 * sosol api to crud operations on triple store (bypassing sosol identifier/git)
