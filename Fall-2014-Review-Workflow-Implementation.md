@@ -12,10 +12,27 @@
 11. Student can compare their version against the gold standard that was used for the review and see the errors/differences highlighted but not the details of the gold standard.
 12. Student can see reviewer comments in the same view as the tree.
 
+## Implementation details - Design B: without dependency on new schema
 
-## Implementation details
+### Perseids
+* enables api to comments for an identifier (get, create, edit)
+* provides interface for reviewer to select multiple documents to review in arethusa
+* provides interface for reviewer to select a document from their own workspace to use as a gold standard
+* supplies identifier of gold standard doc in link to arethusa
+* provides link to Arethusa using multiple doc params, one for each selected document
+* provides support for specification of format file url in `@format` attribute of a treebank template
+    * ideally provides a UI for management of different formats ... not likely to be done by Sept.
 
-### Prerequisites
+### Arethusa
+* provides a comments plugin that allows a user to create and view comments at the "chunk" level of a document
+    * uses perseids API to retrieve and store comments
+    * uses a naming convention to insert sentence and token id into comments 
+* reviewPlugin retrieves gold standard via treebank retriever by passing a 'gold' parameter as the doc
+* reviewPlugin supports 2 modes (specified in app config) 1) show everything in gold standard or 2)just highlight diffs (errors) in original version
+
+
+## Implementation details - Design A: with dependency on new schema
+
 ### Perseids
 * supports new treebank schema
 * optionally enables edit of documents in "review" status as a board/community setting
