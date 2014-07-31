@@ -21,7 +21,7 @@ Note that in addition to providing the ability to import new annotation targets,
         * returns list of available item identifier 
     * `/dmm_api/item/<item_type>`
         * returns list of available items
-    * `/dmm_api/item/<item_type>/create`
+    * `/dmm_api/item/create/<item_type>`
         * returns newly created item id
     * `/dmm_api/item/<item_type>/<id>`
         * returns requested item
@@ -35,6 +35,20 @@ Note that in addition to providing the ability to import new annotation targets,
         * re-entry url from an external edit session
     * `/dmm_api/publication`
         * returns list of available publications??
+    * `/dmm_api/item/<item_type>/<id>/comments`
+        * returns a JSON array of comment objects adhering to the following format:
+        `{"comment_id":"<id>", "reason":"<reason>", "user":"<commenter name>","created_at":"<create date>","updated_at","<update date>", "comment":"comment text">}`
+    * `/dmm_api/item/<item_type>/<id>/comments?q=<reason>`
+        * filters the comments response by the specified reason text
+        * Valid 'reason' values are currently 'general' and 'review'
+    * POST to `/dmm_api/item/<item_type>/<id>/comments`
+        * with the body set to 
+        `{"reason":"<reason>", "comment":"comment text">}`
+         creates a new comment on the supplied identifier (all other fields supplied in input will be ignored)
+    * POST `/dmm_api/item/<item_type>/<id>/comments`
+        * with the body set to 
+        `{"comment_id":"<comment_id>", "reason":"<reason>", "comment":"comment text">}`
+        updates the comment text of the supplied comment_id (all other fields supplied in input will be ignored)
 * DMM API controller calls appropriate model object per item type
 
 ### Open Questions
