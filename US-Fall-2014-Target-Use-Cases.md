@@ -6,7 +6,7 @@ Treebank Template Data Creation Workflows | ability to upload text, create a tre
 Treebank Template Data Creation Workflows | ability to customize pre-parsing options for treebank template creation | Bridget/Gernot | completed
 Treebank Template Data Creation Workflows | ability to upload and manage treebank tagsets | Gernot/Bridget | in progress
 Treebank Template Data Creation Workflows | ability to manage different tag sets per document | Bridget/Gernot | deferred
-Treebank Template Data Creation Workflows | ability to build up a tag set with nesting menus, progressively enabling more options | Gernot/Bridget | deferred ?
+Treebank Template Data Creation Workflows | ability to build up a tag set with nesting menus, progressively enabling more options | Gernot/Bridget | deferred 
 Treebank Template Data Creation Workflows | ability to upload a gold standard for review | Bridget/Gernot | completed
 Community Setup | improved assignment of students to communities | Bridget | in progress
 Community Setup | improved submission workflow (prevent submission to wrong board, enable save and submit, ..) | Bridget | not started
