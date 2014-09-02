@@ -8,7 +8,7 @@ Treebank Template Data Creation Workflows | ability to upload and manage treeban
 Treebank Template Data Creation Workflows | ability to manage different tag sets per document | Bridget/Gernot | deferred
 Treebank Template Data Creation Workflows | ability to build up a tag set with nesting menus, progressively enabling more options | Gernot/Bridget | deferred 
 Treebank Template Data Creation Workflows | ability to upload a gold standard for review | Bridget/Gernot | completed
-Community Setup | improved assignment of students to communities | Bridget | in progress
+Community Setup | improved assignment of students to communities | Bridget | completed
 Community Setup | improved submission workflow (prevent submission to wrong board, enable save and submit, ..) | Bridget | not started
 Review Workflows | ability for user to compare against a gold standard to see what matches and doesn’t without seeing answers | Gernot/Bridget | completed
 Review Workflows | ability for reviewer to edit and send back for further work | Bridget/Gernot | deferred
