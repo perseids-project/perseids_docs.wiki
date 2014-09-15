@@ -18,6 +18,6 @@ Review Board API | support for a direct submission to a board (without requiring
 Image Collections | Support for custom image collections using remote/local resources | Adam | in progress
 Image Collections | Improved UI for managing mapping of images to texts (i.e. at the text/passage level) | Adam | in progress
 Image Collections | consider leveraging fileheader metadata? (See [EAGLE requirements](https://github.com/PerseusDL/perseids_docs/wiki/EAGLE-Integration-Requirements) ) | Adam/Bridget | not started
-Dynamic Syllabus |  Ability to create a publication made up of annotations on arbitrary URI reference-able targets | Bridget | in progress
+Dynamic Syllabus |  Ability to create a publication made up of annotations on arbitrary URI reference-able targets | Bridget | complete
 Dynamic Syllabus | For publications containing annotations, ability to create an HTML5 dissemination which includes a graph visualization of the linked data in the annotations | Bridget/Adam | deferred - will reverse the process starting with a timeline "dissemination"
 
