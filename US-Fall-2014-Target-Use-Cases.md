@@ -13,8 +13,8 @@ Community Setup | improved submission workflow (prevent submission to wrong boar
 Review Workflows | ability for user to compare against a gold standard to see what matches and doesn’t without seeing answers | Gernot/Bridget | completed
 Review Workflows | ability for reviewer to edit and send back for further work | Bridget/Gernot | deferred
 Review Workflows | ability to reviewer to compare previous versions of a submission | Bridget | possible but needs SoSOL UI work
-Review Board API | ability for finalization to include a POST submission to external repository | Bridget | in progress
-Review Board API | support for a direct submission to a board (without requiring the user to fill out the submit form) | Bridget | in progress
+Review Board API | ability for finalization to include a POST submission to external repository | Bridget | completed
+Review Board API | support for a direct submission to a board (without requiring the user to fill out the submit form) | Bridget | deferred
 Image Collections | Support for custom image collections using remote/local resources | Adam | in progress
 Image Collections | Improved UI for managing mapping of images to texts (i.e. at the text/passage level) | Adam | in progress
 Image Collections | consider leveraging fileheader metadata? (See [EAGLE requirements](https://github.com/PerseusDL/perseids_docs/wiki/EAGLE-Integration-Requirements) ) | Adam/Bridget | not started
