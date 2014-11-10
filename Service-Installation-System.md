@@ -4,7 +4,6 @@ Before we start our supported OSs are:
 	... more?
 
 # Service Installation System
-
 Here's my take-away from today's meeting.
 
 The best solution is one that documents our environment ( what's installed and where ),
@@ -77,8 +76,8 @@ Which might look something like...
 	sudo apt-get install gem
 	gem install rake
 
-Try to minimize the amount of arguments and environment variables that must be set to properly run the BIG 5.
-0 is best!
+Try to minimize the amount of arguments and environment variables that must be set to properly run the **BIG-5**.
+Zero is best!
 
 Adhering to this standard means if all I know is the host and directory where a service is installed 
 I can still perform the most basic and crucial tasks without having to consult other documentation other than 
@@ -100,7 +99,7 @@ If a task terminates with an error that's fine.
 Reading the task source code to start troubleshooting may sometimes be inevitable.
 
 If we have this foundation for all services
-a centralized task-runner, which I'll abbreviate it as **CenTaR**, something like THOR or Vagrant can be integrated pretty easily.
+a centralized task-runner ( which I'll abbreviate it as **CenTaR** ), something like THOR or Vagrant, can be integrated pretty easily.
 Our chosen **CenTaR** will probably be built using a scripting language that has a system()-like function which can run shell commands.
 In which case mapping the existing **BIG-5** task commands to what's required by our chosen **CenTaR** should be easy.
 
@@ -154,6 +153,10 @@ and provide the necessary configuration for a working **CenTaR** and continuous 
 I don't think AWS instances are the best approach.
 AWS micro instances are free but they have such little memory that 
 installers run very slowly and sometimes not at all.
+
+Having a shared AWS instance for this kind of testing doesn't seem really feasible.
+It **will** get left on.. costing us money.
+It's hard to communicate when it will be wiped clean ( because of scheduling conflicts, timezone differences ).
 
 So I'm going to set-up a virtual machine running Ubuntu 12.04 on my laptop.
 I'm running Mac OSX 10.9.5.
