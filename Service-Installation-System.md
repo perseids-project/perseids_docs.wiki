@@ -168,6 +168,15 @@ Some services have the same set of dependencies because they're built on the sam
 	Java -- Tomcat -- MySQL
 	Ruby -- Apache -- Rails -- MySQL
 
-If we can group the commands to install common application-stack dependencies together we can reuse them much easier.
+If we can group the commands to install common application-stack dependencies together we can reuse them.
 This can certainly wait until after we have individual service install tasks written.
 We'll know then if there is any dependency overlap.
+If there is... then it's probably a good idea to extract them into a separate installer...
+**DRY -- Don't repeat yourself** and all that.
+
+## We need standards.
+I'm not suggesting we stop what we are all doing to implement these standards on all existing services no matter how small, but just to implement them as we go.
+We want to get to a point where we can take over responsibility for installing and maintaining each other's applications and services without days or weeks of struggle.
+The more we can establish team standards the easier it will be to meaningfully collaborate, which is something that is very hard to do with everyone basically working remotely.
+
+Thanks for reading!
