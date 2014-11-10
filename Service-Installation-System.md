@@ -1,10 +1,11 @@
-# Service Installation System
 Before we start our supported OSs are:
 
 	Ubuntu 12.04
 	... more?
 
-Here's my take-away from today's meeting, 11/10/2014.
+# Service Installation System
+
+Here's my take-away from today's meeting.
 
 The best solution is one that documents our environment ( what's installed and where ),
 and provides the shortest command path ( the shell's equivalent of a click path ) 
@@ -19,10 +20,14 @@ Here's some simple steps I suggest we take to get the process started.
 
 ## Step 1. Establish a shared standard interface for our services
 A service is always tied to a directory, because we have to clone a repo somewhere.
-We call this directory the service home or just service~ if you like.
-service~ should have scripts to perform the following tasks.
+We call this directory the service home or just **service~** if you like.
+Example:
+
+	/var/www/arethusa
+
+**service~** should have scripts to perform the following tasks.
 There can be additional tasks but these 5 should exist.
-I'll call them the BIG-5
+I'll call them the **BIG-5**
 
 	install
 	uninstall
@@ -30,7 +35,7 @@ I'll call them the BIG-5
 	stop
 	help -- list all availabe tasks
 
-They can be shell scripts
+They can be shell scripts...
 
 	./install
 	./uninstall
@@ -38,17 +43,19 @@ They can be shell scripts
 	./stop
 	./help
 
-Rake tasks
+rake tasks...
 
 	rake install
 	rake uninstall
-	rake s
+	rake start
+	rake stop
 	rake uninstall
-	rake -T or rake -t I forget
+	rake -T or rake -t .. I forget
 
-grunt, npm, or something else.
+...grunt, npm, or something else.
+
 They don't have to work flawlessly, 
-but they should be complete enough where they become the authoritive source for the BIG-5 tasks.
+but they should be complete enough where they become the authoritive source for the **BIG-5** tasks.
 If other documentation needs to be consulted, or environment variables need to be tweaked that's okay.
 
 The quickest way to write these scripts is to save your bash history after installation.
@@ -58,8 +65,8 @@ The quickest way to write these scripts is to save your bash history after insta
 Just remove any unnecessary commands and hide sensitive info like usernames and passwords.
 [Here's an example](https://github.com/fbaumgardt/OpenGreekAndLatin/blob/master/install.sh).
 
-In the project's README.md file document how to to run the BIG 5.
-If I have to install grunt or rake or some other command that doesn't come prebuilt before I can run the BIG-5 I have to document that too in a simple shell script called...
+In the project's README.md file document how to to run the **BIG 5**.
+If I have to install grunt or rake or some other command that doesn't come prebuilt before I can run the **BIG-5** I have to document that too in a simple shell script called...
 
 	setup.sh
 
@@ -94,13 +101,13 @@ Reading the task source code to start troubleshooting may sometimes be inevitabl
 
 If we have this foundation for all services
 a centralized task-runner, which I'll abbreviate it as **CenTaR**, something like THOR or Vagrant can be integrated pretty easily.
-Our chosen CenTaR will probably be built using a scripting language that has a system()-like function which can run shell commands.
-In which case mapping the existing BIG-5 task commands to what's required by our chosen CenTaR should be easy.
+Our chosen **CenTaR** will probably be built using a scripting language that has a system()-like function which can run shell commands.
+In which case mapping the existing **BIG-5** task commands to what's required by our chosen **CenTaR** should be easy.
 
 ## Step 2. The CenTaR
 We're still undecided.  
 Here are some candidates mentioned in the meeting.
-I'll list them here as possible candidates for becoming our chosen CenTaR.
+I'll list them here as possible candidates for becoming our chosen **CenTaR**.
 
 * THOR
 * Vagrant
@@ -108,7 +115,7 @@ I'll list them here as possible candidates for becoming our chosen CenTaR.
 * Jenkins
 
 If I'm misguided about what these things actually do please let me know.
-I'm assuming they're all a way of remotely installing software on a host aka they're a CenTaR.
+I'm assuming they're all a way of remotely installing software on a host aka they're a **CenTaR**.
 
 If we can workout what the differences are between these 
 we'll be able to better discuss what fits us best as an organization.
@@ -140,7 +147,7 @@ Something more streamlined like this is all that's needed...
 
 I'm not advocating a particular system or file format here.
 This is just an outline of the necessary information we would need to properly document our environment, 
-and provide the necessary configuration for a working CenTaR and continuous build environment.
+and provide the necessary configuration for a working **CenTaR** and continuous build environment.
 
 ## How to test installers?
 ### Virtual Machines for install testing.
