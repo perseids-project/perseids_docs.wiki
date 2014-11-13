@@ -112,6 +112,7 @@ I'll list them here as possible candidates for becoming our chosen **CenTaR**.
 * Vagrant
 * Fab
 * Jenkins
+* Docker
 
 If I'm misguided about what these things actually do please let me know.
 I'm assuming they're all a way of remotely installing software on a host aka they're a **CenTaR**.
