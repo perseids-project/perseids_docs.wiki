@@ -41,7 +41,7 @@ At that time I also provided additional feedback on how they could be used to su
 ## Review of the current suite
 
 ### Overview of Components
-To start, here is my understanding of what each of these components provides:
+To start, here is my understanding of what each of these components *currently* provides:
 
 [imgcollect_angular](https://github.com/caesarfeta/imgcollect_angular) provides:
 
