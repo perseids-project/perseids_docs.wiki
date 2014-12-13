@@ -43,7 +43,7 @@ At that time I also provided additional feedback on how they could be used to su
 ### Overview of Components
 To start, here is my understanding of what each of these components provides:
 
-__imgcollect_angular__ provides:
+[imgcollect_angular](https://github.com/caesarfeta/imgcollect_angular) provides:
 
 - a UI for creating, editing and updating collections of images and annotations on those images. This UI includes the following features:
     - upload a new image (although as far as I can tell, upload from the UI is not currently working - images can only be added via the fake data seeder)
@@ -56,13 +56,13 @@ __imgcollect_angular__ provides:
     - ability to filter items shown by their association with a single user (but currently the triple that defines the user is hardcoded and does not adhere to any standard provenance ontology)
     - integration with the imgspect tool for creation of ROI annotations
 
-__JackSON__ provides:
+[JackSON](https://github.com/caesarfeta/JackSON) provides:
 
 - lightweight file-system server with a REST API for storing JSON-LD files which also proxies access to a triple store for SPARQL query support for the triples contained in the JSON-LD data objects
 - JSON-LD objects can be retrieved by specifying the URI of the subject of the triples contained within (although it's not clear to me if it works with all URIs or just URNs)
 - Rake tasks for seeding the server with fake data
 
-__JackRDF__ provides:
+[JackRDF](https://github.com/caesarfetaJackRDF) provides:
 
 - an adapter library to the SPARQL endpoint of a triple store that provides
     - Create/Update/Delete functionality for sets of triples that are:
@@ -72,7 +72,7 @@ __JackRDF__ provides:
     - conversion between RDF to JSON-LD
     - a rake script for installing and running a fuseki server
 
-__CITE-JSON-LD__ provides
+[CITE-JSON-LD](https://github.com/PerseusDL/CITE-JSON-LD) provides
 - erb templates for JSON-LD documents, which can serve as templates for ways to represent CITE collection objects in JSON-LD
 - generators to create sample data adhering to these templates
 
