@@ -110,11 +110,11 @@ In the earlier review of Imgcollect, I had identified the high-level minimum req
 
 4. We need the ability to swap in a NoSQL/Document database like MongoDB or Dynamo DB for storing the JSON-LD files. 
 
-There are actually more, as relates to user identification/authentication and versioning, but so far none of the above previously identified requirements are in place.  There is a start on item 1  with the CITE-JSON-LD repository and JackSON, but it is not functional for this purpose yet. A few specific requirements provided as feedback to the work started in the CITE-JSON-LD repo:
+There are actually more, as relates to user identification/authentication and versioning, but so far none of the above previously identified requirements are in place.  There is a start on item 1  with the CITE-JSON-LD repository and JackSON, but it is not functional for this purpose yet. An expansion of the requirements for item #1 is provided below as feedback to the work started in this direction:
 
 - as a deployer of this suite of tools I must be able  provide as a JSON-LD document (and not an erb template) that defines the list of collections my environment supports that contains all of the information currently conveyable by the [CiteCollectionInventory](https://github.com/cite-architecture/cite/blob/master/schemas/cite/CiteCollectionInventory.rng) schema. 
 
-- This JSON-LD collection inventory document should be able to include other pre-configured named templates that define default collection types.  An The Arethusa system for configuring tagsets provides a good example of how this can be done.
+- This JSON-LD collection inventory document should be able to include other pre-configured named templates that define default collection types.  The Arethusa system for configuring treebank tagsets provides a very good example of how this can be done.
 
 - The templates should clearly define which fields are user-editable and therefore part of the official CITE collection object, and which are internal to the structure of the file (e.g. such as the context, etc.)
 
