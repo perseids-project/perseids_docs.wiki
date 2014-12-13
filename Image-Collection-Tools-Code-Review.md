@@ -98,7 +98,7 @@ __JackSON__
 
 The pitch was to consider the role this suite of tools can play more generally in the Perseids and Perseus architecture.  I do see a role for them but also alot of work still needed to get them to the point where they could fulfill that role.  
 
-The main role would be as a native JSON-LD implementation of the CITE collection protocol. This would be a replacement for the originally scoped plan for Perseids to integrate  the [Cite Collection Service](https://bitbucket.org/neelsmith/citefusioncoll) [Cite Collection Manager](https://bitbucket.org/ryanfb/cite-collection-manager) and [Cite Collection Editor](https://bitbucket.org/ryanfb/cite-collection-editor) tools from the Homer Multitext project to provide CITE support. Having such an implementation that integrates more seamlessly with Perseids and requires less manual work to maintain would be very helpful, but as they stand today, this suite of tools provides less functionality than the existing implementation and are not compliant with the CITE protocol.  
+The main role would be as a native JSON-LD implementation of the CITE collection protocol. This would be a replacement for the originally scoped plan for Perseids to integrate  the [Cite Collection Service](https://bitbucket.org/neelsmith/citefusioncoll), [Cite Collection Manager](https://bitbucket.org/ryanfb/cite-collection-manager) and [Cite Collection Editor](https://bitbucket.org/ryanfb/cite-collection-editor) tools from the Homer Multitext project to provide CITE support. Having such an implementation that integrates more seamlessly with Perseids and requires less manual work to maintain would be very helpful, but as they stand today, this suite of tools provides less functionality than the existing implementation and are not compliant with the CITE protocol.  
 
 In the earlier review of Imgcollect, I had identified the high-level minimum requirements for this role for the imgcollect and Jack* tools as being:
 
@@ -120,7 +120,7 @@ There are actually more, as relates to user identification/authentication and ve
 
 - The image collect and JackSON code must not hardcode any fields to provide a user editing interface but instead draw on information provided in the templates to determine what to display to the end user.
 
-- The system should support the ability to create new CITE collections whose objects don't adhere to one of the pre-defined templates (as long as they are compliant with the CITE protocol as currently defined in the (schemas)[[CiteCollectionInventory](https://github.com/cite-architecture/cite/blob/master/schemas/cite). 
+- The system should support the ability to create new CITE collections whose objects don't adhere to one of the pre-defined templates (as long as they are compliant with the CITE protocol as currently defined in the [schemas](https://github.com/cite-architecture/cite/blob/master/schemas/cite). 
 
 - User interface support for creating new collections is desirable, but it must not preclude the ability to manage this via the external configuration files, and must read/write from this externalized configuration.
 
