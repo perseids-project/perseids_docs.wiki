@@ -126,7 +126,7 @@ There are actually more, as relates to user identification/authentication and ve
 
 - The templates must all use standard ontologies whereever possible.
 
-I would really like to be able to take these tools to the point where we can use them in this way because I think generally the approach to a hybrid model for working with CITE collections, where the collection data itself can be versioned and reviewed in a workflow while also immediately published to triple store for querying is going to be essential for our publication workflows. We have already had some discussions about this possiblility, inspired in part by earlier work on this code which this [diagram](http://www.gliffy.com/go/publish/image/6017585/L.png) represents.  But I think we can't consider there use in this way until the above minimum requirements are met, and we now need to prioritize if/when/how that will take place.
+I would really like to be able to take these tools to the point where we can use them in this way because I think generally the approach to a hybrid model for working with CITE collections, where the collection data itself can be versioned and reviewed in a workflow while also immediately published to triple store for querying is going to be essential for our publication workflows. We have already had some discussions about this possiblility, inspired in part by earlier work on this code which this [diagram](http://www.gliffy.com/go/publish/image/6017585/L.png) represents.  But I think we can't consider their use in this role until the above minimum requirements are met, and we now need to prioritize if/when/how that will take place.
 
 ## General Reuse/Extensibility notes
 
