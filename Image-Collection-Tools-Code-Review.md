@@ -78,7 +78,7 @@ To start, here is my understanding of what each of these components *currently* 
 
 ## Changes needed to support only the *original* image management requirements 
 
-These are the minimal changes needed in order to enable use these tools to fulfill the original requirements (*as explicitly stated* in the github issue) to provide a means for users of Perseids to manage their own image collections.  This feedback accepts the fact that the implicit requirement that existing functionality of the HMT suite of CITE collection tools also be supported may not have been understood, and thus does include additional changes that would be required to meet that need. It also accepts for now the hardcoded CITE collection namespace/URIspace references under the assumption that we will externalize this at a later date.
+These are the minimal changes needed in order to enable use these tools to fulfill the original requirements (*as explicitly stated* in the github issue) to provide a means for users of Perseids to manage their own image collections.  This feedback accepts the fact that the implicit requirement that existing functionality of the HMT suite of CITE collection tools also be supported may not have been clearly conveyed, and thus does include additional changes that would be required to meet that need. It also accepts for now the hardcoded CITE collection namespace/URIspace references under the assumption that we will externalize this at a later date.
 
 __imgcollect_angular__
 - uploads of new images needs to be made functional
