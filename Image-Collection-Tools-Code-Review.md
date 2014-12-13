@@ -1,6 +1,6 @@
 ## Summary and Background
 
-The following is a review of the suite of tools as of December 12, 2014
+The following is a review of this suite of tools as of December 12, 2014 :
 
 https://github.com/caesarfeta/imgcollect_angular
 
