@@ -88,7 +88,7 @@ __imgcollect_angular__
 - filtering by user must then be based upon the current Perseids user and not use a hardcoded user for this filter
 - as there is no versioning support, the interface should restrict edits of existing image collection items to the user who created them, again via use of the Perseids session
 - the ontology used in the image items needs to be reviewed and adjusted as needed to use standard ontologies where ever possible
-- annotation functionality needs to be removed or disabled as it breaks the CITE protocol (as described above). We can put this back in only when CITE compliance is place (more on this below). This is a bit of a shame because it's a nice prototype of value-added and not far from being usable, but it needs to be prioritized as is technically out of  scope from what is funded. There are also already many other projects working on similar functionality.
+- annotation functionality needs to be removed or disabled as it breaks the CITE protocol (as described above). We can put this back in only when CITE compliance is place (more on this below). This is a bit of a shame because it's a nice prototype of value-added and not far from being usable, but it needs to be prioritized as it is technically out of  scope from what is funded. There are also already many other projects working on similar functionality.
 - the URLs at which the uploaded images can be retrieved must not be tied to the URL of the hosting server (see more under JackSON for this as I assume JackSON is responsible for storing image uploads although I can't verify this as the image upload functionality isn't working)
 
 __JackSON__
