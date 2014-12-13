@@ -36,7 +36,7 @@ I provided the following response to that pitch,identifying the following as hig
 
 4. where ever standards exist, we should use them
 
-(At that time I also provided additional feedback on how they could be used to support a native-JSON implementation of the CITE protocol, this is discussed further below).
+At that time I also provided additional feedback on how they could be used to support a native-JSON implementation of the CITE protocol, this is discussed further below, and also provided background information on the current state of tools supporting CITE collections in Perseus/Perseids in this [google document](https://docs.google.com/document/d/1765E-StEK-Fv0yjk05pprMVdaVW8F-oc8dl2T0yhj20/edit).
 
 ## Review of the current suite
 
