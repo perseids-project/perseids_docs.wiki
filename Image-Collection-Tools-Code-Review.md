@@ -147,7 +147,7 @@ __JackSON__
 - may be more work needed to abstract deployment location from urls of data stored
 
 __JackRDF__
--- urispace for urns is hardcoded
--- ontology used for identifying the source location for the JSON-LD file is hardcoded
+- urispace for urns is hardcoded
+- ontology used for identifying the source location for the JSON-LD file is hardcoded
 
 I have not yet reviewed the code in the IMGSPECT or the CITE-JSON-LD repositories in detail for this, although I believe I had previously provided feedback on IMGSPECT related to a need for Open Annotation support in an earlier review of that code.
