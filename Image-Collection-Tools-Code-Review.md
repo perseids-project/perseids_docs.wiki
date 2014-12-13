@@ -1,6 +1,6 @@
 ## Summary and Background
 
-The following is a review of the suite of tools of which imgcollect_angular is the driving user interface.
+The following is a review of the suite of tools as of December 12, 2014
 
 https://github.com/caesarfeta/imgcollect_angular
 
