@@ -84,7 +84,7 @@ __imgcollect_angular__
 - uploads of new images needs to be made functional
     - it must support upload from the local filesystem of the user as well as from a remote url
     - editable fields for image collection items must include an optional field for a CTS urn of a text (or passage of text) of which this image is a representation
-- the integration with the Perseids user session that [was working in the September prototype](https://github.com/caesarfeta/imgcollect/blob/master/rails3/public/js/ImgCollectPerseids.js) but which is not present in the current code
+- the integration with the Perseids user session that [was working in the September prototype](https://github.com/caesarfeta/imgcollect/blob/master/rails3/public/js/ImgCollectPerseids.js) but which is not present in the current code must be added
 - filtering by user must then be based upon the current Perseids user and not use a hardcoded user for this filter
 - as there is no versioning support, the interface should restrict edits of existing image collection items to the user who created them, again via use of the Perseids session
 - the ontology used in the image items needs to be reviewed and adjusted as needed to use standard ontologies where ever possible
