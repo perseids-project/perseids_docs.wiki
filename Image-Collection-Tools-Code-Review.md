@@ -50,6 +50,7 @@ To start, here is my understanding of what each of these components *currently* 
     - create a CITE collections of images, where those CITE collections are all in the urn:cite:perseus namespace, and prefixed with the http://data.perseus.org/collections urispace
     - add uploaded images to one or more CITE collections of images
     - edit a fixed set of metadata fields on the image collection items
+    - view the underlying JSON-LD file
     - create ROI annotations on images, where those annotations are added as items identified as belonging to the CITE collection of the image which they annotate. The editable properties of the annotation items are currently fixed. This implementation also breaks the CITE protocol because it creates collections of mixed object types (i.e. images and annotations on images)
     - uniqueness checking on a collection name with a single back-end datastore
     - an id generator for new collection items
