@@ -24,9 +24,7 @@ I reviewed a earlier prototype of this suite, driven via https://github.com/caes
 
 4. We do at some point need to put a CITE API unto the image collect service -- this is part of the contract of using CITE URNs and CITE collections. This is maybe not the absolute top priority at the moment, but I do not want to forget about it.
 
-In response to this feedback, Adam made a [pitch](https://github.com/caesarfeta/JackSON/blob/master/docs/TEAM_PITCH.md) to consider a more general role this suite of tools could play in the Perseids architecture. 
-
-I provided the following response to that pitch,identifying the following as high-level pre-requisites for the inclusion of these tools in Perseids in this more general role:
+In response to Adam's subsequent [pitch](https://github.com/caesarfeta/JackSON/blob/master/docs/TEAM_PITCH.md) to consider a more general role this suite of tools could play in the Perseids architecture, I also identified the following as high-level pre-requisites for the inclusion of these tools in Perseids in this context:
 
 1. any definition of what makes up a collection of items, and what an expected structure for an item is must be external to the service
 
