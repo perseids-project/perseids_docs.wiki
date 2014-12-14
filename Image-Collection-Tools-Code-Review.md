@@ -49,11 +49,10 @@ To start, here is my understanding of what each of these components *currently* 
     - add uploaded images to one or more CITE collections of images
     - edit a fixed set of metadata fields on the image collection items
     - view the underlying JSON-LD file
-    - create ROI annotations on images, where those annotations are added as items identified as belonging to the CITE collection of the image which they annotate. The editable properties of the annotation items are currently fixed. This implementation also breaks the CITE protocol because it creates collections of mixed object types (i.e. images and annotations on images)
+    - integration with imgspect to create ROI annotations on images, where those annotations are added as items identified as belonging to the CITE collection of the image which they annotate. The editable properties of the annotation items are currently fixed. This implementation also breaks the CITE protocol because it creates collections of mixed object types (i.e. images and annotations on images)
     - uniqueness checking on a collection name with a single back-end datastore
     - an id generator for new collection items
     - ability to filter items shown by their association with a single user (but currently the triple that defines the user is hardcoded and does not adhere to any standard provenance ontology)
-    - integration with the imgspect tool for creation of ROI annotations
 
 [JackSON](https://github.com/caesarfeta/JackSON) provides:
 
