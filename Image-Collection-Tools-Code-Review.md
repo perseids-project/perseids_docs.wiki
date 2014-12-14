@@ -14,7 +14,7 @@ https://github.com/perseusdl/imgspect
 
 The original, pretty sparsely defined, requirements which these tools needed to fulfill are defined in https://github.com/PerseusDL/perseids_docs/issues/59. Missing from that issue is the fact that the requirements were meant to be considered in the context of the currently deployed solution for Perseids which uses the the [Cite Image Service](https://bitbucket.org/neelsmith/sparqlimg), [Cite Collection Service](https://bitbucket.org/neelsmith/citefusioncoll), [Cite Collection Manager](https://bitbucket.org/ryanfb/cite-collection-manager) and [Cite Collection Editor](https://bitbucket.org/ryanfb/cite-collection-editor) tools from the Homer Multitext project. The implict assumption that the new solution should be a superset of the functionality that the existing implementation provided was not explicitly listed in the issue, but I believe it was conveyed during discussions.
 
-I reviewed a earlier prototype of this suite, driven via https://github.com/caesarfeta/imgcollect and provided feedback that included the following:
+I previously reviewed a earlier prototype of this suite, driven via https://github.com/caesarfeta/imgcollect and provided feedback that included the following:
 
 1. CITE collections should definitely NOT be fixed.  We should be able to add new items to a collection any time.  I think probably we do not want to delete items (since they are being used as persistent identifiers) but we may want to enable a status which says an image has been deprecated or superceded.   I do think it is certainly reasonable to think about a single image being part of multiple collections, but that does not replace the need for collections to be living things. 
 
