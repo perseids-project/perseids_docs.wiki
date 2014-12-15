@@ -6,7 +6,7 @@ https://github.com/caesarfeta/imgcollect_angular
 
 https://github.com/caesarfeta/JackSON
 
-https://github.com/caesarfetaJackRDF
+https://github.com/caesarfeta/JackRDF
 
 https://github.com/PerseusDL/CITE-JSON-LD
 
