@@ -1,0 +1,19 @@
+## JackRDF and Fuseki
+
+Would be ideal for Rake tasks to support command line parameters to override:
+
+FUSEKI_VERSION
+FUSEKI_TRIPLES
+FUSEKI_HOST
+FUSEKI_PORT
+FUSEKI_DATASTORE
+
+And add an option to install Fuseki somewhere other than cwd
+FUSEKI_VERSION = "1.0.2"
+FUSEKI_DIR = "jena-fuseki-#{FUSEKI_VERSION}"
+FUSEKI_TAR = "#{FUSEKI_DIR}-distribution.tar.gz"
+FUSEKI_EXE = "#{FUSEKI_DIR}/fuseki-server"
+
+
+## General
+For install steps would be good maybe to have an explanation of what they do, and how they impact other things on the system. For example, if I run rbenv.sh, what if I already have rvm installed? Or other ruby versions? etc.
