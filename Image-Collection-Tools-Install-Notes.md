@@ -21,4 +21,4 @@ For install steps would be good maybe to have an explanation of what they do, an
 ## JackSON and JackRDF
 We shouldn't have to install and build JackRDF separately from JackSON.  Including it from git in the Gemfile doesn't seem to be working, as the rake tasks can't find it
 
-Tests all have localhost hardcoded
+Should not have to install fake data to get templates setup properly
