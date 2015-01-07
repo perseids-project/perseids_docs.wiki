@@ -26,3 +26,5 @@ Should not have to install fake data to get templates setup properly
 Is node.js really used in production deployment? I.e. we aren't going to serve via express but Apache right?
 
 JackSON tests are failing with timeout
+
+Should be able to build app.css without having to run bundle exec compass watch .. i.e. in production mode we won't be running this
