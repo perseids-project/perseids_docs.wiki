@@ -22,3 +22,5 @@ For install steps would be good maybe to have an explanation of what they do, an
 We shouldn't have to install and build JackRDF separately from JackSON.  Including it from git in the Gemfile doesn't seem to be working, as the rake tasks can't find it
 
 Should not have to install fake data to get templates setup properly
+
+Is node.js really used in production deployment? I.e. we aren't going to serve via express but Apache right?
