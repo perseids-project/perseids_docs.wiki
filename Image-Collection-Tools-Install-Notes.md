@@ -17,3 +17,6 @@ FUSEKI_EXE = "#{FUSEKI_DIR}/fuseki-server"
 
 ## General
 For install steps would be good maybe to have an explanation of what they do, and how they impact other things on the system. For example, if I run rbenv.sh, what if I already have rvm installed? Or other ruby versions? etc.
+
+## JackSON and JackRDF
+We shouldn't have to install and build JackRDF separately from JackSON.  Including it from git in the Gemfile doesn't seem to be working, as the rake tasks can't find it
