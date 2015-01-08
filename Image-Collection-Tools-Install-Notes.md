@@ -28,3 +28,11 @@ Is node.js really used in production deployment? I.e. we aren't going to serve v
 JackSON tests are failing with timeout
 
 Should be able to build app.css without having to run bundle exec compass watch .. i.e. in production mode we won't be running this
+
+with passenger deployment and proxy, path to third_party libs in imgcollect index.html is wrong
+
+when Fuseki is run behind an apache proxy, it seems it doesn't automatically obey the content-type headers in the request, so queries may need to specify output  format directly
+
+Path assumption in item.js -- "default/scope.type/json" -- assumes you are at the document root
+
+After you remove the fake data the default templates are gone
