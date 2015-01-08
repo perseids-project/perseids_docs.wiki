@@ -36,3 +36,9 @@ when Fuseki is run behind an apache proxy, it seems it doesn't automatically obe
 Path assumption in item.js -- "default/scope.type/json" -- assumes you are at the document root
 
 After you remove the fake data the default templates are gone
+
+Have to reboot imgup after each upload -- weird failure on parsing settings
+App 8628 stderr: 74.70.97.104 - - [08/Jan/2015:16:51:09 +0000] "GET /data/default/upload.json " 200 2066 0.0008
+App 8792 stderr: NoMethodError - undefined method `each' for "http://www.perseids.org":String:
+App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:151:in `allow_origin'
+App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:167:in `block in <top (required)>'
