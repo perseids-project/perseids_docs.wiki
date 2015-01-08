@@ -42,3 +42,5 @@ App 8628 stderr: 74.70.97.104 - - [08/Jan/2015:16:51:09 +0000] "GET /data/defaul
 App 8792 stderr: NoMethodError - undefined method `each' for "http://www.perseids.org":String:
 App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:151:in `allow_origin'
 App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:167:in `block in <top (required)>'
+
+default/upload.json has a syntax error (height and width not set to any value)
