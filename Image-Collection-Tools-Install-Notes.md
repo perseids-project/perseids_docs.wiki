@@ -52,3 +52,5 @@ JACKSON data_url method doesn't work for proxy
 
 imgup src doesn't work for proxy:
     out[:src] = "http://#{request.host_with_port}/#{path}"
+
+No notice if put to fuseki fails??
