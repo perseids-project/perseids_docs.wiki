@@ -49,3 +49,6 @@ JACKSON data_url method doesn't work for proxy
  def data_url( pth )
     "#{request.env['rack.url_scheme']}://#{request.host_with_port}/data/#{pth}"
   end
+
+imgup src doesn't work for proxy:
+    out[:src] = "http://#{request.host_with_port}/#{path}"
