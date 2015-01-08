@@ -44,3 +44,8 @@ App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:151:in `allow_origin'
 App 8792 stderr: 	/usr/local/imgup/imgup.server.rb:167:in `block in <top (required)>'
 
 default/upload.json has a syntax error (height and width not set to any value)
+
+JACKSON data_url method doesn't work for proxy
+ def data_url( pth )
+    "#{request.env['rack.url_scheme']}://#{request.host_with_port}/data/#{pth}"
+  end
