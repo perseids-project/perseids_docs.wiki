@@ -1,5 +1,6 @@
 # Controlled Vocabulary
 
+TODO
 # Stable Identifiers
 
 ## Primary Source Texts
@@ -36,3 +37,6 @@ BCE Dates should be formatted as -YYY BCE
 e.g. -700 BCE
 AD Dates should be formatted as YYYY AD
 e.g. 0001 AD
+
+## People
+TODO
