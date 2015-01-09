@@ -1,6 +1,6 @@
 # The project
 
-You'll be annotating passages in "A Dictionary of Greek and Roman biography and mythology" by William Smith aka "[Smith's Dictionary ](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)".
+You'll be annotating passages in "A Dictionary of Greek and Roman biography and mythology" by William Smith aka "[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)".
 
 The questions we're interested in answering are:
 
@@ -83,19 +83,7 @@ A "stable id" is the resource's permanent, unique id, which is independent of an
 What this stable id looks like is up to the creator of the service that hosts the resource.  
 They all look a little different and are retrieved in different ways.
 
-Here are commonly used services, and where you can find a hosted resource's stable id.
-
-* places
-	* Pleiades
-	[ Screenshot with stable id highlighted ]
-	
-* people
-	* Smith's Dictionary
-	[ Screenshot with stable id highlighted ]
-	
-* citated texts
-	* Perseus Digital Library
-	[ Screenshot with stable id highlighted ]
+[Here is a reference for locating the "stable ids" of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Data-Guidelines-for-Hypothesis-Annotations)
 
 # Keywords
 
@@ -142,8 +130,3 @@ After annotating a name the first time use your browser's text search feature ( 
 **Annotate all other occurences the same as the first.**
 
 Be careful with the your first annotation so you don't accidentally multiply an error.
-
-# Submission
-Make annotation public
-
-Google spreadsheets
