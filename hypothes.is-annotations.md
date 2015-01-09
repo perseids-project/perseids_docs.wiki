@@ -4,9 +4,9 @@ You'll be annotating passages in "A Dictionary of Greek and Roman biography and 
 
 The questions we're interested in answering are:
 
-* Who is this character?
-* Where is this character?
-* What is this character's relationship with other characters in the text.
+* Who is this person?
+* Where is this person?
+* What is this person's relationship with other people in the text.
 
 To do this you'll be using...
 
@@ -87,12 +87,12 @@ They all look a little different and are retrieved in different ways.
 
 # Keywords
 
-Here's a list of keywords you should use.
-
 It's important to keep keywords regular across annotations.
 The keyword "place" should always be "place" and not "Place", "PLACE", or "location".
 
 This will make the data created by everyone consistent and therefore easier to analyze and visualize.
+
+Here's a list of keywords you should use.
 
 * type
 	* place
