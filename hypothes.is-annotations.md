@@ -104,7 +104,7 @@ Here's a list of keywords you should use.
 	* joth
 		* short for "Journey's of the Hero"
 
-* (relationships use snapdrgn?)[http://snap.dighum.kcl.ac.uk/owl/snap.owl]
+* [relationships use snapdrgn?](http://snap.dighum.kcl.ac.uk/owl/snap.owl)
 
 
 ## One resource id per annotation
