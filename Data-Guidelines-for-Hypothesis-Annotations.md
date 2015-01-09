@@ -2,20 +2,17 @@
 
 # Stable Identifiers
 
-## URIs
-
-### Primary Source Texts
+## Primary Source Texts
 All references to primary source texts available in Perseus should use the CTS-enabled CITATION URI from the Stable Identifiers section in the Perseus text display 
 
 ![perseus text stable identifiers](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/designs/screenshots/timeline1.png)
-### Perseus Artifacts
 
-### Perseus Artifacts
+## Perseus Artifacts
 References to Artifacts from the Perseus Art and Archaeology collection should use the Permalink for the artifact in the “Web Page” column of the row of the timeline spreadsheet. This link can be found at the top left of the artifact description page in Perseus.  Right click on the link to copy the actual url.
 
 ![perseus artifact uris](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/designs/screenshots/timeline2.png)
 
-### Places
+## Places
 
 All references to places in the ancient world should use the Pleaides URIs. 
 
@@ -33,11 +30,7 @@ When you click on this link, you will see the coordinates represented under a fi
 
 ![GeoJSON](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/designs/screenshots/timeline5.png)
 
-TODO add screenshot
-
-## Non-URIs
-
-### Dates
+## Dates
 Format of dates for “Start” and “End” data columns:
 BCE Dates should be formatted as -YYY BCE
 e.g. -700 BCE
