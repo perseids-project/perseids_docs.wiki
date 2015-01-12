@@ -65,7 +65,7 @@ Just highlight a name and click the pen icon hovering over the highlight.
 A form will open on the right side of your browser window. 
 Fill out the form with your own text, links, and keywords.
 
-We consider all data added to this form an **annotation**.
+**We consider all data added to this form an annotation**.
 
 (joth_annotate/img/annotation.png)
 
