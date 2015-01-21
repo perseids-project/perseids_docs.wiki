@@ -17,7 +17,7 @@ The minimum requirement for this workflow is to take a set of committed annotati
 
 If we have time, a nice to have option would be one which enables direct visualization as GapVis publication the annotations for a single publication directly from the review display in Perseids .  
 
-However, in working on this, we should strive for this to be something that we can build on for the longer term vision.
+In working on this, we should strive for this to be something that we can build on for the longer term vision.
 
 ## Longer Term Vision
 
