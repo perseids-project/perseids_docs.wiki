@@ -33,3 +33,8 @@ Some user stories for this:
 
 * as an administrator of Perseids I want to take sets of committed and approved annotations and texts, filtered by various criteria (creator, reviewer, target, text, etc. etc.) and export them as one or more digital editions with all of the data linked together and to external resources.
  
+* as a user of Perseids, I would like to be able to select from a variety of existing 3rd party applications to visualize my annotations.  
+
+* as a admin of Perseids, I would like to be able to select from a variety of existing 3rd party applications to publish data.
+
+....
