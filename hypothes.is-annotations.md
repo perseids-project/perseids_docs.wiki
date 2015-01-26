@@ -48,11 +48,11 @@ If hypothes.is doesn't open automatically, open it manually.
 
 In Chrome click its icon.
 
-(joth_annotate/img/chrome_icon.png)
+![hypothes.is Chrome launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/img/chrome_icon.png)
 
 In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
 
-(joth_annotate/img/firefox_launch.png)
+![hypothes.is Firefox launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/img/firefox_launch.png)
 
 You know hypothes.is is open if you see a comic text bubble 
 and a red eye icon on the right side of your browser window.
@@ -70,12 +70,12 @@ You have an activated account!
 
 1. Highlight a name and click the pen icon hovering over the highlight.
 
-![hypothes.is highlight](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth_annotate/screenshots/highlight.png)
+![hypothes.is highlight](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/highlight.png)
 
 2. A form will open on the right side of your browser window. 
 3. Fill out the form with your own text, links, and keywords.
 
-![hypothes.is annotation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth_annotate/screenshots/annotation.png)
+![hypothes.is annotation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotation.png)
 
 **We consider all data added to this form an annotation**.
 
