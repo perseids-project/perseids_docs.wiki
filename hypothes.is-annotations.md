@@ -17,7 +17,8 @@ Here's this project's basic workflow.
 	1. Highlight a character or place name to initiate an annotation.
 	2. Locate the stable id of a resource and add it to the annotation.
 	3. If the resource is a character name we add relationship keywords.
-	4. We add the keyword **joth** to identify the annotation was created for **"Journeys of the Hero"**
+	4. We add the keyword **joth** to identify the annotation was created for **"Journeys of the Hero"**.
+	5. Set annotation to **public**.
 3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
@@ -78,6 +79,10 @@ Fill out the form with your own text, links, and keywords.
 **We consider all data added to this form an annotation**.
 
 (joth_annotate/img/annotation.png)
+
+### Make hypothes.is annotation public
+
+TODO
 
 # Stable ids
 
@@ -166,3 +171,33 @@ After annotating a name the first time use your browser's text search feature ( 
 **Annotate all other occurrences the same as the first.**
 
 Be careful with the your first annotation so you don't accidentally multiply an error.
+
+# Add hypothes.is annotation links to Google spreadsheet
+
+### Create a new Google spreadsheet by copying the template spreadsheet.
+
+[Open the template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
+
+Copy it.
+
+	File > Make a copy...
+
+Give the spreadsheet a name.
+Clicking the green spreadsheet icon in the upper-left corner of any Google spreadsheet will open a list of all spreadsheets you can access.
+Open the newly created spreadsheet.
+
+### Make the spreadsheet public.
+
+Click the **Share** button in the upper-right corner of the spreadsheet.
+Click the "Get shareable link" icon.
+Copy the link that is created.
+This is the public URL of the spreadsheet you will need a bit later.
+
+### Add your hypothes.is annotation links to the spreadsheet
+
+Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
+Put the link to the annotation in the **HypothesisLink** column.
+
+# Use Perseids to import spreadsheet data
+
+TODO
