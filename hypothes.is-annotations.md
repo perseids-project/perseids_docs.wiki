@@ -4,9 +4,9 @@ You'll be annotating passages in "A Dictionary of Greek and Roman biography and 
 
 The questions we're interested in answering are:
 
-* Who is this person?
-* Where is this person?
-* What is this person's relationship with other people in the text.
+* Who is this character?
+* Where is this character?
+* What is this character's relationship with other characters in the text.
 
 To do this you'll be using...
 
