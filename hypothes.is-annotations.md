@@ -48,11 +48,11 @@ If hypothes.is doesn't open automatically, open it manually.
 
 In Chrome click its icon.
 
-![hypothes.is Chrome launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/img/chrome_icon.png)
+![hypothes.is Chrome launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/chrome_icon.png)
 
 In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
 
-![hypothes.is Firefox launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/img/firefox_launch.png)
+![hypothes.is Firefox launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/firefox_launch.png)
 
 You know hypothes.is is open if you see a comic text bubble 
 and a red eye icon on the right side of your browser window.
