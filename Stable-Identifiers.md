@@ -12,7 +12,7 @@ Although there are no exact standards for what a stable id looks like there are 
 * Canonical URL
 * Canonical URI
 
-## Stable Id of Known Resources
+## Stable Ids of Known Resources
 
 ### Perseus Texts
 
