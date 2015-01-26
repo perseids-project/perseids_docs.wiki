@@ -183,13 +183,14 @@ Copy it.
 	File > Make a copy...
 
 Give the spreadsheet a name.
-Clicking the green spreadsheet icon in the upper-left corner of any Google spreadsheet will open a list of all spreadsheets you can access.
+Click the **green spreadsheet icon** in the upper-left corner of any Google spreadsheet;
+it will open a list of all spreadsheets you can access.
 Open the newly created spreadsheet.
 
 ### Make the spreadsheet public.
 
 Click the **Share** button in the upper-right corner of the spreadsheet.
-Click the "Get shareable link" icon.
+Click the **Get shareable link** icon.
 Copy the link that is created.
 This is the public URL of the spreadsheet you will need a bit later.
 
