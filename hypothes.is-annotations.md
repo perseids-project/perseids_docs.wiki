@@ -84,7 +84,7 @@ A stable id is the resource's permanent, unique id, which is independent of any 
 What this stable id looks like is up to the creator of the service that hosts the resource.  
 They all look a little different and are retrieved in different ways.
 
-[Here is a reference for locating the "stable ids" of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Data-Guidelines-for-Hypothesis-Annotations)
+[Here is a reference for locating the **stable ids** of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Stable-Identifiers)
 
 # Keywords
 
