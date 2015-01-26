@@ -1,6 +1,6 @@
 # The project
 
-You'll be annotating passages in "A Dictionary of Greek and Roman biography and mythology" by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
+You'll be annotating passages in **"A Dictionary of Greek and Roman Biography and Mythology"** by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
 
 The questions we're interested in answering are:
 
@@ -17,7 +17,7 @@ Here's this project's basic workflow.
 	1. Highlight a character or place name to initiate an annotation.
 	2. Locate the stable id of a resource and add it to the annotation.
 	3. If the resource is a character name we add relationship keywords.
-	4. We add the keyword **joth** to identify the annotation was created for "Journeys of the Hero"
+	4. We add the keyword **joth** to identify the annotation was created for **"Journeys of the Hero"**
 3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
@@ -145,7 +145,7 @@ Here's a list of relaionship keywords we'll be using.
 * Uncle
 * Wife
 
-Remember to add the keyword **joth** to each annotation you create to identify the annotation as one created for "Journeys of the Hero".
+Remember to add the keyword **joth** to each annotation you create to identify the annotation as one created for **"Journeys of the Hero"**.
 
 ## One resource id per annotation
 
