@@ -158,7 +158,7 @@ Remember to add the keyword **joth** to each annotation you create to identify t
 ## One resource id per annotation
 
 You may have to link multiple resources to the same name.
-That means highlighting existing highlights with hypothes.is
+That means highlighting existing highlights with hypothes.is.
 It may feel strange, but it is perfectly ok.
 
 For example, a mythological character might have a **Smith's Dictionary** entry, and an image of that character in Perseus's artifact collection.
@@ -177,13 +177,13 @@ Be careful with your first annotation so you don't accidentally multiply an erro
 
 ## Annotation Tips
 
-* Use the Table of Contents and not the Search to navigate **Smith's Dictionary**.  Perseus's search is not 100% reliable, plus names can have slightly altered spellings.  Using the Table of Contents will help build a map in your mind of what character entries exist.
+* Use the Table of Contents and not the Search to navigate **Smith's Dictionary**.  Perseus's search is not 100% reliable.  Plus using the Table of Contents will help build a map in your mind existing entries and any alternate name spellings that may exist, which you would never think to search for if you hadn't seen them first.
 
 * In **Smith's Dictionary** some characters share names.  Read each character entry for context clues to find the correct one then copy that entry's unique id.
 
 * Use the shortened **Smith's Dictionary** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
 
-* Use a text editor to gather the stable ids and keywords before creating hypothes.is annotations.
+* Use a text editor to gather the data before creating hypothes.is annotations.
 
 Here's a sample of what I'm talking about
  
