@@ -10,13 +10,14 @@ The questions we're interested in answering are:
 
 # Workflow
 
-Here's this project's workflow.
+Here's this project's basic workflow.
 
-1. Install hypothes.is, a web-page text annotation tool.
+1. Install hypothes.is
 2. Annotate character and place names in a **Smith's Dictionary** entry.
 	1. Highlight a character or place name to initiate an annotation.
-	2. Locate the stable id of resources to add to the annotation.
-	3. Add keywords to the annotation to better identify relationships between the entry and the stable id.
+	2. Locate the stable id of a resource and add it to the annotation.
+	3. If the resource is a character name we add relationship keywords.
+	4. We add the keyword **joth** to identify the annotation was created for "Journeys of the Hero"
 3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
@@ -98,24 +99,53 @@ They all look a little different and are retrieved in different ways.
 # Keywords
 
 It's important to keep keywords regular across annotations.
-The keyword "place" should always be "place" and not "Place", "PLACE", or "location".
+The keyword "Companion" should always be "Companion" and not "companion" or "COMPANION"
 
 This will make the data created by everyone consistent and therefore easier to analyze and visualize.
 
-Here's a list of keywords you should use.
+Here's a list of relaionship keywords we'll be using.
 
-* type
-	* place
-	* person
-	* citation
-	
-* project
-	* perseids
-	* joth
-		* short for "Journey's of the Hero"
+* AdoptedFamilyRelationship
+* Ancestor
+* Aunt
+* Brother
+* Child
+* ClaimedFamilyRelationship
+* Companion 
+* Cousin
+* Daughter
+* Descendent
+* Enemy 
+* Father
+* FosterFamilyRelationship
+* Grandchild
+* Granddaughter
+* Grandfather
+* Grandmother
+* Grandparent
+* Grandson
+* GreatGrandfather
+* GreatGrandmother
+* GreatGrandparent
+* Household
+* Husband 
+* InLawFamilyRelationship
+* MaternalFamilyRelationship
+* Mother
+* Nephew
+* Niece
+* Parent
+* PaternalFamilyRelationship
+* Protege
+* Sibling
+* Sister
+* Slave
+* Son
+* StepFamilyRelationship
+* Uncle
+* Wife
 
-* [relationships use snapdrgn?](http://snap.dighum.kcl.ac.uk/owl/snap.owl)
-
+Remember to add the keyword **joth** to each annotation you create to identify the annotation as one created for "Journeys of the Hero".
 
 ## One resource id per annotation
 
@@ -136,4 +166,3 @@ After annotating a name the first time use your browser's text search feature ( 
 **Annotate all other occurrences the same as the first.**
 
 Be careful with the your first annotation so you don't accidentally multiply an error.
-
