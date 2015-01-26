@@ -1,6 +1,6 @@
 # The project
 
-You'll be annotating passages in "A Dictionary of Greek and Roman biography and mythology" by William Smith aka "[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)".
+You'll be annotating passages in "A Dictionary of Greek and Roman biography and mythology" by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
 
 The questions we're interested in answering are:
 
@@ -56,9 +56,9 @@ Click the account validation link hypothes.is sent you.
 
 You have an activated account!
 
-## Use
+## Use hypothes.is
 
-Just highlight a name and click the pen icon hovering over the highlight.
+Highlight a name and click the pen icon hovering over the highlight.
 
 (joth_annotate/img/highlight.png)
 
@@ -71,8 +71,8 @@ Fill out the form with your own text, links, and keywords.
 
 # Stable ids
 
-Most of your annotations will be ids to another resource.
-A resource can be a source text, an image, a gazetteer entry, etc.
+Most of your annotations will include an id to some resource.
+A resource will most likely be a source text, an image, a gazetteer entry, etc.
 
 Resources on a web-page are not the web-page itself.
 That means **the id of the resource is not always the URL** where you found it.
