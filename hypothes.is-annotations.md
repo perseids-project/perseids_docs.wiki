@@ -79,11 +79,15 @@ You have an activated account!
 
 **We consider all data added to this form an annotation**.
 
-### Make hypothes.is annotations public
+Be sure your keywords are properly separated.
+Hit the "Enter" key after every keyword.
 
-You will have to make your hypothes.is annotations public in order for the data to be imported later on.
+![hypothes.is keyword separation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/keyword_separate.png)
 
-TODO
+You will have to make your hypothes.is annotations public in order for the data to be imported later on. 
+You have to be logged in to see the public icon.
+
+![hypothes.is annotation public ](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/make_public.png)
 
 # Stable ids
 
@@ -153,11 +157,11 @@ The keyword **Companion** should always be **Companion** and not **companion** o
 
 This will make the data created by everyone consistent and therefore easier to analyze and visualize.
 
-Remember to add the keyword **joth** to each annotation you create to identify the annotation as one created for **"Journeys of the Hero"**.
+Remember to add the keyword **joth** to each annotation we create to identify the annotation as one created for **"Journeys of the Hero"**.
 
 ## One resource id per annotation
 
-You may have to link multiple resources to the same name.
+We may have to link multiple resources to the same name.
 That means highlighting existing highlights with hypothes.is.
 It may feel strange, but it is perfectly ok.
 
@@ -213,10 +217,11 @@ Here's a sample of what I'm talking about
 	Plutarch
 	plutarchus-bio-1
 	Milestone joth
+	
 
-Seeing all of the data you will be adding in this format will make spotting errors easier.
+Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
  
-Think of it as your annotation first draft.
+Think of it as your first draft.
 
 # Add hypothes.is annotation links to Google spreadsheet
 
@@ -242,7 +247,11 @@ Create a new Google spreadsheet by copying the template spreadsheet.
 ### Add your hypothes.is annotation links to the spreadsheet
 
 1. Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
-2. Put the link to the annotation in the **HypothesisLink** column.
+2. Put the annotation's id, it's a URL, in the **HypothesisLink** column.
+
+Here's where you can find the annotation's id URL.
+
+![hypothes.is annotation id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotations_id.png)
 
 # Use Perseids to import spreadsheet data
 
