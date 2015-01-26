@@ -8,11 +8,20 @@ The questions we're interested in answering are:
 * Where is this character?
 * What is this character's relationship with other characters in the text.
 
-To do this you'll be using...
+# Workflow
+
+Here's this project's workflow.
+
+1. Install hypothes.is, a web-page text annotation tool.
+2. Annotate character and place names in a **Smith's Dictionary** entry.
+	1. Highlight a character or place name to initiate an annotation.
+	2. Locate the stable id of resources to add to the annotation.
+	3. Add keywords to the annotation to better identify relationships between the entry and the stable id.
+3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
 
-[hypothes.is](http://hypothes.is) is a browser extension ( aka a web-app that runs on any web-page ) that helps annotate text.
+[hypothes.is](http://hypothes.is) is a browser extension ( aka a web-app that runs on any web-page ) used to annotate text.
 
 # Install hypothes.is 
 
@@ -28,9 +37,9 @@ Go to [http://hypothes.is](http://hypothes.is)
 
 From the application menu go to View > Toolbars > Bookmarks Toolbar
 
-Drag and drop the "Launch Hypothesis" button on the Bookmarks Toolbar
+Drag and drop the "Launch Hypothesis" button onto the Bookmarks Toolbar
 
-## Open
+## Open hypothes.is
 
 If hypothes.is doesn't open automatically, open it manually.
 
@@ -127,3 +136,4 @@ After annotating a name the first time use your browser's text search feature ( 
 **Annotate all other occurrences the same as the first.**
 
 Be careful with the your first annotation so you don't accidentally multiply an error.
+
