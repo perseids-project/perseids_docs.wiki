@@ -23,7 +23,8 @@ Here's this project's basic workflow.
 
 # hypothes.is
 
-[hypothes.is](http://hypothes.is) is a browser extension ( aka a web-app that runs on any web-page ) used to annotate text.
+[hypothes.is](http://hypothes.is) is a browser extension 
+( aka a web-app that runs on any web-page ) used to annotate text.
 
 ## Install hypothes.is 
 
@@ -31,15 +32,17 @@ Here's this project's basic workflow.
 
 Go to [http://hypothes.is](http://hypothes.is)
 
-Click "Install Chrome Extension"
+Click **Install Chrome Extension**
 
 ### Firefox
 
 Go to [http://hypothes.is](http://hypothes.is)
 
-From the application menu go to View > Toolbars > Bookmarks Toolbar
+From the application menu go to 
 
-Drag and drop the "Launch Hypothesis" button onto the Bookmarks Toolbar
+	View > Toolbars > Bookmarks Toolbar
+
+Drag and drop the **Launch Hypothesis** button onto the Bookmarks Toolbar
 
 ### Open hypothes.is
 
@@ -49,15 +52,16 @@ In Chrome click its icon.
 
 (joth_annotate/img/chrome_icon.png)
 
-In Firefox click "Launch Hypothesis" from your bookmarks toolbar.
+In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
 
 (joth_annotate/img/firefox_launch.png)
 
-You know hypothes.is is open if you see a comic text bubble and a red eye icon on the right side of your browser window.
+You know hypothes.is is open if you see a comic text bubble 
+and a red eye icon on the right side of your browser window.
 
 ### Create a hypothes.is account
 
-Click "Create an account" in hypothes.is.
+Click **Create an account** in hypothes.is.
 
 Fill out form.
 
@@ -103,11 +107,6 @@ They all look a little different and are retrieved in different ways.
 
 # Keywords
 
-It's important to keep keywords regular across annotations.
-The keyword "Companion" should always be "Companion" and not "companion" or "COMPANION"
-
-This will make the data created by everyone consistent and therefore easier to analyze and visualize.
-
 Here's a list of relaionship keywords we'll be using.
 
 * AdoptedFamilyRelationship
@@ -150,6 +149,11 @@ Here's a list of relaionship keywords we'll be using.
 * Uncle
 * Wife
 
+It's important to keep keywords regular across annotations.
+The keyword **Companion** should always be **Companion** and not **companion** or **COMPANION**
+
+This will make the data created by everyone consistent and therefore easier to analyze and visualize.
+
 Remember to add the keyword **joth** to each annotation you create to identify the annotation as one created for **"Journeys of the Hero"**.
 
 ## One resource id per annotation
@@ -158,7 +162,7 @@ You may have to link multiple resources to the same name.
 That means highlighting existing highlights with hypothes.is
 It may feel strange, but it is perfectly ok.
 
-For example, a mythological character might have a Smith's Dictionary entry, and an image of that character in Perseus's artifact collection.
+For example, a mythological character might have a **Smith's Dictionary** entry, and an image of that character in Perseus's artifact collection.
 **Every linked resource should have its own separate annotation.**
 It keeps the data we're generating more regular, and again, easier to analyze and visualize later.
 
