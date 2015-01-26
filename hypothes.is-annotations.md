@@ -69,7 +69,7 @@ Fill out the form with your own text, links, and keywords.
 
 (joth_annotate/img/annotation.png)
 
-## Stable ids
+# Stable ids
 
 Most of your annotations will be ids to another resource.
 A resource can be a source text, an image, a gazetteer entry, etc.
