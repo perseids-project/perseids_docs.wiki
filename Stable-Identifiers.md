@@ -6,7 +6,7 @@ This document will help you locate the stable identifiers for resources commonly
 
 ### Signs of a Stable Id
 
-Although there are no exact standards for what a stable id looks like there are commonly used ways of identifying one:
+Although there are no exact standards for what a stable id looks like there are commonly used words and phrases that identify one:
 
 * Permalink
 * Canonical URL
