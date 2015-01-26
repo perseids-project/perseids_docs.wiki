@@ -30,19 +30,17 @@ Here's this project's basic workflow.
 
 ### Chrome
 
-Go to [http://hypothes.is](http://hypothes.is)
-
-Click **Install Chrome Extension**
+1. Go to [http://hypothes.is](http://hypothes.is)
+2. Click **Install Chrome Extension**
 
 ### Firefox
 
-Go to [http://hypothes.is](http://hypothes.is)
+1. Go to [http://hypothes.is](http://hypothes.is)
+2. From the application menu go to 
 
-From the application menu go to 
+		View > Toolbars > Bookmarks Toolbar
 
-	View > Toolbars > Bookmarks Toolbar
-
-Drag and drop the **Launch Hypothesis** button onto the Bookmarks Toolbar
+3. Drag and drop the **Launch Hypothesis** button onto the Bookmarks Toolbar
 
 ### Open hypothes.is
 
@@ -61,28 +59,25 @@ and a red eye icon on the right side of your browser window.
 
 ### Create a hypothes.is account
 
-Click **Create an account** in hypothes.is.
-
-Fill out form.
-
-Check your email.
-
-Click the account validation link hypothes.is sent you.
+1. Click **Create an account** in hypothes.is.
+2. Fill out form.
+3. Check your email.
+4. Click the account validation link hypothes.is sent you.
 
 You have an activated account!
 
 ### Use hypothes.is
 
-Highlight a name and click the pen icon hovering over the highlight.
+1. Highlight a name and click the pen icon hovering over the highlight.
 
-(joth_annotate/img/highlight.png)
+![hypothes.is highlight](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth_annotate/screenshots/highlight.png)
 
-A form will open on the right side of your browser window. 
-Fill out the form with your own text, links, and keywords.
+2. A form will open on the right side of your browser window. 
+3. Fill out the form with your own text, links, and keywords.
+
+![hypothes.is annotation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth_annotate/screenshots/annotation.png)
 
 **We consider all data added to this form an annotation**.
-
-(joth_annotate/img/annotation.png)
 
 ### Make hypothes.is annotation public
 
@@ -180,29 +175,28 @@ Be careful with the your first annotation so you don't accidentally multiply an 
 
 ### Create a new Google spreadsheet by copying the template spreadsheet.
 
-[Open the template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
+1. [Open the template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
 
-Copy it.
+2. Copy it.
 
-	File > Make a copy...
+		File > Make a copy...
 
-Give the spreadsheet a name.
-Click the **green spreadsheet icon** in the upper-left corner of any Google spreadsheet;
-it will open a list of all spreadsheets you can access.
-Open the newly created spreadsheet.
+3. Give the spreadsheet a name.
+4. Click the **green spreadsheet icon** in the upper-left corner of any Google spreadsheet; it will open a list of all spreadsheets you can access.
+5. Open the newly created spreadsheet.
 
 ### Make the spreadsheet public.
 
-Click the **Share** button in the upper-right corner of the spreadsheet.
-Click the **Get shareable link** icon.
-Copy the link that is created.
-This is the public URL of the spreadsheet you will need a bit later.
+1. Click the **Share** button in the upper-right corner of the spreadsheet.
+2. Click the **Get shareable link** icon.
+3. Copy the link that is created.
+4. This is the public URL of the spreadsheet you will need a bit later.
 
 ### Add your hypothes.is annotation links to the spreadsheet
 
-Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
-Put the link to the annotation in the **HypothesisLink** column.
+1. Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
+2. Put the link to the annotation in the **HypothesisLink** column.
 
 # Use Perseids to import spreadsheet data
 
-TODO
+[Please follow this guide](https://sites.tufts.edu/perseids/instructions/uploading-googlespreadsheet-data-as-annotations/).
