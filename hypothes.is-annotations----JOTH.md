@@ -73,13 +73,15 @@ You have an activated account!
 ![hypothes.is highlight](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/highlight.png)
 
 2. A form will open on the right side of your browser window. 
-3. Fill out the form with your own text, links, and keywords.
+3. Fill out the form providing the relevant stable id and keywords.
 
 ![hypothes.is annotation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotation.png)
 
 **We consider all data added to this form an annotation**.
 
-### Make hypothes.is annotation public
+### Make hypothes.is annotations public
+
+You will have to make your hypothes.is annotations public in order for the data to be imported later on.
 
 TODO
 
@@ -102,7 +104,7 @@ They all look a little different and are retrieved in different ways.
 
 # Keywords
 
-Here's a list of relaionship keywords we'll be using.
+Here's a list of relationship keywords we'll be using.
 
 * AdoptedFamilyRelationship
 * Ancestor
@@ -130,12 +132,14 @@ Here's a list of relaionship keywords we'll be using.
 * Husband 
 * InLawFamilyRelationship
 * MaternalFamilyRelationship
+* Milestone
 * Mother
 * Nephew
 * Niece
 * Parent
 * PaternalFamilyRelationship
 * Protege
+* Self
 * Sibling
 * Sister
 * Slave
@@ -159,7 +163,7 @@ It may feel strange, but it is perfectly ok.
 
 For example, a mythological character might have a **Smith's Dictionary** entry, and an image of that character in Perseus's artifact collection.
 **Every linked resource should have its own separate annotation.**
-It keeps the data we're generating more regular, and again, easier to analyze and visualize later.
+It keeps the data we're generating more regular, which will be easier to analyze and visualize later.
 
 ## Same name in multiple places
 
@@ -169,11 +173,54 @@ After annotating a name the first time use your browser's text search feature ( 
 
 **Annotate all other occurrences the same as the first.**
 
-Be careful with the your first annotation so you don't accidentally multiply an error.
+Be careful with your first annotation so you don't accidentally multiply an error.
+
+## Annotation Tips
+
+* Use the Table of Contents and not the Search to navigate **Smith's Dictionary**.  Perseus's search is not 100% reliable, plus names can have slightly altered spellings.  Using the Table of Contents will help build a map in your mind of what character entries exist.
+
+* In **Smith's Dictionary** some characters share names.  Read each character entry for context clues to find the correct one then copy that entry's unique id.
+
+* Use the shortened **Smith's Dictionary** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
+
+* Use a text editor to gather the stable ids and keywords before creating hypothes.is annotations.
+
+Here's a sample of what I'm talking about
+ 
+	# Abro'ta
+	abrota-bio-1
+	
+	Onchestus
+	onchestus-bio-1
+	Father joth
+	
+	Nisus
+	nisus-bio-1
+	Husband joth
+	
+	Megaris
+	http://pleiades.stoa.org/places/570470
+	joth
+	
+	Nisus
+	nisus-bio-1
+	Husband joth
+	
+	Abrota
+	abrota-bio-1
+	Self joth
+	
+	Plutarch
+	plutarchus-bio-1
+	Milestone joth
+
+Seeing all of the data you will be adding in this format will make spotting errors easier.
+ 
+Think of it as your annotation first draft.
 
 # Add hypothes.is annotation links to Google spreadsheet
 
-### Create a new Google spreadsheet by copying the template spreadsheet.
+Create a new Google spreadsheet by copying the template spreadsheet.
 
 1. [Open the template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
 
