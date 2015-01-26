@@ -24,15 +24,15 @@ Here's this project's basic workflow.
 
 [hypothes.is](http://hypothes.is) is a browser extension ( aka a web-app that runs on any web-page ) used to annotate text.
 
-# Install hypothes.is 
+## Install hypothes.is 
 
-## Chrome
+### Chrome
 
 Go to [http://hypothes.is](http://hypothes.is)
 
 Click "Install Chrome Extension"
 
-## Firefox
+### Firefox
 
 Go to [http://hypothes.is](http://hypothes.is)
 
@@ -40,7 +40,7 @@ From the application menu go to View > Toolbars > Bookmarks Toolbar
 
 Drag and drop the "Launch Hypothesis" button onto the Bookmarks Toolbar
 
-## Open hypothes.is
+### Open hypothes.is
 
 If hypothes.is doesn't open automatically, open it manually.
 
@@ -54,7 +54,7 @@ In Firefox click "Launch Hypothesis" from your bookmarks toolbar.
 
 You know hypothes.is is open if you see a comic text bubble and a red eye icon on the right side of your browser window.
 
-## Create an account
+### Create a hypothes.is account
 
 Click "Create an account" in hypothes.is.
 
@@ -66,7 +66,7 @@ Click the account validation link hypothes.is sent you.
 
 You have an activated account!
 
-## Use hypothes.is
+### Use hypothes.is
 
 Highlight a name and click the pen icon hovering over the highlight.
 
