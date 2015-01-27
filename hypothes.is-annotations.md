@@ -13,7 +13,7 @@ The questions we're interested in answering are:
 Here's this project's basic workflow.
 
 1. Install hypothes.is
-2. Annotate character and place names in a **Smith's Dictionary** entry.
+2. Annotate character and place names in a **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry.
 	1. Highlight a character or place name to initiate an annotation.
 	2. Locate the stable id of a resource and add it to the annotation.
 	3. If the resource is a character name we add relationship keywords.
@@ -165,7 +165,7 @@ We may have to link multiple resources to the same name.
 That means highlighting existing highlights with hypothes.is.
 It may feel strange, but it is perfectly ok.
 
-For example, a mythological character might have a **Smith's Dictionary** entry, and an image of that character in Perseus's artifact collection.
+For example, a mythological character might have a **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry, and an image of that character in Perseus's artifact collection.
 **Every linked resource should have its own separate annotation.**
 It keeps the data we're generating more regular, which will be easier to analyze and visualize later.
 
@@ -177,15 +177,16 @@ After annotating a name the first time use your browser's text search feature ( 
 
 **Annotate all other occurrences the same as the first.**
 
-Be careful with your first annotation so you don't accidentally multiply an error.
+Be careful with your first annotation.
+Don't accidentally multiply an error!
 
 ## Annotation Tips
 
-* Use the Table of Contents and not the Search to navigate **Smith's Dictionary**.  Perseus's search is not 100% reliable.  Plus using the Table of Contents will help build a map in your mind existing entries and any alternate name spellings that may exist, which you would never think to search for if you hadn't seen them first.
+* Use the **Table of Contents** and not the Search to navigate **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.  Perseus's search is not 100% reliable.  Using the **Table of Contents** will help find names that use alternate spellings, which you could never think to search for if you hadn't seen them first.
 
-* In **Smith's Dictionary** some characters share names.  Read each character entry for context clues to find the correct one then copy that entry's unique id.
+* In **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** some characters share names.  Read each character entry for context clues to find the correct one.
 
-* Use the shortened **Smith's Dictionary** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
+* Use the shortened **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
 
 * Use a text editor to gather the data before creating hypothes.is annotations.
 
@@ -196,27 +197,27 @@ Here's a sample of what I'm talking about
 	
 	Onchestus
 	onchestus-bio-1
-	Father joth
+	relation Father joth
 	
 	Nisus
 	nisus-bio-1
-	Husband joth
+	relation Husband joth
 	
 	Megaris
 	http://pleiades.stoa.org/places/570470
-	joth
+	place joth
 	
 	Nisus
 	nisus-bio-1
-	Husband joth
+	relation Husband joth
 	
 	Abrota
 	abrota-bio-1
-	Self joth
+	relation Self joth
 	
 	Plutarch
 	plutarchus-bio-1
-	Milestone joth
+	relation Milestone joth
 	
 
 Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
