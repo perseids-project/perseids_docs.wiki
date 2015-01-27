@@ -175,7 +175,7 @@ It keeps the data we're generating more regular, which will be easier to analyze
 
 **Each time a name appears it must be annotated.**
 
-After annotating a name the first time use your browser's text search feature ( open it with ctrl+F or command+F ) to find other occurrences.
+After annotating a name the first time use your browser's text search feature ( open it with control+F or command+F ) to find other occurrences.
 
 **Annotate all other occurrences the same as the first.**
 
