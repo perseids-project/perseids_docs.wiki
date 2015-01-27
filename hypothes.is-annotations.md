@@ -57,6 +57,8 @@ In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
 You know hypothes.is is open if you see a comic text bubble 
 and a red eye icon on the right side of your browser window.
 
+	[ Image here ]
+
 ### Create a hypothes.is account
 
 1. Click **Create an account** in hypothes.is.
