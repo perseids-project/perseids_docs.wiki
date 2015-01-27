@@ -109,6 +109,13 @@ They all look a little different and are retrieved in different ways.
 [Here is a reference for locating the **stable ids** of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Stable-Identifiers)
 
 # Keywords
+Add a keyword to each annotation indicating its type.
+
+* relation
+* place
+* image
+* artifact
+* citation
 
 Here's a list of relationship keywords we'll be using.
 
