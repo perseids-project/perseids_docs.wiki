@@ -226,9 +226,9 @@ Think of it as your first draft.
 
 # Add hypothes.is annotation links to Google spreadsheet
 
-Create a new Google spreadsheet by copying the template spreadsheet.
+### Create a new Google spreadsheet from a template.
 
-1. [Open the template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
+1. [Open this template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
 
 2. Copy it.
 
@@ -243,14 +243,14 @@ Create a new Google spreadsheet by copying the template spreadsheet.
 1. Click the **Share** button in the upper-right corner of the spreadsheet.
 2. Click the **Get shareable link** icon.
 3. Copy the link that is created.
-4. This is the public URL of the spreadsheet you will need a bit later.
+4. This is the public URL of the spreadsheet, which you will need to import the spreadsheet data into Perseids.
 
 ### Add your hypothes.is annotation links to the spreadsheet
 
 1. Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
 2. Put the annotation's id, it's a URL, in the **HypothesisLink** column.
 
-Here's where you can find the annotation's id URL.
+The annotation's id is here.
 
 ![hypothes.is annotation id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotations_id.png)
 
