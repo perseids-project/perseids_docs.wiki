@@ -247,12 +247,12 @@ Think of it as your first draft.
 4. Click the **green spreadsheet icon** in the upper-left corner of any Google spreadsheet; it will open a list of all spreadsheets you can access.
 5. Open the newly created spreadsheet.
 
-### Make the spreadsheet public.
+### Publish the spreadsheet.
+1. Open the spreadsheet.
+2. From the menu select File > Publish to the Web
+3. Click Publish.
 
-1. Click the **Share** button in the upper-right corner of the spreadsheet.
-2. Click the **Get shareable link** icon.
-3. Copy the link that is created.
-4. This is the public URL of the spreadsheet, which you will need to import the spreadsheet data into Perseids.
+![Publish](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/publish.png)
 
 ### Add your hypothes.is annotation links to the spreadsheet
 Delete the sample row.
@@ -264,7 +264,7 @@ Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hop
 ![Hero id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/id_on_every_line.png)
 
 Put the annotation's id, it's a URL, in the **HypothesisLink** column.
-The annotation's id is here.
+Open the annotation in hypothes.is and get its id here.
 
 ![hypothes.is annotation id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotations_id.png)
 
