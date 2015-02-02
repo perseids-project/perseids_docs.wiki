@@ -152,7 +152,6 @@ Here's a list of relationship keywords we'll be using.
 * Parent
 * PaternalFamilyRelationship
 * Protege
-* Self
 * Sibling
 * Sister
 * Slave
