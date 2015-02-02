@@ -249,8 +249,8 @@ Think of it as your first draft.
 
 ### Publish the spreadsheet.
 1. Open the spreadsheet.
-2. From the menu select File > Publish to the Web
-3. Click Start Publishing.
+2. From the menu select **File > Publish to the Web**
+3. Click **Start publishing**.
 
 ![Publish](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/publish.png)
 
