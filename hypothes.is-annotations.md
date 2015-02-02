@@ -219,10 +219,6 @@ Here's a sample of what I'm talking about
 	nisus-bio-1
 	relation Husband joth
 	
-	Abrota
-	abrota-bio-1
-	relation Self joth
-	
 	Plutarch
 	plutarchus-bio-1
 	relation Milestone joth
