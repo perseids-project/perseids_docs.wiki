@@ -250,7 +250,7 @@ Think of it as your first draft.
 ### Publish the spreadsheet.
 1. Open the spreadsheet.
 2. From the menu select File > Publish to the Web
-3. Click Publish.
+3. Click Start Publishing.
 
 ![Publish](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/publish.png)
 
