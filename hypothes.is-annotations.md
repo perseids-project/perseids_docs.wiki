@@ -145,7 +145,6 @@ Here's a list of relationship keywords we'll be using.
 * Husband 
 * InLawFamilyRelationship
 * MaternalFamilyRelationship
-* Milestone
 * Mother
 * Nephew
 * Niece
@@ -218,10 +217,6 @@ Here's a sample of what I'm talking about
 	Nisus
 	nisus-bio-1
 	relation Husband joth
-	
-	Plutarch
-	plutarchus-bio-1
-	relation Milestone joth
 	
 
 Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
