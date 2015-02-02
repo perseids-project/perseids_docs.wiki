@@ -255,16 +255,15 @@ Think of it as your first draft.
 4. This is the public URL of the spreadsheet, which you will need to import the spreadsheet data into Perseids.
 
 ### Add your hypothes.is annotation links to the spreadsheet
-1. Delete the sample row.
+Delete the sample row.
 
 ![Delete row](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/delete_line.png)
 
-2. Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
+Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
 
-![Hero id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/id_on_everyline.png)
+![Hero id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/id_on_every_line.png)
 
-3. Put the annotation's id, it's a URL, in the **HypothesisLink** column.
-
+Put the annotation's id, it's a URL, in the **HypothesisLink** column.
 The annotation's id is here.
 
 ![hypothes.is annotation id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotations_id.png)
