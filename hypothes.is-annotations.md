@@ -116,7 +116,7 @@ and you're reading a particular entry...
 Other bits of information can end up in a Perseus URL.
 That extra information looks like a unique webpage to hypothes.is,
 so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
-If you don't use the minimal URL it will be very difficult for other hypothes.is to find your annotations!
+If you don't use the minimal URL it will be very difficult for other hypothes.is users to find your annotations!
 
 # Revisiting your annotations
 
