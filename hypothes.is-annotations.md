@@ -57,8 +57,6 @@ In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
 You know hypothes.is is open if you see a comic text bubble 
 and a red eye icon on the right side of your browser window.
 
-	[ Image here ]
-
 ### Create a hypothes.is account
 
 1. Click **Create an account** in hypothes.is.
@@ -90,6 +88,44 @@ You will have to make your hypothes.is annotations public in order for the data 
 You have to be logged in to see the public icon.
 
 ![hypothes.is annotation public ](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/make_public.png)
+
+# Smith's Dictionary entry URL
+
+Hypothes.is is tightly coupled with the URL of the page it is opened.
+The same Smith's Dictionary entries can be opened using different URLs.
+Before annotating be sure you are using the minimal URL to the entry.
+A minimal URL looks like these...
+
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=penelope-bio-1
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=iphigeneia-bio-1
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=oedipus-bio-1
+
+Let me break the URL down for you.
+You're using Perseus...
+
+	http://www.perseus.tufts.edu/hopper/text?
+
+reading Smith's Dicitonary...
+
+	doc=Perseus:text:1999.04.0104
+
+and you're reading a particular entry...
+
+	:entry=oedipus-bio-1
+
+Other bits of information can end up in a Perseus URL.
+That extra information looks like a unique webpage to hypothes.is,
+so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
+If you don't use the minimal URL it will be very difficult for other hypothes.is to find your annotations!
+
+# Revisiting your annotations
+
+To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). 
+Sign-in, click on your login name, and then the 'My Annotations' link. 
+
+Or you can get to this page directly by using the url https://hypothes.is/stream?q=user:youruserid (replacing 'youruserid' with your actual id...).  
+You should see your saved annotations. 
+Click on the link to Dictionary of Greek and Roman names in one of the and you will be back on the page you started annotating, with your annotations visible.
 
 # Stable ids
 
@@ -190,8 +226,6 @@ Don't accidentally multiply an error!
 ## Annotation Tips
 
 * When you first start annotating, use the **Table of Contents** and not the Search to navigate **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.  Perseus's search is not 100% reliable.  Using the **Table of Contents** will help find names that use alternate spellings, which you could never think to search for if you hadn't seen them first.
-
-* But AFTER YOU HAVE SAVED YOUR FIRST ANNOTATIONS, it's best to navigate back to the page via the annotations themselves, in order to make sure you see everything you have already annotated. The way the annotations are saved in Hypothes.is is very sensitive to the exact url saved as the source page for the annotation, and as there are multiple ways this can be encoded, it can cause some difficulties for the system.  To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). Then sign-in, if you haven't already, and click on your login name, and then the 'My Annotations' link. Or you can get to this page directly by using the url https://hypothes.is/stream?q=user:youruserid (replacing 'youruserid' with your actual id...).  You should see your saved annotations.  Click on the link to Dictionary of Greek and Roman names in one of the and you will be back on the page you started annotating, with your annotations visible.
 
 * In **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** some characters share names.  Read each character entry for context clues to find the correct one.
 
