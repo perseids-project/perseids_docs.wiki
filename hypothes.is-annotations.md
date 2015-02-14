@@ -91,8 +91,6 @@ You have to be logged in to see the public icon.
 
 # Smith's Dictionary entry URL
 
-Hypothes.is is tightly coupled with the URL of the page it is opened.
-The same Smith's Dictionary entries can be opened using different URLs.
 Before annotating be sure you are using the minimal URL to the entry.
 A minimal URL looks like these...
 
