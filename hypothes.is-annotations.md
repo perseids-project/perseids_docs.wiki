@@ -178,6 +178,7 @@ Here's a list of relationship keywords we'll be using.
 * Household
 * Husband 
 * InLawFamilyRelationship
+* IntimateRelationship
 * MaternalFamilyRelationship
 * Mother
 * Nephew
