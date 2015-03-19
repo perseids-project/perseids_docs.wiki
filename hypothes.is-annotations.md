@@ -222,6 +222,23 @@ After annotating a name the first time use your browser's text search feature ( 
 Be careful with your first annotation.
 Don't accidentally multiply an error!
 
+## Annotating Places
+
+Use the [Pleiades Gazetteer](http://pleiades.stoa.org/) as the source for stable identifiers for place names, via the following steps:
+
+1. Open a new window or tab in your browser
+2. Navigate to [http://pleiades.stoa.org/](http://pleiades.stoa.org/) 
+3. Enter the name of the place (in English) in the Search box and click Search
+![](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/pleiades1.png)
+4. Browse the search results 
+5. If you have found the right place, copy the Canonical URI (which can be found near the top of the page)
+![](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/pleiades2.png)
+6. Return to the tab with the Smith's dictionary and Hypothes.is enabled
+7. Paste the Canonical URI of your place as the body of your annotation
+8. add the keywords 'place' and 'joth' the tags
+
+
+
 ## Annotation Tips
 
 * When you first start annotating, use the **Table of Contents** and not the Search to navigate **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.  Perseus's search is not 100% reliable.  Using the **Table of Contents** will help find names that use alternate spellings, which you could never think to search for if you hadn't seen them first.
