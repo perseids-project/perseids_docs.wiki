@@ -48,6 +48,9 @@ The other template files in ```templates/arethusa.comments``` are templates for 
 * AngularJS 
 * Foundation CSS
 
+## Resources
+
+* Arethua's NG-Docs  http://localhost:8081/docs
 
 
 
