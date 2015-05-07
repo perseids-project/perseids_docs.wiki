@@ -6,6 +6,7 @@ Next, it's good to understand that all of Arethusa is designed around some key c
 * plugins
 * retrievers
 * persisters
+* state
 
 One way to understand these without being overwhelmed by complexity is to look at an existing plugin and think about how to use it as a base for another.  The [Comments Plugin](https://github.com/latin-language-toolkit/arethusa/blob/master/app/js/arethusa.comments.js) is a relatively simple one to start with.
 
@@ -43,6 +44,14 @@ Templates live in ```app/templates/<pluginname>``` and provide the skeleton UI f
 If we look at ```app/js/arethusa.comments/comments.js``` we see that is has 2 default templates defined, the base template (```templates/arethusa.comments/comments.html``` and another for the contextMenu, ```templates/arethusa.comments/context_menu.html)```. The contextMenu template is optional, and used by plugins that want functionality exposed in the contextMenu for a token.
 
 The other template files in ```templates/arethusa.comments``` are templates for specific directives used within the comments plugin.
+
+## Retrievers
+
+## Persisters
+
+## State
+
+Always use state object for CRUD operations on tokens
 
 ## Base Dependencies 
 * AngularJS 
