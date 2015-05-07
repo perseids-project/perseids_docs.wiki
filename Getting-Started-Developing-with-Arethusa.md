@@ -9,7 +9,7 @@ Next, it's good to understand that all of Arethusa is designed around some key c
 
 One way to understand these without being overwhelmed by complexity is to look at an existing plugin and think about how to use it as a base for another.  The [Comments Plugin](https://github.com/latin-language-toolkit/arethusa/blob/master/app/js/arethusa.comments.js) is a relatively simple one to start with.
 
-1. Configuration
+## Configuration
 
 A plugin is added to the Arethusa interface by way of the configuration. The configuration to use when developing with Arethusa in stand-alone mode is the staging.conf.
 
@@ -27,7 +27,36 @@ Arethusa configuration is layered, and resources can be included by file or URL.
 
 Opening ```resources/dev.json``` we now find an object named ```arethusaServerComments``` and it defines a ```route``` to retrieve a comments file, at a file path ```/examples/comments/:doc``` and a query parameter, ```doc```.  If you have imported the example data, you will find some files at that path, named by document id, and you can inspect them to see what a comments document is expected to look like.
 
-2. Plugin
+## Plugin
+
+Plugins are made up of:
+
+templates
+modules
+services
+directives
+
+### Templates
+
+Templates live in ```app/templates/<pluginname>``` and provide the skeleton UI for the plugin.  The base template for a plugin can be defined in the configuration, although most have a default path configured in the plugin service code in the ```defaultConf``` method.    
+
+If we look at ```app/js/arethusa.comments/comments.js``` we see that is has 2 default templates defined, the base template (```templates/arethusa.comments/comments.html``` and another for the contextMenu, ```templates/arethusa.comments/context_menu.html)```. The contextMenu template is optional, and used by plugins that want functionality exposed in the contextMenu for a token.
+
+The other template files in ```templates/arethusa.comments``` are templates for specific directives used within the comments plugin.
+
+## Base Dependencies 
+* AngularJS 
+* Foundation CSS
+
+
+
+
+
+
+
+
+
+
 
 
 
