@@ -32,10 +32,10 @@ Opening ```resources/dev.json``` we now find an object named ```arethusaServerCo
 
 Plugins are made up of:
 
-templates
-modules
-services
-directives
+* templates
+* modules
+* services
+* directives
 
 ### Templates
 
