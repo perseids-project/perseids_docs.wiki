@@ -6,7 +6,6 @@ Next, it's good to understand that all of Arethusa is designed around some key c
 * plugins
 * retrievers
 * persisters
-* state
 
 One way to understand these without being overwhelmed by complexity is to look at an existing plugin and think about how to use it as a base for another.  The [Comments Plugin](https://github.com/latin-language-toolkit/arethusa/blob/master/app/js/arethusa.comments.js) is a relatively simple one to start with.
 
