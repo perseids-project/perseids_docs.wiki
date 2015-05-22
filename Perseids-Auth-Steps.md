@@ -80,3 +80,51 @@ getCookie: function(name) {
     return cookieValue;
 }
 ```
+
+Put the data
+
+```
+    var xhrFields = {};
+    var headers = {"Content-Type":"application/xml"};
+    var data = "" ; // whatever data you want to put
+    if (sessionToken && sessionHeader) {
+        xhrFields.withCredentials = true;
+        var csrftoken = getCookie(sessionToken);
+        // Only if we have the cookie
+        if (csrftoken) {
+            headers[sessionHeader] = csrftoken;
+        }
+    }
+    $.ajax({
+        "method": "POST",
+        "url": put_url,
+        "data": data,
+        "xhrFields": xhrFields,
+        "headers": headers,
+        "success": function(data,httpmsg,xhr) {
+          if (data == null || $("error",data).length > 0) {
+            var msg = "ERROR!! CHANGES NOT SAVED!<br/>"; 
+            msg = msg + httpmsg;
+            $("body").trigger("perseids:put-failed",[msg]);
+          } else {
+            $("body").trigger("perseids:put-succeeded",[data]);
+          }
+        },
+        error: function(xhr,msg,error) {
+            msg = "ERROR!! CHANGES NOT SAVED!<br/>" + msg;
+            // prefer explicit error messags over general http ones
+            if ($("error",xhr.responseXML.documentElement)) {  
+                var links = [];
+                $("link",xhr.responseXML.documentElement).each(function(){
+                    links.push($(this).attr("href") || $(this).attr("xlink:href"));
+                });
+                msg = msg + $(xhr.responseXML.documentElement).text();
+                for (var i=0; i<links.length; i++) {
+                    var regex = new RegExp(links[i].replace(/([.*+?^${}()|\[\]\/\\])/g, "\\$1"));
+                    msg = msg.replace(regex,'<a href="' + links[i] + '">' + links[i] + '</a>')
+                }
+            }
+            $("body").trigger("perseids:put-failed",[msg]);
+       }
+    });
+```
