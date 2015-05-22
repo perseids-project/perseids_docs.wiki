@@ -1,6 +1,8 @@
 We currently use a CSRF session token to manage the session.
 
-1) To check for a session, get user info and refresh the session cookie
+## Session Ping
+
+To check for a session, get user info and refresh the session cookie
 
 SoSOL API call: ping
 
