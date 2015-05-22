@@ -1,5 +1,3 @@
-Pointers to example code for managing the auth session between a client app and Perseids SoSOL
-
 We currently use a CSRF session token to manage the session.
 
 1) To check for a session, get user info and refresh the session cookie
