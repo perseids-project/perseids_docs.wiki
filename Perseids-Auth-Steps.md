@@ -45,3 +45,38 @@ Example code:
     });
 ````
 
+## Saving Data to Perseids
+
+Saving data requires a POST with the CSRF session cookie in the header
+
+Configure the cookie info:
+
+```
+var session = {
+    "sessionTokenName" : "csrftoken",
+    "sessionHeaderName" : "X-CSRF-Token",
+    "pingUrl" : "http://sosol.perseids.org/sosol/dmm_api/ping"
+
+}
+```
+
+Get the Cookie
+
+```
+getCookie(session.sessionTokenName);
+getCookie: function(name) {
+    var cookieValue = null;
+    if (document.cookie && document.cookie != '') {
+        var cookies = document.cookie.split(';');
+        for (var i = 0; i < cookies.length; i++) {
+            var cookie = $.trim(cookies[i]);
+            // Does this cookie string begin with the name we want?
+            if (cookie.substring(0, name.length + 1) == (name + '=')) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+    return cookieValue;
+}
+```
