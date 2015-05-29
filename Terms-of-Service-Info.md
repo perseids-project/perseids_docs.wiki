@@ -3,6 +3,7 @@
 Minimum amount of information collected:
 * a nickname for the site - this is the only data that is made publicly available
 * opaque user identifier provided by social or institutional identity provider (e.g. Google profile id, eduPersonTargetedId)
+* OpenID, OAuth and SAML2 protocols used to interoperate with Identity Providers for login. No passwords seen by or retained by Perseids
 
 Optional additional information: 
 * email address (used only for periodic system service status and update notifications - never shared publicly)
@@ -38,6 +39,12 @@ currently deletion of account requires an email to the admin
 * other boards may also impose this license 
 * you are free to download your data at any time
 * you are free to delete your data at any time (up until the point it is submitted to the perseids master board, or other board intended to result in publication)
+* data which is deleted from the platform may be preserved in backups for up to a year but there is no guarantee of recoverability once it is deleted
+* data is currently housed on Amazon cloud servers
+* Anonymous contributions are not currently allowed
+    * (Although we don't impose any requirements on whether user is actually a real person, this is up to the identity provider)
+
+
 
 
 
