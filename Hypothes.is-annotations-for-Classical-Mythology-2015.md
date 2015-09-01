@@ -1,0 +1,315 @@
+# The project
+
+You'll be annotating passages in **"A Dictionary of Greek and Roman Biography and Mythology"** by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
+
+The questions we're interested in answering are:
+
+* Who is this character?
+* Where is this character?
+* What is this character's relationship with other characters in the text.
+
+# Workflow
+
+Here's this project's basic workflow.
+
+1. Install hypothes.is
+2. Annotate character and place names in a **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry.
+	1. Highlight a character or place name to initiate an annotation.
+	2. Locate the stable id of a resource and add it to the annotation.
+	3. If the resource is a character name we add relationship keywords.
+	4. We add the keyword **joth** to identify the annotation was created for **"Journeys of the Hero"**.
+	5. Set annotation to **public**.
+3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
+
+# hypothes.is
+
+[hypothes.is](http://hypothes.is) is a browser extension 
+( aka a web-app that runs on any web-page ) used to annotate text.
+
+## Install hypothes.is 
+
+### Chrome
+
+1. Go to [http://hypothes.is](http://hypothes.is)
+2. Click **Install Chrome Extension**
+
+### Firefox
+
+1. Go to [http://hypothes.is](http://hypothes.is)
+2. From the application menu go to 
+
+		View > Toolbars > Bookmarks Toolbar
+
+3. Drag and drop the **Launch Hypothesis** button onto the Bookmarks Toolbar
+
+### Open hypothes.is
+
+If hypothes.is doesn't open automatically, open it manually.
+
+In Chrome click its icon.
+
+![hypothes.is Chrome launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/chrome_icon.png)
+
+In Firefox click **Launch Hypothesis** from your bookmarks toolbar.
+
+![hypothes.is Firefox launch](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/firefox_launch.png)
+
+You know hypothes.is is open if you see a comic text bubble 
+and a red eye icon on the right side of your browser window.
+
+### Create a hypothes.is account
+
+1. Click **Create an account** in hypothes.is.
+2. Fill out form.
+3. Check your email.
+4. Click the account validation link hypothes.is sent you.
+
+You have an activated account!
+
+### Use hypothes.is
+
+1. Highlight a name and click the pen icon hovering over the highlight.
+
+![hypothes.is highlight](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/highlight.png)
+
+2. A form will open on the right side of your browser window. 
+3. Fill out the form providing the relevant stable id and keywords.
+
+![hypothes.is annotation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotation.png)
+
+**We consider all data added to this form an annotation**.
+
+Be sure your keywords are properly separated.
+Hit the "Enter" key after every keyword.
+
+![hypothes.is keyword separation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/keyword_separate.png)
+
+You will have to make your hypothes.is annotations public in order for the data to be imported later on. 
+You have to be logged in to see the public icon.
+
+![hypothes.is annotation public ](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/make_public.png)
+
+# Smith's Dictionary entry URL
+
+Before annotating be sure you are using the minimal URL to the entry.
+A minimal URL looks like these...
+
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=penelope-bio-1
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=iphigeneia-bio-1
+	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=oedipus-bio-1
+
+Let me break the URL down for you.
+You're using Perseus...
+
+	http://www.perseus.tufts.edu/hopper/text?
+
+reading Smith's Dicitonary...
+
+	doc=Perseus:text:1999.04.0104
+
+and you're reading a particular entry...
+
+	:entry=oedipus-bio-1
+
+Other bits of information can end up in a Perseus URL.
+That extra information looks like a unique webpage to hypothes.is,
+so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
+If you don't use the minimal URL it will be very difficult for other hypothes.is users to find your annotations!
+
+# Revisiting your annotations
+
+To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). 
+Sign-in, click on your login name, and then the 'My Annotations' link. 
+
+Or you can get to this page directly by using the url https://hypothes.is/stream?q=user:youruserid (replacing 'youruserid' with your actual id...).  
+You should see your saved annotations. 
+Click on the link to Dictionary of Greek and Roman names in one of the and you will be back on the page you started annotating, with your annotations visible.
+
+# Stable ids
+
+Most of your annotations will include an id to some resource.
+A resource will most likely be a source text, an image, a gazetteer entry, etc.
+
+Resources on a web-page are not the web-page itself.
+That means **the id of the resource is not always the URL** where you found it.
+The same resource can be shown on different web-pages which all have different URLs.
+
+You want to be sure to use the resource's **stable id** instead of the URL.
+A stable id is the resource's permanent, unique id, which is independent of any web-page where it may be displayed.
+
+What this stable id looks like is up to the creator of the service that hosts the resource.  
+They all look a little different and are retrieved in different ways.
+
+[Here is a reference for locating the **stable ids** of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Stable-Identifiers)
+
+# Keywords
+Add a keyword to each annotation indicating its type.
+
+* relation
+* place
+* image
+* artifact
+* citation
+
+Here's a list of relationship keywords we'll be using.
+
+* AdoptedFamilyRelationship
+* Ancestor
+* Aunt
+* Brother
+* Child
+* ClaimedFamilyRelationship
+* Companion 
+* Cousin
+* Daughter
+* Descendent
+* Enemy 
+* Father
+* FosterFamilyRelationship
+* Grandchild
+* Granddaughter
+* Grandfather
+* Grandmother
+* Grandparent
+* Grandson
+* GreatGrandfather
+* GreatGrandmother
+* GreatGrandparent
+* Household
+* Husband 
+* InLawFamilyRelationship
+* IntimateRelationship
+* MaternalFamilyRelationship
+* Mother
+* Nephew
+* Niece
+* Parent
+* PaternalFamilyRelationship
+* Protege
+* Sibling
+* Sister
+* Slave
+* Son
+* StepFamilyRelationship
+* Uncle
+* Wife
+
+It's important to keep keywords regular across annotations.
+The keyword **Companion** should always be **Companion** and not **companion** or **COMPANION**
+
+This will make the data created by everyone consistent and therefore easier to analyze and visualize.
+
+Remember to add the keyword **joth** to each annotation we create to identify the annotation as one created for **"Journeys of the Hero"**.
+
+## One resource id per annotation
+
+We may have to link multiple resources to the same name.
+That means highlighting existing highlights with hypothes.is.
+It may feel strange, but it is perfectly ok.
+
+For example, a mythological character might have a **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry, and an image of that character in Perseus's artifact collection.
+**Every linked resource should have its own separate annotation.**
+It keeps the data we're generating more regular, which will be easier to analyze and visualize later.
+
+## Same name in multiple places
+
+**Each time a name appears it must be annotated.**
+
+After annotating a name the first time use your browser's text search feature ( open it with control+F or command+F ) to find other occurrences.
+
+**Annotate all other occurrences the same as the first.**
+
+Be careful with your first annotation.
+Don't accidentally multiply an error!
+
+## Annotating Places
+
+Use the [Pleiades Gazetteer](http://pleiades.stoa.org/) as the source for stable identifiers for place names, via the following steps:
+
+1. Open a new window or tab in your browser
+2. Navigate to [http://pleiades.stoa.org/](http://pleiades.stoa.org/) 
+3. Enter the name of the place (in English) in the Search box and click Search
+![](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/pleiades1.png)
+4. Browse the search results 
+5. If you have found the right place, copy the Canonical URI (which can be found near the top of the page)
+![](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/pleiades2.png)
+6. Return to the tab with the Smith's dictionary and Hypothes.is enabled
+7. Paste the Canonical URI of your place as the body of your annotation
+8. add the keywords 'place' and 'joth' the tags
+
+
+
+## Annotation Tips
+
+* When you first start annotating, use the **Table of Contents** and not the Search to navigate **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.  Perseus's search is not 100% reliable.  Using the **Table of Contents** will help find names that use alternate spellings, which you could never think to search for if you hadn't seen them first.
+
+* In **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** some characters share names.  Read each character entry for context clues to find the correct one.
+
+* Use the shortened **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
+
+* Use a text editor to gather the data before creating hypothes.is annotations.
+
+Here's a sample of what I'm talking about
+ 
+	# Abro'ta
+	abrota-bio-1
+	
+	Onchestus
+	onchestus-bio-1
+	relation Father joth
+	
+	Nisus
+	nisus-bio-1
+	relation Husband joth
+	
+	Megaris
+	http://pleiades.stoa.org/places/570470
+	place joth
+	
+	Nisus
+	nisus-bio-1
+	relation Husband joth
+	
+
+Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
+ 
+Think of it as your first draft.
+
+# Add hypothes.is annotation links to Google spreadsheet
+
+### Create a new Google spreadsheet from a template.
+
+1. [Open this template](https://docs.google.com/spreadsheet/ccc?key=0AsEF52NLjohvdGo4dDU3RnR6TmZzbTF1aFpWcFY3bmc&usp=sharing#gid=0).
+
+2. Copy it.
+
+		File > Make a copy...
+
+3. Give the spreadsheet a name.
+4. Click the **green spreadsheet icon** in the upper-left corner of any Google spreadsheet; it will open a list of all spreadsheets you can access.
+5. Open the newly created spreadsheet.
+
+### Publish the spreadsheet.
+1. Open the spreadsheet.
+2. From the menu select **File > Publish to the Web**
+3. Click **Start publishing**.
+
+![Publish](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/publish.png)
+
+### Add your hypothes.is annotation links to the spreadsheet
+Delete the sample row.
+
+![Delete row](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/delete_line.png)
+
+Put the stable id of the **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry in the **Hero** column.
+
+![Hero id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/id_on_every_line.png)
+
+Put the annotation's id, it's a URL, in the **HypothesisLink** column.
+Open the annotation in hypothes.is and get its id here.
+
+![hypothes.is annotation id](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/annotations_id.png)
+
+# Use Perseids to import spreadsheet data
+
+[Please follow this guide](https://sites.tufts.edu/perseids/instructions/uploading-googlespreadsheet-data-as-annotations/).
