@@ -17,7 +17,7 @@ Here's this project's basic workflow.
 	1. Highlight a character or place name to initiate an annotation.
 	2. Locate the stable id of a resource and add it to the annotation.
 	3. If the resource is a character name we add relationship keywords.
-	4. We add the keyword **joth** to identify the annotation was created for **"Journeys of the Hero"**.
+	4. We add the keyword **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 	5. Set annotation to **public**.
 3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
@@ -149,7 +149,7 @@ Add a keyword to each annotation indicating its type.
 * place
 * image
 * artifact
-* citation
+* attestation
 
 Here's a list of relationship keywords we'll be using.
 
@@ -199,7 +199,7 @@ The keyword **Companion** should always be **Companion** and not **companion** o
 
 This will make the data created by everyone consistent and therefore easier to analyze and visualize.
 
-Remember to add the keyword **joth** to each annotation we create to identify the annotation as one created for **"Journeys of the Hero"**.
+Remember to add the keyword **PSN** to each annotation we create to identify the annotation as one created for **"Perseids Social Network"**.
 
 ## One resource id per annotation
 
@@ -235,9 +235,20 @@ Use the [Pleiades Gazetteer](http://pleiades.stoa.org/) as the source for stable
 ![](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/pleiades2.png)
 6. Return to the tab with the Smith's dictionary and Hypothes.is enabled
 7. Paste the Canonical URI of your place as the body of your annotation
-8. add the keywords 'place' and 'joth' the tags
+8. add the keywords 'place' and 'PSN' in the tags
 
+## Annotating Attestations
 
+Objective: trace the characterization of a mythological figure in the ancient sources
+
+1. Go to www.perseus.tufts.edu
+2. In the top right search window, type the name of the mythological figure you are annotating
+3. Within the search results, find significant words and expressions that describe your figure
+>e.g. "rabiem" (enraged) describes Scylla in Vergil's Aeneid 1.200
+>Use this entry as model:http://perseids.org/sites/joth/#book/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1/read/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1:S.scylla_1
+4. Enter the Greek or Latin word that describes your figure with an English translation in the body of your annotation
+5. Copy the citation URI found in the right-hand column on the Perseus page and paste in the body of your annotation as well
+8. add the keywords 'attestation' and 'PSN' in the tags
 
 ## Annotation Tips
 
