@@ -20,40 +20,40 @@ The questions we're interested in answering are:
   2. Locate the stable id of the resource and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
 2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
   1. Highlight a person name to initiate an annotation.
   2. Locate the stable id of the resource and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
 3. Annotate the relationship of the person to the subject of the Smith's entry
   1. Highlight a person name to initiate an annotation.
   2. Add the relationship keyword as the body of the annotation
   3. add keywords:
     1. **relation** to identify this as a relation annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
   2. Locate the Stable CTS URN identifier for the bibliographic reference and add it to the annotation
   3. Locate the URI for the relationship annotation created in (3) and add it to the annotation
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 5. Annotate other characterizations of a person
   1. Highlight the text indicating the person name
   2. Locate the Stable CTS URN identifier for the characterization reference and add it to the annotation
   3. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 6. Annotate place names
   1. Highlight the text indicating the place name
   2. Locate the Stable identifier for the place name add it to the annotation
   3. Add keywords:
     1. **place** to identify this as a place annotation
-    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+    2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 7. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
