@@ -12,7 +12,9 @@ The questions we're interested in answering are:
 
 1. [Install hypothes.is](#install-hypothesis)
 2. Get familiar with [using hypothesis](#use-hypothesis)
-2. Select a subject **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+3. Review [annotation tips](#annotation-tips)
+3. Select a subject **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+
 
 !!!EXACT INSTRUCTIONS FOR SELECTING CHARACTER AND FINDING PAGE TBD!!!
 
@@ -20,34 +22,34 @@ The questions we're interested in answering are:
 
 1. Annotate Smith's Entry with the Stable Identifier for the Person who is the subject of the entry
   1. Click the annotation icon to initiate the annotation
-  2. Locate the (stable id of the person resource)[ and add it to the annotation
+  2. Locate the [stable id of the person resource](smiths-stable-ids) and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
 2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
   1. Highlight a person name to initiate an annotation.
-  2. Locate the stable id of the resource and add it to the annotation
+  2. Locate the [stable id of the person resource](smiths-stable-ids) and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
 3. Annotate the relationship of the person to the subject of the Smith's entry
   1. Highlight a person name to initiate an annotation.
-  2. Add the relationship keyword as the body of the annotation
+  2. Add the [relationship keyword](#relationship-keywords) as the body of the annotation
   3. add keywords:
     1. **relation** to identify this as a relation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
-  2. Locate the Stable CTS URN identifier for the bibliographic reference and add it to the annotation
+  2. Locate the [Stable CTS URN identifier for the bibliographic reference](finding-stable-ids-for-attestations) and add it to the annotation
   3. Locate the URI for the relationship annotation created in (3) and add it to the annotation (on a new line)
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 5. Annotate other characterizations of a person
   1. Highlight the text indicating the person name
-  2. Locate the Stable CTS URN identifier for the characterization reference and add it to the annotation
+  2. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) and add it to the annotation
   3. Add the Greek or Latin word or words characterizing your person to the annotation (on a new line)
   4. Add an English translation for the words characterizing your person to the annotation (on a new line)
   5. Add keywords:
@@ -55,7 +57,7 @@ The questions we're interested in answering are:
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 6. Annotate place names
   1. Highlight the text indicating the place name
-  2. Locate the Stable identifier for the place name add it to the annotation
+  2. Locate the [Stable identifier for the place name](#annotating-places) add it to the annotation
   3. Add keywords:
     1. **place** to identify this as a place annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
@@ -186,7 +188,7 @@ They all look a little different and are retrieved in different ways.
 
 [Here is a reference for locating the **stable ids** of different resources.](https://github.com/PerseusDL/perseids_docs/wiki/Stable-Identifiers)
 
-# Keywords
+# Annotation Type Tags
 Add a keyword to each annotation indicating its type.
 
 * relation
@@ -194,6 +196,8 @@ Add a keyword to each annotation indicating its type.
 * person
 * attestationOf
 * characterizationOf
+
+# Relationship Keywords
 
 Here's a list of relationship keywords we'll be using in the body of the annotations
 
