@@ -22,14 +22,14 @@ The questions we're interested in answering are:
 
 1. Annotate Smith's Entry with the Stable Identifier for the Person who is the subject of the entry
   1. Click the annotation icon to initiate the annotation
-  2. Locate the [stable id of the person resource](smiths-stable-ids) and add it to the annotation
+  2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
 2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
   1. Highlight a person name to initiate an annotation.
-  2. Locate the [stable id of the person resource](smiths-stable-ids) and add it to the annotation
+  2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
