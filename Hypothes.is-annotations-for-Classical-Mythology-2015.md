@@ -10,14 +10,17 @@ The questions we're interested in answering are:
 
 # Prerequisites
 
-1. Install hypothes.is
+1. [Install hypothes.is](#install-hypothesis)
+2. Get familiar with [using hypothesis](#use-hypothesis)
 2. Select a subject **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+
+!!!EXACT INSTRUCTIONS FOR SELECTING CHARACTER AND FINDING PAGE TBD!!!
 
 # Workflow
 
 1. Annotate Smith's Entry with the Stable Identifier for the Person who is the subject of the entry
   1. Click the annotation icon to initiate the annotation
-  2. Locate the stable id of the resource and add it to the annotation
+  2. Locate the (stable id of the person resource)[ and add it to the annotation
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
@@ -155,6 +158,8 @@ That extra information looks like a unique webpage to hypothes.is,
 so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
 If you don't use the minimal URL it will be very difficult for other hypothes.is users to find your annotations!
 
+# Smith's Stable IDs
+![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithuri.png)
 # Revisiting your annotations
 
 To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). 
