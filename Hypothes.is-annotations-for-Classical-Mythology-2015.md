@@ -38,14 +38,16 @@ The questions we're interested in answering are:
 4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
   2. Locate the Stable CTS URN identifier for the bibliographic reference and add it to the annotation
-  3. Locate the URI for the relationship annotation created in (3) and add it to the annotation
+  3. Locate the URI for the relationship annotation created in (3) and add it to the annotation (on a new line)
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 5. Annotate other characterizations of a person
   1. Highlight the text indicating the person name
   2. Locate the Stable CTS URN identifier for the characterization reference and add it to the annotation
-  3. Add keywords:
+  3. Add the Greek or Latin word or words characterizing your person to the annotation (on a new line)
+  4. Add an English translation for the words characterizing your person to the annotation (on a new line)
+  5. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 6. Annotate place names
@@ -272,7 +274,16 @@ Use the [Pleiades Gazetteer](http://pleiades.stoa.org/) as the source for stable
 7. Paste the Canonical URI of your place as the body of your annotation
 8. add the keywords 'place' and 'PSN' in the tags
 
-## Annotating Attestations
+## Finding Stable IDs for Attestations
+
+1. Go to www.perseus.tufts.edu
+2. In the top right search window, type the Bibliographic Citation (e.g. Liv. 35.34)
+  1. if no results found, try removing any range (e.g. if the citation is Liv 35.34-35.35, try just Liv 35.34) and try again   
+  2. if no results found, try to figure it out from the options available here http://www.perseus.tufts.edu/hopper/abbrevhelp)
+3. Copy the citation URI found in the right-hand column on the Perseus page and paste in the body of your annotation
+4. add the keywords 'attestationOf' and 'PSN' in the tags
+
+## Annotating Characterizations
 
 Objective: trace the characterization of a mythological figure in the ancient sources
 
@@ -283,7 +294,7 @@ Objective: trace the characterization of a mythological figure in the ancient so
 >Use this entry as model:http://perseids.org/sites/joth/#book/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1/read/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1:S.scylla_1
 4. Enter the Greek or Latin word that describes your figure with an English translation in the body of your annotation
 5. Copy the citation URI found in the right-hand column on the Perseus page and paste in the body of your annotation as well
-8. add the keywords 'attestation' and 'PSN' in the tags
+6. add the keywords 'characterizationOf' and 'PSN' in the tags
 
 ## Annotation Tips
 
@@ -299,22 +310,27 @@ Here's a sample of what I'm talking about
  
 	# Abro'ta
 	abrota-bio-1
+        person PSN
 	
 	Onchestus
 	onchestus-bio-1
-	relation Father joth
-	
-	Nisus
-	nisus-bio-1
-	relation Husband joth
+	person PSN
+
+	Onchestus
+        Father
+	relation PSN
 	
 	Megaris
 	http://pleiades.stoa.org/places/570470
-	place joth
+	place PSN
 	
 	Nisus
 	nisus-bio-1
-	relation Husband joth
+        person PSN
+
+	Nisus
+        Husband
+	relation PSN
 	
 
 Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
