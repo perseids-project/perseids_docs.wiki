@@ -58,6 +58,8 @@ The questions we're interested in answering are:
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 7. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
+![](http://www.gliffy.com/go/publish/image/8865223/L.png)
+
 # hypothes.is
 
 [hypothes.is](http://hypothes.is) is a browser extension 
