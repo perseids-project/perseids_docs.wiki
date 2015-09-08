@@ -160,7 +160,7 @@ That extra information looks like a unique webpage to hypothes.is,
 so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
 If you don't use the minimal URL it will be very difficult for other hypothes.is users to find your annotations!
 
-# Smith's Stable IDs
+# Smiths Stable IDs
 ![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithuri.png)
 # Revisiting your annotations
 
