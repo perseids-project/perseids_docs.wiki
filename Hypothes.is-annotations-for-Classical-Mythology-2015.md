@@ -8,18 +8,53 @@ The questions we're interested in answering are:
 * Where is this character?
 * What is this character's relationship with other characters in the text.
 
-# Workflow
-
-Here's this project's basic workflow.
+# Prerequisites
 
 1. Install hypothes.is
-2. Annotate character and place names in a **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** entry.
-	1. Highlight a character or place name to initiate an annotation.
-	2. Locate the stable id of a resource and add it to the annotation.
-	3. If the resource is a character name we add relationship keywords.
-	4. We add the keyword **PSN** to identify the annotation was created for **"Perseids Social Network"**.
-	5. Set annotation to **public**.
-3. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
+2. Select a subject **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+
+# Workflow
+
+1. Annotate Smith's Entry with the Stable Identifier for the Person who is the subject of the entry
+  1. Click the annotation icon to initiate the annotation
+  2. Locate the stable id of the resource and add it to the annotation
+  3. add keywords: 
+    1. **person** to identify this as a person annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+  4. Set annotation to **public**.
+2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
+  1. Highlight a person name to initiate an annotation.
+  2. Locate the stable id of the resource and add it to the annotation
+  3. add keywords: 
+    1. **person** to identify this as a person annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+  4. Set annotation to **public**.
+3. Annotate the relationship of the person to the subject of the Smith's entry
+  1. Highlight a person name to initiate an annotation.
+  2. Add the relationship keyword as the body of the annotation
+  3. add keywords:
+    1. **relation** to identify this as a relation annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
+  1. Highlight the text indicating the relationship (e.g. "was the son of")
+  2. Locate the Stable CTS URN identifier for the bibliographic reference and add it to the annotation
+  3. Locate the URI for the relationship annotation created in (3) and add it to the annotation
+  4. Add keywords:
+    1. **attestationOf** to identify this as an attestation annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+5. Annotate other characterizations of a person
+  1. Highlight the text indicating the person name
+  2. Locate the Stable CTS URN identifier for the characterization reference and add it to the annotation
+  3. Add keywords:
+    1. **characterizationOf** to identify this as an characterization annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+6. Annotate place names
+  1. Highlight the text indicating the place name
+  2. Locate the Stable identifier for the place name add it to the annotation
+  3. Add keywords:
+    1. **place** to identify this as a place annotation
+    2. **PSN**to identify the annotation was created for **"Perseids Social Network"**.
+7. Load the hypothes.is annotation ids into a Google spreadsheet to be imported into Perseids.
 
 # hypothes.is
 
@@ -147,11 +182,11 @@ Add a keyword to each annotation indicating its type.
 
 * relation
 * place
-* image
-* artifact
-* attestation
+* person
+* attestationOf
+* characterizationOf
 
-Here's a list of relationship keywords we'll be using.
+Here's a list of relationship keywords we'll be using in the body of the annotations
 
 * AdoptedFamilyRelationship
 * Ancestor
