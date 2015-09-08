@@ -42,7 +42,7 @@ The questions we're interested in answering are:
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
 4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
-  2. Locate the [Stable CTS URN identifier for the bibliographic reference](finding-stable-ids-for-attestations) and add it to the annotation
+  2. Locate the [Stable CTS URN identifier for the bibliographic reference](#finding-stable-ids-for-attestations) and add it to the annotation
   3. Locate the URI for the relationship annotation created in (3) and add it to the annotation (on a new line)
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
