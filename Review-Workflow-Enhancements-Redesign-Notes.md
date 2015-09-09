@@ -14,5 +14,24 @@ Relevant Publication Controller Methods
 - withdraw
 - submit
 
- 
+Rails Review Engine
+
+Current Models:
+- Board
+- Decree
+- Vote
+- Community
+- Communities Member
+- Communities Admin
+- Boards User
+
+New/Changed Models:
+- own Event model?
+- 
+
+New Mailers:
+- 
+
+Changed Jobs:
+- TallyVotesJob
 
