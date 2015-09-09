@@ -26,8 +26,8 @@ Current Models:
 - Boards User
 
 New/Changed Models:
-- own Event model?
-- 
+* own Event model?
+ 
 
 New Mailers:
 - 
