@@ -35,3 +35,8 @@ New Mailers:
 Changed Jobs:
 - TallyVotesJob
 
+
+Engine Design Considerations
+(Helpful Guide)(http://www.toptal.com/ruby-on-rails/rails-engines-in-the-wild-real-world-examples-of-rails-engines-in-action)
+ - config publication class in engine or config engine methods in publication?
+    - do we envision multiple types of publication classes eventually?
