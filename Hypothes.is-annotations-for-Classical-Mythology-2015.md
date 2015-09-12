@@ -13,7 +13,7 @@ The questions we're interested in answering are:
 1. [Install hypothes.is](#install-hypothesis)
 2. Get familiar with [using hypothesis](#use-hypothesis)
 3. Review [annotation tips](#annotation-tips)
-3. Select a subject **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+3. You will be assigned an entry in **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
 
 
 !!!EXACT INSTRUCTIONS FOR SELECTING CHARACTER AND FINDING PAGE TBD!!!
@@ -22,11 +22,12 @@ The questions we're interested in answering are:
 
 1. Annotate Smith's Entry with the Stable Identifier for the Person who is the subject of the entry
   1. Click the annotation icon to initiate the annotation
-  2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation
+  2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation body
   3. add keywords: 
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
+  5. Save
 2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
   1. Highlight a person name to initiate an annotation.
   2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation
@@ -34,27 +35,34 @@ The questions we're interested in answering are:
     1. **person** to identify this as a person annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
+  5. Save
 3. Annotate the relationship of the person to the subject of the Smith's entry
   1. Highlight a person name to initiate an annotation.
   2. Add the [relationship keyword](#relationship-keywords) as the body of the annotation
   3. add keywords:
     1. **relation** to identify this as a relation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
+    3. Save
 4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
-  2. Locate the [Stable CTS URN identifier for the bibliographic reference](#finding-stable-ids-for-attestations) and add it to the annotation
+  2. Locate the [Stable CTS URN identifier for the bibliographic reference](#finding-stable-ids-for-attestations) and add it to the annotation. In most cases, you can simply click on the linked reference to Perseus, open it in a new tab, and find the Citation URI in the righ-hand column of the Perseus display
   3. Locate the URI for the relationship annotation created in (3) and add it to the annotation (on a new line)
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
+  5. Save
 5. Annotate other characterizations of a person
   1. Highlight the text indicating the person name
   2. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) and add it to the annotation
-  3. Add the Greek or Latin word or words characterizing your person to the annotation (on a new line)
-  4. Add an English translation for the words characterizing your person to the annotation (on a new line)
+  3. On Perseus, use the top right hand corner search box to search for your mythological figure's name.
+Beware of homonyms! Many figures share the same name in ancient mythology.
+Example: A search for Glaucus (in a case where you mean to search for the son of Sisyphus) returns entries on Glaucus of Carystus and Glaucus' exchange with Diomedes in the Iliad. Also returns a passage of Strabo, 9.2.18 describing how Glaucus of Potniae (the son of Sisyphus) was torn up by his own mares. Since this passage describes the figure you are looking for, select the Greek word that corresponds to "torn up" (διασπασθέντα) as a characterization.
+  3. Add the Greek or Latin word or words characterizing your person to the annotation body (on a new line)
+  4. Add an English translation for the words characterizing your person to the annotation body (on a new line)
   5. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
+  6. Save 
 6. Annotate place names
   1. Highlight the text indicating the place name
   2. Locate the [Stable identifier for the place name](#annotating-places) add it to the annotation
