@@ -53,12 +53,12 @@ The questions we're interested in answering are:
   5. Save
 5. Annotate other characterizations of a person
   1. Highlight the text indicating the person name
-  2. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) and add it to the annotation
-  3. On Perseus, use the top right hand corner search box to search for your mythological figure's name.
+  2. On Perseus, use the top right hand corner search box to search for your mythological figure's name.
 Beware of homonyms! Many figures share the same name in ancient mythology.
 Example: A search for Glaucus (in a case where you mean to search for the son of Sisyphus) returns entries on Glaucus of Carystus and Glaucus' exchange with Diomedes in the Iliad. Also returns a passage of Strabo, 9.2.18 describing how Glaucus of Potniae (the son of Sisyphus) was torn up by his own mares. Since this passage describes the figure you are looking for, select the Greek word that corresponds to "torn up" (διασπασθέντα) as a characterization.
-  3. Add the Greek or Latin word or words characterizing your person to the annotation body (on a new line)
-  4. Add an English translation for the words characterizing your person to the annotation body (on a new line)
+  3. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) and add it to the annotation
+  4. On a new line, first specify the language of the original text. Use "grc" for greek or "lat" for Latin, add a ":" and then the Greek or Latin word or words characterizing your person to the annotation body 
+  5. On a new line, add an English translation, first specifying "eng" for English, a ":" and then the English translation for the words characterizing your person to the annotation body.
   5. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
@@ -351,6 +351,9 @@ Here's a sample of what I'm talking about
         Husband
 	relation PSN
 	
+        grc:διασπασθέντα 
+        eng:torn apart
+
 
 Seeing all of the data you will be adding as annotations in this format will make spotting errors easier.
  
