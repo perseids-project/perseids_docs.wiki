@@ -41,3 +41,25 @@ Engine Design Considerations
  - config publication class in engine or config engine methods in publication?
     - do we envision multiple types of publication classes eventually?
  - API?
+
+
+== Proposed Design
+
+We will break the Boards and Communities functionality up into 2 new engines:
+
+CommunitiesEngine
+BoardsEngine
+
+The CommunitiesEngine will have three main Community model types, all of which implement a base Community interface.
+
+### MasterCommunity
+A master community is a final community. When a publication makes its way through all boards in this community, the publication must go back to the master repository and be recorded as committed by the original editor.
+
+### EndUserCommunity
+
+An end user community is one whose publications return to an editing state after completion of the board, under the ownership of a specified end user.
+
+### PassthroughCommunity
+
+A pass through community can be configured to pass its publications on to another workflow point upon completion of the community boards.  The passthrough may be to another community, or an external API endpoint.   
+
