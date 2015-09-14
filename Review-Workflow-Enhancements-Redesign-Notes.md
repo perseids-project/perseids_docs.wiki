@@ -43,14 +43,29 @@ Engine Design Considerations
  - API?
 
 
-== Proposed Design
+# Proposed Design
 
 We will break the Boards and Communities functionality up into 2 new engines:
 
-CommunitiesEngine
-BoardsEngine
+* CommunitiesEngine
+* BoardsEngine
+
+## CommunitiesEngine
 
 The CommunitiesEngine will have three main Community model types, all of which implement a base Community interface.
+
+### Community Interface
+
+Any community may be configured with the following attributes:
+
+boolean isOpen (open means any one can submit to it, closed means the member list must be configured)
+String publicationTerms text for publication terms. if defined, users must agree to these terms when submitting a publication.
+
+
+
+
+
+
 
 ### MasterCommunity
 A master community is a final community. When a publication makes its way through all boards in this community, the publication must go back to the master repository and be recorded as committed by the original editor.
