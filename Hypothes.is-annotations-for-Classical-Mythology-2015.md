@@ -36,9 +36,10 @@ The questions we're interested in answering are:
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
   5. Save
-3. Annotate the relationship of the person to the subject of the Smith's entry
+3. Annotate the relationship the main subject of the Smith's entry to a person mentioned in the text
   1. Highlight a person name to initiate an annotation.
   2. Add the [relationship keyword](#relationship-keywords) as the body of the annotation
+    1. NOTE that you are describing the relationship of the main subject to the highlighted person so be sure to use the term that describes the relationship in that order. For example if the text describes someone as "the grandfather of" the subject of the Smith entry, you would enter the relation as "granddaughter" or "grandson"
   3. add keywords:
     1. **relation** to identify this as a relation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
