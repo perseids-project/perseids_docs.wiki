@@ -56,7 +56,7 @@ The questions we're interested in answering are:
   1. Highlight the text indicating the person name
   2. On Perseus, use the top right hand corner search box to search for your mythological figure's name.
 Beware of homonyms! Many figures share the same name in ancient mythology.
-Example: A search for Glaucus (in a case where you mean to search for the son of Sisyphus) returns entries on Glaucus of Carystus and Glaucus' exchange with Diomedes in the Iliad. Also returns a passage of Strabo, 9.2.18 describing how Glaucus of Potniae (the son of Sisyphus) was torn up by his own mares. Since this passage describes the figure you are looking for, select the Greek word that corresponds to "torn up" (διασπασθέντα) as a characterization.
+Example: A search for Glaucus (in a case where you mean to search for the son of Sisyphus) returns entries on Glaucus of Carystus and Glaucus' exchange with Diomedes in the Iliad. Also returns a passage of Strabo, 9.2.24 describing how Glaucus of Potniae (the son of Sisyphus) was torn up by his own mares. Since this passage describes the figure you are looking for, select the Greek word that corresponds to "torn up" (διασπασθέντα) as a characterization.
   3. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) (in this example the CTS URN for the Strabo text) and add it to the annotation
   4. Copy the Citation URI from the Perseus page on which you found the text.
 E.g.
@@ -81,14 +81,15 @@ http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9
 E.g. http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9.2.23@διασπασθέντα
   4. On a new line, first specify the language of the original text. Use "grc" for greek or "lat" for Latin, add a ":" and then the Greek or Latin word or words characterizing your person to the annotation body 
   5. On a new line, add an English translation, first specifying "eng" for English, a ":" and then the English translation for the words characterizing your person to the annotation body.
-example: grc: καλός  
-
-         eng: beautiful
+example: grc: διασπασθέντα
+         eng: torn to pieces
 
 5. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   6. Save 
+
+You can see an example of a characterization annotation here: <https://hypothes.is/a/ZlgJcHFSSVCGuzvgefDYmg>
 6. Annotate place names
   1. Highlight the text indicating the place name
   2. Locate the [Stable identifier for the place name](#annotating-places) add it to the annotation
