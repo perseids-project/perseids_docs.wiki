@@ -90,6 +90,7 @@ example: grc: διασπασθέντα
   6. Save 
 
 You can see an example of a characterization annotation here: <https://hypothes.is/a/ZlgJcHFSSVCGuzvgefDYmg>
+
 6. Annotate place names
   1. Highlight the text indicating the place name
   2. Locate the [Stable identifier for the place name](#annotating-places) add it to the annotation
