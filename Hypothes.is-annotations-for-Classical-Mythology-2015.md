@@ -85,7 +85,7 @@ E.g. http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-g
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   5. Save 
 
-You can see an example of a characterization annotation here: <https://hypothes.is/a/ZlgJcHFSSVCGuzvgefDYmg>
+You can see an example of a characterization annotation here: <https://hypothes.is/a/jOJThDyQQsau1nUccGvlOQ>
 
 6. Annotate place names
   1. Highlight the text indicating the place name
