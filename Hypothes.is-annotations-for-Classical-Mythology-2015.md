@@ -40,6 +40,7 @@ The questions we're interested in answering are:
   1. Highlight a person name to initiate an annotation.
   2. Add the [relationship keyword](#relationship-keywords) as the body of the annotation
     1. NOTE that you are describing the relationship of the main subject to the highlighted person so be sure to use the term that describes the relationship in that order. For example if the text describes someone as "the grandfather of" the subject of the Smith entry, you would enter the relation as "granddaughter" or "grandson"
+example: If you are annotating the Smith entry on Athena, the relationship annotation with Zeus would have the keyword "daugther"
   3. add keywords:
     1. **relation** to identify this as a relation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
