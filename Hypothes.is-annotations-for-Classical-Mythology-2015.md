@@ -79,15 +79,11 @@ http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9
 6) find the Greek (or Latin) text you want to reference, appending it to the URI separating with an @
 
 E.g. http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9.2.23@διασπασθέντα
-  4. On a new line, first specify the language of the original text. Use "grc" for greek or "lat" for Latin, add a ":" and then the Greek or Latin word or words characterizing your person to the annotation body 
-  5. On a new line, add an English translation, first specifying "eng" for English, a ":" and then the English translation for the words characterizing your person to the annotation body.
-example: grc: διασπασθέντα
-         eng: torn to pieces
 
-5. Add keywords:
+4. Add keywords:
     1. **characterizationOf** to identify this as an characterization annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
-  6. Save 
+  5. Save 
 
 You can see an example of a characterization annotation here: <https://hypothes.is/a/ZlgJcHFSSVCGuzvgefDYmg>
 
