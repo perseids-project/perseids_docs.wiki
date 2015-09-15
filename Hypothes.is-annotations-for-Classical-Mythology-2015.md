@@ -58,6 +58,27 @@ The questions we're interested in answering are:
 Beware of homonyms! Many figures share the same name in ancient mythology.
 Example: A search for Glaucus (in a case where you mean to search for the son of Sisyphus) returns entries on Glaucus of Carystus and Glaucus' exchange with Diomedes in the Iliad. Also returns a passage of Strabo, 9.2.18 describing how Glaucus of Potniae (the son of Sisyphus) was torn up by his own mares. Since this passage describes the figure you are looking for, select the Greek word that corresponds to "torn up" (διασπασθέντα) as a characterization.
   3. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) (in this example the CTS URN for the Strabo text) and add it to the annotation
+  4. Copy the Citation URI from the Perseus page on which you found the text.
+E.g.
+http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-eng1:9.2.23
+
+   5. Append the actual text you want to reference, separating with an @
+
+E.g.
+http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-eng1:9.2.23@torn to pieces
+
+   6. copy this full URI into the body of the annotation
+
+4) put the the source text in focus
+
+5) Copy the Citation URI of the source text
+
+E.g
+http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9.2.23
+
+6) find the Greek (or Latin) text you want to reference, appending it to the URI separating with an @
+
+E.g. http://data.perseus.org/citations/urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:9.2.23@διασπασθέντα
   4. On a new line, first specify the language of the original text. Use "grc" for greek or "lat" for Latin, add a ":" and then the Greek or Latin word or words characterizing your person to the annotation body 
   5. On a new line, add an English translation, first specifying "eng" for English, a ":" and then the English translation for the words characterizing your person to the annotation body.
 example: grc: καλός  
