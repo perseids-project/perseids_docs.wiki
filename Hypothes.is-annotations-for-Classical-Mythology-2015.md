@@ -60,7 +60,8 @@ Example: A search for Glaucus (in a case where you mean to search for the son of
   3. [Locate the Stable CTS URN identifier for the characterization reference](#annotating-characterizations) (in this example the CTS URN for the Strabo text) and add it to the annotation
   4. On a new line, first specify the language of the original text. Use "grc" for greek or "lat" for Latin, add a ":" and then the Greek or Latin word or words characterizing your person to the annotation body 
   5. On a new line, add an English translation, first specifying "eng" for English, a ":" and then the English translation for the words characterizing your person to the annotation body.
-example: grc: καλός
+example: grc: καλός  
+
          eng: beautiful
 
 5. Add keywords:
