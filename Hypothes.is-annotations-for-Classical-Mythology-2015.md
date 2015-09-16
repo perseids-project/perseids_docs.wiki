@@ -1,6 +1,6 @@
 # The project
 
-You'll be annotating passages in **"A Dictionary of Greek and Roman Biography and Mythology"** by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
+You'll be annotating passages in **"A Dictionary of Greek and Roman Biography and Mythology"** by William Smith aka **.  Please use this [special set of links](http://perseids.org/sites/smiths) for access to the passages for annotation.
 
 The questions we're interested in answering are:
 
@@ -13,10 +13,9 @@ The questions we're interested in answering are:
 1. [Install hypothes.is](#install-hypothesis)
 2. Get familiar with [using hypothesis](#use-hypothesis)
 3. Review [annotation tips](#annotation-tips)
-3. You will be assigned an entry in **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** Entry
+3. You will be assigned an entry in **[Smith's Dictionary]
 
-
-!!!EXACT INSTRUCTIONS FOR SELECTING CHARACTER AND FINDING PAGE TBD!!!
+Please use this [special set of links](http://perseids.org/sites/smiths) for access to the passages for annotation.
 
 # Workflow
 
