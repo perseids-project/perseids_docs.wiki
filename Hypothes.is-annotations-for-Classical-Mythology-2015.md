@@ -172,8 +172,11 @@ For the the main subject of an annotation, you can find the Stable ID just under
 If looking up identifiers for other characters/persons in the regular Perseus  **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**,  you can find them here:
 
 ![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithuri.png)
-# Revisiting your annotations
+
 * Use the shortened id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
+
+
+# Revisiting your annotations
 
 To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). 
 Sign-in, click on your login name, and then the 'My Annotations' link. 
