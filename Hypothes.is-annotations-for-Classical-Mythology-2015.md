@@ -163,34 +163,14 @@ You have to be logged in to see the public icon.
 
 ![hypothes.is annotation public ](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/make_public.png)
 
-# Smith's Dictionary entry URL
-
-Before annotating be sure you are using the minimal URL to the entry.
-A minimal URL looks like these...
-
-	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=penelope-bio-1
-	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=iphigeneia-bio-1
-	http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:entry=oedipus-bio-1
-
-Let me break the URL down for you.
-You're using Perseus...
-
-	http://www.perseus.tufts.edu/hopper/text?
-
-reading Smith's Dicitonary...
-
-	doc=Perseus:text:1999.04.0104
-
-and you're reading a particular entry...
-
-	:entry=oedipus-bio-1
-
-Other bits of information can end up in a Perseus URL.
-That extra information looks like a unique webpage to hypothes.is,
-so remember **before annotating a page with hypothes.is make sure you are using the entry's minimal URL!**
-If you don't use the minimal URL it will be very difficult for other hypothes.is users to find your annotations!
-
 # Smiths Stable IDs
+
+For the the main subject of an annotation, you can find the Stable ID just under the entry on the page you are annotating:
+
+![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithsperseids.png)
+
+If looking up identifiers for other characters/persons in the live Perseus Smith's dictionary, you can find them here:
+
 ![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithuri.png)
 # Revisiting your annotations
 
