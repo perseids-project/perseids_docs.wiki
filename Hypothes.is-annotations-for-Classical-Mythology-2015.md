@@ -13,9 +13,7 @@ The questions we're interested in answering are:
 1. [Install hypothes.is](#install-hypothesis)
 2. Get familiar with [using hypothesis](#use-hypothesis)
 3. Review [annotation tips](#annotation-tips)
-3. You will be assigned an entry in **[Smith's Dictionary]
-
-Please use this [special set of links](http://perseids.org/sites/smiths) for access to the passages for annotation.
+3. You will be assigned an entry in **Smith's Dictionary**  Please use this [special set of links](http://perseids.org/sites/smiths) for access to the passages for annotation.
 
 # Workflow
 
