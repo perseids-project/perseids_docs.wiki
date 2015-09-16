@@ -169,10 +169,11 @@ For the the main subject of an annotation, you can find the Stable ID just under
 
 ![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithsperseids.png)
 
-If looking up identifiers for other characters/persons in the live Perseus Smith's dictionary, you can find them here:
+If looking up identifiers for other characters/persons in the regular Perseus  **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**,  you can find them here:
 
 ![](https://raw.githubusercontent.com/perseids-project/perseids_docs/master/joth/screenshots/smithuri.png)
 # Revisiting your annotations
+* Use the shortened id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
 
 To navigate back to the page from your annotations, click the little Hypothes.is comment widget to open the Hypothes.is panel (if using Firefox, click your Launch Hypothes.is toolbar link first). 
 Sign-in, click on your login name, and then the 'My Annotations' link. 
@@ -318,12 +319,6 @@ Objective: trace the characterization of a mythological figure in the ancient so
 6. add the keywords 'characterizationOf' and 'PSN' in the tags
 
 ## Annotation Tips
-
-* When you first start annotating, use the **Table of Contents** and not the Search to navigate **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.  Perseus's search is not 100% reliable.  Using the **Table of Contents** will help find names that use alternate spellings, which you could never think to search for if you hadn't seen them first.
-
-* In **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** some characters share names.  Read each character entry for context clues to find the correct one.
-
-* Use the shortened **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)** id. **plutarchus-bio-1** is preferred over **P.33.plutarchus-bio-1**
 
 * Use a text editor to gather the data before creating hypothes.is annotations.
 
