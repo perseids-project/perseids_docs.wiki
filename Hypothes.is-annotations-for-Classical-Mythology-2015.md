@@ -156,12 +156,10 @@ You have an activated account!
 Be sure your keywords are properly separated.
 Hit the "Enter" key after every keyword.
 
-![hypothes.is keyword separation](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/keyword_separate.png)
 
 You will have to make your hypothes.is annotations public in order for the data to be imported later on. 
 You have to be logged in to see the public icon.
 
-![hypothes.is annotation public ](https://raw.githubusercontent.com/PerseusDL/perseids_docs/master/joth/screenshots/make_public.png)
 
 # Smiths Stable IDs
 
