@@ -6,4 +6,4 @@ See also:
 
 [Platform Landing Page](http://perseids.org)
 
-[Project Issues List](https://github.com/perseids-project/perseids-docs/issues)
+[Project Issues List](https://github.com/perseids-project/perseids_docs/issues)
