@@ -32,11 +32,6 @@ September 2013 - Aug 2015
 ## User Feedback
 [Perseids User Feedback](Perseids-User-Feedback)
 
-## Workplans 
-[Workplan Winter 2014](WorkplanWinter2014)
-
-[Workplan Spring 2014](WorkplanSpring2014)
-
 ## Technical Deliverable Overview
 ### SoSOL Enhancements
 *Deliverable* |*Status*
