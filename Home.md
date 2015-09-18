@@ -1,4 +1,4 @@
-This wiki contains WIP Developer Documentation for the Perseids Project.
+This wiki contains WIP Developer Notes for the Perseids Project.
 
 See also:
 
