@@ -17,7 +17,7 @@ The questions we're interested in answering are:
 
 # Workflow
 
-2. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
+1. Annotate a person mentioned in the Smith's entry with the Stable Identifier for that person
   1. Highlight a person name to initiate an annotation.
   2. Locate the [stable id of the person resource](#smiths-stable-ids) and add it to the annotation
   3. add keywords: 
@@ -25,7 +25,7 @@ The questions we're interested in answering are:
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
   4. Set annotation to **public**.
   5. Save
-3. Annotate the relationship the main subject of the Smith's entry to a person mentioned in the text
+2. Annotate the relationship the main subject of the Smith's entry to a person mentioned in the text
   1. Highlight a person name to initiate an annotation.
   2. Add the [relationship keyword](#relationship-keywords) as the body of the annotation
     1. NOTE that you are describing the relationship of the main subject to the highlighted person so be sure to use the term that describes the relationship in that order. For example if the text describes someone as "the grandfather of" the subject of the Smith entry, you would enter the relation as "granddaughter" or "grandson"
@@ -34,10 +34,10 @@ example: If you are annotating the Smith entry on Athena, the relationship annot
     1. **relation** to identify this as a relation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
     3. Save
-4. Annotate the bibliographic reference as an attestation of the relationship annotated in (3)
+3. Annotate the bibliographic reference as an attestation of the relationship annotated in (2)
   1. Highlight the text indicating the relationship (e.g. "was the son of")
   2. Locate the [Stable CTS URN identifier for the bibliographic reference](#finding-stable-ids-for-attestations) and add it to the annotation. In most cases, you can simply click on the linked reference to Perseus, open it in a new tab, and find the Citation URI in the righ-hand column of the Perseus display
-  3. Locate the URI for the relationship annotation created in (3) and add it to the annotation (on a new line)
+  3. Locate the URI for the relationship annotation created in (2) and add it to the annotation (on a new line)
   4. Add keywords:
     1. **attestationOf** to identify this as an attestation annotation
     2. **PSN** to identify the annotation was created for **"Perseids Social Network"**.
