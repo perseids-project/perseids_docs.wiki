@@ -1,5 +1,9 @@
 This wiki contains WIP Developer Notes for the Perseids Project.
 
+Useful SOPs:
+
+* [Devops Review](https://github.com/perseids-project/perseids_docs/wiki/Devops-Review-procedure)
+
 See also:
 
 [Project Wordpress Site](http://sites.tufts.edu/perseids)
