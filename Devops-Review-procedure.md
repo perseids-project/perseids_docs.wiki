@@ -19,7 +19,7 @@
 
 1. Review codebase lint status with `rake lint` command.
 
-1. Review [recent commits](https://github.com/PerseusDL/perseids-puppet/commits/master) and [branches](https://github.com/PerseusDL/perseids-puppet/network).
+1. Review [recent commits](https://github.com/PerseusDL/perseids-puppet/commits/master) and [network](https://github.com/PerseusDL/perseids-puppet/network).
 
 ## Current work
 
