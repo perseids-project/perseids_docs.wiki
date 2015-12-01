@@ -430,7 +430,7 @@ Open the annotation in hypothes.is and get its id here.
   "@id": "Potniae Glaucus", **create a short ID for your annotation. It must be unique for each annotation**
   "annotatedBy": {
     "@type": "foaf:Person",
-    "@id": "http://sosol.perseids.org/sosol/users/Marie-Claire%20Beaulieu" [#How-to-find-your-identifying-URL-on-Perseids]. 
+    "@id": "http://sosol.perseids.org/sosol/users/Marie-Claire%20Beaulieu" [How to find your identifying URL on Perseids](#how-to-find-your-identifying-rtl-on-perseids). 
   },
   "@type": "oa:Annotation",
   "dcterms:title": "Identifies Potniai as the town in which Glaucus gets devoured by his mares",
