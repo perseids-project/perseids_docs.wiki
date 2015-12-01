@@ -387,3 +387,74 @@ Open the annotation in hypothes.is and get its id here.
 # Use Perseids to import spreadsheet data
 
 [Please follow this guide](https://sites.tufts.edu/perseids/instructions/uploading-googlespreadsheet-data-as-annotations/).
+
+#**Place Annotations: Typing an Open Annotation in JSON-LD**
+
+**1. Copy the following in a text document:**
+{
+  "@context": "http://www.w3.org/ns/oa-context-20130208.json",
+  "@id": "Thebes Glaucus", 
+  "annotatedBy": {
+    "@type": "foaf:Person",
+    "@id": "http://sosol.perseids.org/sosol/users/Marie-Claire%20Beaulieu" 
+  },
+  "@type": "oa:Annotation",
+  "dcterms:title": "Identifies Potniai as the town in which Glaucus gets devoured by his mares",
+  "annotatedAt": "2015-12-01",
+  "motivatedBy": "oa:identifying",
+  
+  },
+  "hasTarget": {
+    "@id": "Potniae-Glaucus#target-1",
+    "@type": "oa:SpecificResource",
+    "hasSelector": {
+      "@id": "Potniae-Glaucus#target-1-sel-1",
+      "@type": "oa:TextQuoteSelector",
+      "exact": "Potniae",
+      "prefix": "he lived at", 
+      "suffix": ", despised the power of Aphrodite"
+    },
+    "hasSource": {
+      "@id": "urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1:G.glaucus_1" 
+    }
+  },
+  "hasBody": [
+    {
+      "@id": "http://pleiades.stoa.org/places/541070#this"
+  ]
+
+**2. Customize with the appropriate information for the annotation you are creating**
+
+{
+  "@context": "http://www.w3.org/ns/oa-context-20130208.json",
+  "@id": "Potniae Glaucus", **create a short ID for your annotation. It must be unique for each annotation**
+  "annotatedBy": {
+    "@type": "foaf:Person",
+    "@id": "http://sosol.perseids.org/sosol/users/Marie-Claire%20Beaulieu" [#How-to-find-your-identifying-URL-on-Perseids]. 
+  },
+  "@type": "oa:Annotation",
+  "dcterms:title": "Identifies Potniai as the town in which Glaucus gets devoured by his mares",
+  "annotatedAt": "2015-12-01",
+  "motivatedBy": "oa:identifying",
+  
+  },
+  "hasTarget": {
+    "@id": "Potniae-Glaucus#target-1",
+    "@type": "oa:SpecificResource",
+    "hasSelector": {
+      "@id": "Potniae-Glaucus#target-1-sel-1",
+      "@type": "oa:TextQuoteSelector",
+      "exact": "Potniae",
+      "prefix": "he lived at", 
+      "suffix": ", despised the power of Aphrodite"
+    },
+    "hasSource": {
+      "@id": "urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1:G.glaucus_1" 
+    }
+  },
+  "hasBody": [
+    {
+      "@id": "http://pleiades.stoa.org/places/541070#this"
+  ]
+
+How to find your identifying URL on Perseids
