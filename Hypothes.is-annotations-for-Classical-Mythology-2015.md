@@ -391,6 +391,7 @@ Open the annotation in hypothes.is and get its id here.
 #**Place Annotations: Typing an Open Annotation in JSON-LD**
 
 **1. Copy the following in a text document:**
+#
 {
   "@context": "http://www.w3.org/ns/oa-context-20130208.json",  
   "@id": "Thebes Glaucus",   
