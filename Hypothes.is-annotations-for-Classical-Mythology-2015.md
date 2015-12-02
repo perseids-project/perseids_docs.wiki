@@ -389,4 +389,4 @@ Open the annotation in hypothes.is and get its id here.
 [Please follow this guide](https://sites.tufts.edu/perseids/instructions/uploading-googlespreadsheet-data-as-annotations/).
 
 #Place Annotations Using JSON-LD*
-Please follow these instructions: (https://Marie-ClaireBeaulieu.github.io/placesJSON.html)
+[Please follow these instructions] (https://Marie-ClaireBeaulieu.github.io/placesJSON.html/)
