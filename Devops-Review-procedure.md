@@ -7,7 +7,7 @@
 
 1. Review Icinga [Key Services Availability Report](http://monitor.perseids.org/icinga/cgi-bin/avail.cgi?show_log_entries=&servicegroup=key&timeperiod=last31days&smon=3&sday=1&syear=2015&shour=0&smin=0&ssec=0&emon=3&eday=5&eyear=2015&ehour=24&emin=0&esec=0&rpttimeperiod=&assumeinitialstates=yes&assumestateretention=yes&assumestatesduringnotrunning=yes&includesoftstates=no&initialassumedhoststate=3&initialassumedservicestate=6&backtrack=4&content_type=html) for the past month. What was the overall average availability? Did any services fall below 99% availability? Can we take any action to make these services more reliable? 
 
-1. Review recent critical alerts: [Icinga Alert History](http://monitor.perseids.org/icinga/cgi-bin/summary.cgi?report=1&displaytype=1&timeperiod=last31days&smon=3&sday=1&syear=2015&shour=0&smin=0&ssec=0&emon=3&eday=5&eyear=2015&ehour=24&emin=0&esec=0&hostgroup=all&servicegroup=all&host=all&alerttypes=3&statetypes=3&hoststates=7&servicestates=120&limit=0)
+1. Review recent critical alerts: [Icinga Alert History](http://monitor.perseids.org/icinga/cgi-bin/summary.cgi?report=1&displaytype=1&timeperiod=last31days&smon=3&sday=1&syear=2015&shour=0&smin=0&ssec=0&emon=3&eday=5&eyear=2015&ehour=24&emin=0&esec=0&hostgroup=all&servicegroup=all&host=all&alerttypes=3&statetypes=3&hoststates=7&servicestates=32&limit=0)
 
 1. Have any outages occurred? What lessons can we learn from them? Can we take any action to prevent similar outages in the future?  Have any outages occurred which were not detected by monitoring?
 
