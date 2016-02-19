@@ -1,5 +1,7 @@
 # The project
 
+<hr/>
+
 You'll be annotating passages in **"A Dictionary of Greek and Roman Biography and Mythology"** by William Smith aka **[Smith's Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104)**.
 
 The questions we're interested in answering are:
