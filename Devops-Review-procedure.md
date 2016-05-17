@@ -23,8 +23,6 @@
 
 ## Current work
 
-1. Review open [Devops Issues](https://github.com/perseids-project/perseids_docs/issues?q=is%3Aopen+is%3Aissue+label%3A%22Dev+Ops%22)
-
 1. Review current cards on [Trello DevOps board](https://trello.com/b/5H6ogsnv/perseids-dev-ops).
 
 1. Add any new cards required.
