@@ -9,7 +9,7 @@
 
 1. Review recent critical alerts: [Icinga Alert History](http://monitor.perseids.org/icinga/cgi-bin/summary.cgi?report=1&displaytype=1&timeperiod=last31days&smon=3&sday=1&syear=2015&shour=0&smin=0&ssec=0&emon=3&eday=5&eyear=2015&ehour=24&emin=0&esec=0&hostgroup=all&servicegroup=all&host=all&alerttypes=3&statetypes=2&hoststates=7&servicestates=32&limit=0)
 
-1. Have any outages occurred? What lessons can we learn from them? Can we take any action to prevent similar outages in the future?  Have any outages occurred which were not detected by monitoring?
+1. Have any outages occurred? (See [Outage reports](/perseids-project/perseids_docs/wiki/Outage-reports)) What lessons can we learn from them? Can we take any action to prevent similar outages in the future?  Have any outages occurred which were not detected by monitoring?
 
 1. Have any new hosts or services been put in production which need monitoring?
 
