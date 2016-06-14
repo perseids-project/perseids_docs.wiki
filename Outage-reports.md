@@ -1,5 +1,7 @@
 # Recent reports
 
+[Outage report 2016-06-14](/perseids-project/perseids_docs/wiki/Outage-report-2016-06-14)
+
 # Template
 
 1. What happened?
