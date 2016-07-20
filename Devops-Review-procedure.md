@@ -13,6 +13,16 @@
 
 1. Have any new hosts or services been put in production which need monitoring?
 
+### AWS resources
+
+If this is the first review of the month, go over AWS resources and costs.
+
+1. Review [EC2 instances](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState). Are any running which are no longer needed? Stopped instances still incur storage charges, so can we terminate any stopped instances we no longer need?
+
+1. Review [EBS volumes](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Volumes:sort=attachment). Are there any unattached volumes which can be deleted (for example, those formerly attached to instances now terminated)?
+
+1. Review the [AWS bill](https://console.aws.amazon.com/billing/home?region=us-east-1#/bill?year=2016&month=7) for the month just past. Is it significantly bigger than the preceding months? Why? What is the breakdown of costs?
+
 ### Codebase
 
 1. Review [current Git branches](https://github.com/PerseusDL/perseids-puppet/branches/all) and delete any which are no longer needed. For those which remain, plan when to merge them.
