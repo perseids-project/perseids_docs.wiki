@@ -4,6 +4,7 @@ Useful devops links:
 
 * [Devops Review](/perseids-project/perseids_docs/wiki/Devops-Review-procedure)
 * [Outage reports](/perseids-project/perseids_docs/wiki/Outage-reports)
+* [Migration reports](/perseids-project/perseids_docs/wiki/Migration-to-Puppetized-Servers)
 
 See also:
 
