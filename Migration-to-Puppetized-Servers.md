@@ -12,12 +12,13 @@ Migration:
   * Took a snapshot of the mySQL database
   * Followed [build procedure](https://github.com/PerseusDL/perseids-puppet/blob/master/doc/Build%20a%20new%20Sosol%20server.md)
   * Ran through a [post-deploy testing checklist](https://github.com/perseids-project/perseids_docs/blob/master/aws/migrations/sosol-puppet-pre-post-deploy-tasks.json)
-  * added new local ip for the new server to puppet config
+  * Updated local ip for the new server in Puppet monitoring config
   * turned off the old server
   * notified users (perseids-dev mailing list) that downtime was complete, asked for them to keep an eye out for issues
+  * Total downtime according to monitoring was about 30 minutes, but we probably could have done it in about half that time with practice
 
 Issues Encountered:
-  * temporary firewall rules prevented full testing of functionality, so we had to take them about before we were done testing. would be nice to have a better solution to this in the future.
-  * backup job needed to be changed to write to a new bucket - duplicity protects against 2 servers writing backups to the same place
-  * we forgot to add the setting of the inodes to the server build procedure, and ran out of inodes when trying to test a restore of the data
+  * temporary firewall rules prevented full testing of functionality, so we had to take them out before we were done testing. would be nice to have a better solution to this in the future.
+  * Existing S3 backup folder needed to be renamed - Duplicity spotted that the source server had changed and refused to overwrite the old backup, which is good
+  * Someone forgot to add the setting of the inodes to the server build procedure, and ran out of inodes when trying to test a restore of the data
 
