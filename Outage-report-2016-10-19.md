@@ -4,6 +4,8 @@
 
 At about 15:00 GMT, Marie-Claire's Mythology class was using Nemo on cts.perseids.org to read and annotate Smith's Dictionary with Plokamos.  Nemo (the application answering at cts.perseids.org) experienced significant slowdown in response times.  
 
+They were following this workflow: http://marie-clairebeaulieu.github.io/Plokamos%20annotations/AnnotationProcess.html
+
 It's unclear still exactly which part or parts of the system were responsible for the slowdown, as there are a number of possible culprits.
 
 When I received the notice, I logged on to a shell and top showed 4 python processes consuming resources.  I first bounced nginx, then gunicorn and nginx again.  Forgetting at first that the myth class was happening, the first potential culprit in my mind was the addition of ths cts-croala repository which I had added to the environment yesterday.  I took that out and flushed and preprocessed the cache, and by the time that was done, the system was happier again, but that could be completely coincidental.  I have not put it back it yet though.
