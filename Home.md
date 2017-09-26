@@ -1,11 +1,4 @@
-This wiki contains WIP Developer Notes for the Perseids Project.
-
-Useful devops links:
-
-* [Devops Review](/perseids-project/perseids_docs/wiki/Devops-Review-procedure)
-* [Outage reports](/perseids-project/perseids_docs/wiki/Outage-reports)
-* [Migration reports](/perseids-project/perseids_docs/wiki/Migration-to-Puppetized-Servers)
-* [AWS Planning](https://docs.google.com/document/d/1rymEIUl4j4EQXXioSQZctemEMSGi6RWijBC7_zVbvLk/edit?usp=sharing)
+This wiki contains mostly historical information from the development of the Perseids platform and should be considered mainly as an archive rather than current data.
 
 See also:
 
